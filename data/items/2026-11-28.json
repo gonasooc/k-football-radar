@@ -182,7 +182,23 @@
     "isOfficial": false,
     "relevanceScore": 7,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.yonhapnewstv.co.kr/news/MYH20261128150842Rz0"
+      ],
+      "stories": [
+        "news|news|유승민, fifa 실사단 만난다…축구계 현안 논의|yonhapnewstv.co.kr|2026-11-28T06:09:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|유승민, fifa 실사단 만난다…축구계 현안 논의|yonhapnewstv.co.kr"
+      ],
+      "earliestPublishedAt": 1795846140000,
+      "latestPublishedAt": 1795846140000,
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
+    }
   },
   {
     "id": "item_edeceb240c87d5b0",
@@ -238,7 +254,23 @@
     "sourceType": "news",
     "isOfficial": false,
     "relevanceScore": 13,
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.wikitree.co.kr/articles/1178588"
+      ],
+      "stories": [
+        "news|news|한국 축구 개혁 막아선 fifa에 “내가 만나겠다” 선언한 '이 인물'|wikitree.co.kr|2026-11-28T05:52:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|한국 축구 개혁 막아선 fifa에 “내가 만나겠다” 선언한 '이 인물'|wikitree.co.kr"
+      ],
+      "earliestPublishedAt": 1795845120000,
+      "latestPublishedAt": 1795845120000,
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
+    }
   },
   {
     "id": "item_dafbe429e6d4734f",
@@ -284,7 +316,23 @@
     "relevanceScore": 7,
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://biz.heraldcorp.com/article/10952454?ref=naver"
+      ],
+      "stories": [
+        "news|news|한국 축구 개혁 보러 오는 fifa·afc 실사단…유승민 체육회장 “내가 만...|biz.heraldcorp.com|2026-11-28T05:07:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|한국 축구 개혁 보러 오는 fifa·afc 실사단…유승민 체육회장 “내가 만...|biz.heraldcorp.com"
+      ],
+      "earliestPublishedAt": 1795842420000,
+      "latestPublishedAt": 1795842420000,
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
+    }
   },
   {
     "id": "item_5fd7eba2bc12eb2e",
@@ -344,8 +392,8 @@
       ],
       "earliestPublishedAt": 1795838400000,
       "latestPublishedAt": 1795838400000,
-      "representativeCollectedAt": 1795876327452,
-      "latestCollectedAt": 1795876327452
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
     }
   },
   {
@@ -409,8 +457,8 @@
       ],
       "earliestPublishedAt": 1795838220000,
       "latestPublishedAt": 1795838220000,
-      "representativeCollectedAt": 1795876327452,
-      "latestCollectedAt": 1795876327452
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
     }
   },
   {
@@ -476,8 +524,8 @@
       ],
       "earliestPublishedAt": 1795837560000,
       "latestPublishedAt": 1795837560000,
-      "representativeCollectedAt": 1795876327452,
-      "latestCollectedAt": 1795876327452
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
     }
   },
   {
@@ -535,8 +583,8 @@
       ],
       "earliestPublishedAt": 1795836480000,
       "latestPublishedAt": 1795836480000,
-      "representativeCollectedAt": 1795876327452,
-      "latestCollectedAt": 1795876327452
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
     }
   },
   {
@@ -603,8 +651,8 @@
       ],
       "earliestPublishedAt": 1795836480000,
       "latestPublishedAt": 1795836480000,
-      "representativeCollectedAt": 1795876327452,
-      "latestCollectedAt": 1795876327452
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
     }
   },
   {
@@ -662,8 +710,8 @@
       ],
       "earliestPublishedAt": 1795835940000,
       "latestPublishedAt": 1795835940000,
-      "representativeCollectedAt": 1795876327452,
-      "latestCollectedAt": 1795876327452
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
     }
   },
   {
@@ -719,8 +767,8 @@
       ],
       "earliestPublishedAt": 1795827960000,
       "latestPublishedAt": 1795827960000,
-      "representativeCollectedAt": 1795876327452,
-      "latestCollectedAt": 1795876327452
+      "representativeCollectedAt": 1795902803848,
+      "latestCollectedAt": 1795902803848
     }
   }
 ]
