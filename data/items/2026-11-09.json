@@ -62,8 +62,8 @@
       ],
       "earliestPublishedAt": 1794238920000,
       "latestPublishedAt": 1794238920000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   },
   {
@@ -255,8 +255,8 @@
       ],
       "earliestPublishedAt": 1794234540000,
       "latestPublishedAt": 1794234540000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   },
   {
@@ -431,7 +431,7 @@
     "id": "item_b76e561959601ea6",
     "type": "news",
     "title": "FIFA 경고에도 \"협의 중\"이라던 축구협회…안이한 대응 끝 연내 선출 무...",
-    "summary": "대한축구협회 가 추진해 온 연내 회장 선거가 무기한 연기됐습니다. FIFA가 선거제도 개편에 제동을 걸었기... 이용수 / 축구협회 회장대행 (지난 달) \"잠정적으로 12월 18일 선거일로 준비를 하고 있습니다\" 하지만 FIFA는...",
+    "summary": "대한축구협회 가 추진해 온 연내 회장 선거가 무기한 연기됐습니다. FIFA가 선거제도 개편에 제동을 걸었기... 차기 축구협회 장 선거에 문제가 없다는 자신감을 보였습니다. 박지성 / K- 축구 혁신위 공동위원장 (지난 8월)...",
     "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/09/2026110990276.html",
     "originalUrl": "https://news.tvchosun.com/site/data/html_dir/2026/11/09/2026110990276.html",
     "publisher": "news.tvchosun.com",
@@ -440,7 +440,9 @@
     "matchedKeywords": [
       "대한축구협회",
       "회장 선거",
-      "제도 개편"
+      "제도 개편",
+      "축구 혁신",
+      "박지성"
     ],
     "discoveryQueries": [
       "\"박지성\" 감사",
@@ -472,14 +474,19 @@
     ],
     "issueTags": [
       "election",
-      "statute-revision"
+      "statute-revision",
+      "innovation-committee"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_park_ji_sung"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 14,
+    "relevanceScore": 21,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -493,8 +500,8 @@
       ],
       "earliestPublishedAt": 1794228360000,
       "latestPublishedAt": 1794228360000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   },
   {
@@ -1290,8 +1297,8 @@
       ],
       "earliestPublishedAt": 1794215940000,
       "latestPublishedAt": 1794215940000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   },
   {
@@ -1476,8 +1483,8 @@
       ],
       "earliestPublishedAt": 1794207360000,
       "latestPublishedAt": 1794207360000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   },
   {
@@ -1559,8 +1566,8 @@
       ],
       "earliestPublishedAt": 1794206040000,
       "latestPublishedAt": 1794206040000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   },
   {
@@ -1635,8 +1642,8 @@
       ],
       "earliestPublishedAt": 1794202980000,
       "latestPublishedAt": 1794202980000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   },
   {
@@ -2003,8 +2010,8 @@
       ],
       "earliestPublishedAt": 1794190320000,
       "latestPublishedAt": 1794190320000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   },
   {
@@ -2064,8 +2071,8 @@
       ],
       "earliestPublishedAt": 1794188640000,
       "latestPublishedAt": 1794188640000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   },
   {
@@ -2136,8 +2143,8 @@
       ],
       "earliestPublishedAt": 1794186840000,
       "latestPublishedAt": 1794186840000,
-      "representativeCollectedAt": 1795902803848,
-      "latestCollectedAt": 1795902803848
+      "representativeCollectedAt": 1795922225302,
+      "latestCollectedAt": 1795922225302
     }
   }
 ]
