@@ -78,7 +78,7 @@
     "id": "item_9a26d614894564d9",
     "type": "news",
     "title": "[사커토픽] 선거인단 2만명·전자투표‘ 따라도 죽고, 안 따라도 죽는다...",
-    "summary": "이에 따라 축구협회 는 연내 선거 절차를 밟기 위해 예정한 임시 대의원 총회와 이사회를 취소했다. 축구협회 가 고심하는 시간이 길어진 가운데 혁신위 공동위원장을 맡은 유 회장이 24일 소셜미디어(SNS)를 통해 “FIFA와...",
+    "summary": "대한축구협회 (KFA)가 차기 회장 선거를 둘러싸고 사면초가에 놓였다. 축구협회 가 선거인단을 확대하고... 축구협회 는 2026북중미월드컵을 마친 뒤 정몽규 회장의 사임으로 이용수 부회장 직무 대행체제가 이어지고 있다....",
     "url": "https://sports.donga.com/sports/article/all/20261125/135088332/1",
     "originalUrl": "https://sports.donga.com/sports/article/all/20261125/135088332/1",
     "publisher": "sports.donga.com",
@@ -87,8 +87,11 @@
     "matchedKeywords": [
       "선거인단",
       "선거인",
-      "축구협회",
-      "대의원"
+      "대한축구협회",
+      "KFA",
+      "회장 선거",
+      "부회장",
+      "정몽규"
     ],
     "discoveryQueries": [
       "\"이용수\" 대한축구협회",
@@ -116,14 +119,19 @@
       "KFA"
     ],
     "issueTags": [
-      "electoral-college"
+      "electoral-college",
+      "election",
+      "kfa-executives"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_chung_mong_gyu"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 22,
+    "relevanceScore": 38,
     "relevanceTier": "secondary",
     "labels": [
+      "인물 언급",
       "선거 키워드 포함"
     ],
     "dedupeState": {
@@ -139,8 +147,8 @@
       ],
       "earliestPublishedAt": 1795618920000,
       "latestPublishedAt": 1795618920000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -196,8 +204,8 @@
       ],
       "earliestPublishedAt": 1795615320000,
       "latestPublishedAt": 1795615320000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -252,8 +260,8 @@
       ],
       "earliestPublishedAt": 1795611240000,
       "latestPublishedAt": 1795611240000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -347,8 +355,8 @@
       ],
       "earliestPublishedAt": 1795606440000,
       "latestPublishedAt": 1795606440000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -401,8 +409,8 @@
       ],
       "earliestPublishedAt": 1795600920000,
       "latestPublishedAt": 1795600920000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -450,27 +458,24 @@
       ],
       "earliestPublishedAt": 1795597800000,
       "latestPublishedAt": 1795597800000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
     "id": "item_b0d6506999a17489",
     "type": "news",
     "title": "‘자화자찬 블로그’ 모레노 최종 거취는?···전강위 6경기 면밀 분석...",
-    "summary": "대한축구협회 전력강화위원회가 6경기 성적표에 대한 본격적인 평가 작업에 돌입한 가운데, 표류 중인 차기 협회장 선거 일정이 맞물리면서 모레노 감독의 거취는 안갯속으로 빠져들고 있다. 모레노 감독은 27일...",
+    "summary": "차기 대한 축구협회 장 선거가 선거 제도 개편 진통 속에 연내 개최가 무산되면서 내년 3월 A매치 이전에도 새 집행부 가 출범할 수 있을지 불투명해진 탓이다. 회장 대행 체제인 현 집행부 가 새 정식 감독 선임 작업을...",
     "url": "https://sports.khan.co.kr/article/202611251624013?pt=nv",
     "originalUrl": "https://sports.khan.co.kr/article/202611251624013?pt=nv",
     "publisher": "sports.khan.co.kr",
     "publishedAt": "2026-11-25T07:25:00.000Z",
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
-      "대한축구협회",
-      "회장 선거",
-      "전력강화위원회",
-      "감독",
-      "전력강화위원",
-      "차기"
+      "대한 축구협회",
+      "제도 개편",
+      "집행부"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -486,8 +491,8 @@
       "축구협회장"
     ],
     "issueTags": [
-      "election",
-      "coach-appointment"
+      "statute-revision",
+      "kfa-executives"
     ],
     "personTags": [],
     "sourceType": "news",
@@ -508,8 +513,8 @@
       ],
       "earliestPublishedAt": 1795591500000,
       "latestPublishedAt": 1795591500000,
-      "representativeCollectedAt": 1795662477482,
-      "latestCollectedAt": 1795662477482
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -561,8 +566,8 @@
       ],
       "earliestPublishedAt": 1795591200000,
       "latestPublishedAt": 1795591200000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -621,8 +626,8 @@
       ],
       "earliestPublishedAt": 1795589520000,
       "latestPublishedAt": 1795589520000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -737,8 +742,8 @@
       ],
       "earliestPublishedAt": 1795586940000,
       "latestPublishedAt": 1795586940000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -790,8 +795,8 @@
       ],
       "earliestPublishedAt": 1795586820000,
       "latestPublishedAt": 1795586820000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -849,8 +854,8 @@
       ],
       "earliestPublishedAt": 1795586160000,
       "latestPublishedAt": 1795586160000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -989,8 +994,8 @@
       ],
       "earliestPublishedAt": 1795584420000,
       "latestPublishedAt": 1795584420000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -1088,8 +1093,8 @@
       ],
       "earliestPublishedAt": 1795583160000,
       "latestPublishedAt": 1795583160000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -1138,8 +1143,8 @@
       ],
       "earliestPublishedAt": 1795582920000,
       "latestPublishedAt": 1795582920000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -1193,8 +1198,8 @@
       ],
       "earliestPublishedAt": 1795582920000,
       "latestPublishedAt": 1795582920000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -1248,8 +1253,8 @@
       ],
       "earliestPublishedAt": 1795576440000,
       "latestPublishedAt": 1795576440000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -1305,8 +1310,8 @@
       ],
       "earliestPublishedAt": 1795575180000,
       "latestPublishedAt": 1795575180000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -1421,8 +1426,8 @@
       ],
       "earliestPublishedAt": 1795573440000,
       "latestPublishedAt": 1795573440000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -1479,8 +1484,8 @@
       ],
       "earliestPublishedAt": 1795573080000,
       "latestPublishedAt": 1795573080000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -1620,8 +1625,8 @@
       ],
       "earliestPublishedAt": 1795570320000,
       "latestPublishedAt": 1795570320000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
@@ -1803,8 +1808,8 @@
       ],
       "earliestPublishedAt": 1795568640000,
       "latestPublishedAt": 1795568640000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {

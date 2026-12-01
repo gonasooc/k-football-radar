@@ -1,5 +1,45 @@
 [
   {
+    "id": "item_fe51b4aa689329fa",
+    "type": "news",
+    "title": "축구협회장 선거 놓고 체육회·FIFA 정면충돌하나",
+    "summary": "대한 축구협회장 선거 제도 개편에 제동을 건 국제축구연맹(FIFA)과 아시아축구연맹(AFC)이 4~5일 이틀간 한국에 공동 실사단을 파견한다. 이 가운데 협회장 선거 제도 개편을 주도한 유승민 대한체육회장이 FIFA와 AFC의...",
+    "url": "https://www.chosun.com/sports/football/2026/12/01/HOYAGEBGAJE73DUXT3NQT4ALXY",
+    "originalUrl": "https://www.chosun.com/sports/football/2026/12/01/HOYAGEBGAJE73DUXT3NQT4ALXY",
+    "publisher": "chosun.com",
+    "publishedAt": "2026-11-30T15:44:00.000Z",
+    "collectedAt": "2026-12-01T05:07:37.766Z",
+    "matchedKeywords": [
+      "회장 선거",
+      "축구협회장",
+      "대한 축구협회",
+      "제도 개편"
+    ],
+    "discoveryQueries": [
+      "\"박지성\" 대한축구협회",
+      "\"박지성\" 선거",
+      "\"박지성\" 축구협회",
+      "대한축구협회장",
+      "축구 혁신",
+      "축구협회 선거인",
+      "축구협회 선거인단",
+      "축구협회 제도 개편",
+      "축구협회 혁신위원회",
+      "축구협회 회장 선거",
+      "축구협회장",
+      "K-축구혁신위원회"
+    ],
+    "issueTags": [
+      "election",
+      "statute-revision"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 34,
+    "labels": []
+  },
+  {
     "id": "youtube_bq2GJpZNfWs",
     "type": "youtube",
     "title": "[대한축구협회] FIFA·AFC 대표단 '의견 조율' 아니라 '경고'하러 오는 것으로 보는 이유",
@@ -93,7 +133,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.newsworks.co.kr/news/articleView.html?idxno=904962"
+      ],
+      "stories": [
+        "news|news|경기도체육회장 선거, 640명 선거인명부 관리·감독 '쟁점'|newsworks.co.kr|2026-11-30T09:12:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|경기도체육회장 선거, 640명 선거인명부 관리·감독 '쟁점'|newsworks.co.kr"
+      ],
+      "earliestPublishedAt": 1796029920000,
+      "latestPublishedAt": 1796029920000,
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
+    }
   },
   {
     "id": "youtube_pHzT4sHBC0A",
@@ -312,7 +368,23 @@
     "sourceType": "news",
     "isOfficial": false,
     "relevanceScore": 6,
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.newsis.com/view/NISX20261130_0003888899"
+      ],
+      "stories": [
+        "news|news|한국축구지도자협회, k리그 재정 건전화 쇄신안 재검토 촉구|newsis.com|2026-11-30T05:42:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|한국축구지도자협회, k리그 재정 건전화 쇄신안 재검토 촉구|newsis.com"
+      ],
+      "earliestPublishedAt": 1796017320000,
+      "latestPublishedAt": 1796017320000,
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
+    }
   },
   {
     "id": "item_f69e2c0240f18db1",
@@ -346,13 +418,17 @@
     "id": "item_2613ebf5d7cd9175",
     "type": "news",
     "title": "[일문일답] 김재원 \"축구계 비위·책임 규명할 독립 특별조사기구 필요...",
-    "summary": "중장기적으로는 K- 축구혁신 위원회와 같은 정책·제도 개선 기구가 아닌 별도의 독립적인 특별조사기구가 필요하다고 생각한다. 축구계 전반의 문제를 조사하고 책임 소재를 명확히 할 수 있어야 한다. 김재원 조국혁신당...",
+    "summary": "중장기적으로는 K-축구혁신위원회 와 같은 정책·제도 개선 기구가 아닌 별도의 독립적인 특별조사기구가 필요하다고 생각한다. 축구계 전반의 문제를 조사하고 책임 소재를 명확히 할 수 있어야 한다. 김재원 조국혁신당...",
     "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525699",
     "originalUrl": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525699",
     "publisher": "ilyoseoul.co.kr",
     "publishedAt": "2026-11-30T01:26:00.000Z",
     "collectedAt": "2026-11-30T02:57:34.717Z",
-    "matchedKeywords": [],
+    "matchedKeywords": [
+      "K-축구혁신위원회",
+      "축구혁신위",
+      "혁신위원회"
+    ],
     "discoveryQueries": [
       "\"정몽규\" 감사",
       "\"정몽규\" 대한축구협회",
@@ -378,11 +454,13 @@
       "한국프로축구연맹 유소년 제도",
       "K-축구혁신위원회"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "innovation-committee"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 0,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -398,15 +476,15 @@
       ],
       "earliestPublishedAt": 1796001960000,
       "latestPublishedAt": 1796001960000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
     "id": "item_14bf5f9cdc1067d0",
     "type": "news",
     "title": "‘FIFA·AFC 관계자 12월 한국 온다!’ 대한축구협회 회장 선거 탄력 받...",
-    "summary": "국제축구연맹(FIFA)과 아시아축구연맹(AFC) 관계자들이 대한축구협회 (KFA)의 정관 및 회장 선거 관련 논의를 위해 한국을 방문한다. 대한축구협회 는 27일 새벽 FIFA와 AFC로부터 방한 일정 안내 공문을 받았다고 밝혔다....",
+    "summary": "국제축구연맹(FIFA)과 아시아축구연맹(AFC) 관계자들이 대한축구협회( KFA )의 정관 및 회장 선거 관련 논의를 위해 한국을 방문한다. 대한축구협회는 27일 새벽 FIFA와 AFC로부터 방한 일정 안내 공문을 받았다고 밝혔다....",
     "url": "http://www.osen.co.kr/article/G1112916791",
     "originalUrl": "http://www.osen.co.kr/article/G1112916791",
     "publisher": "osen.co.kr",
@@ -452,23 +530,24 @@
       ],
       "earliestPublishedAt": 1795999080000,
       "latestPublishedAt": 1795999080000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   },
   {
     "id": "item_8579aef092d44bec",
     "type": "news",
     "title": "김재원 \"축구계 독립 특별조사기구 필요\"…지자체장 구단주 겸직 금지 ...",
-    "summary": "김재원 조국혁신당 국회의원 대한축구협회 와 전국 18개 시·도민 프로축구단에 대한 감사원의 감사가 진행 중인 가운데 김재원 조국혁신당 의원이 축구계 전반의 문제를 조사하고 책임 소재를 규명할 독립적인...",
+    "summary": "김재원 조국혁신당 국회의원 대한 축구협회 와 전국 18개 시·도민 프로 축구 단에 대한 감사원의 감사가 진행... 김 의원은 유소년 축구 발전을 위해 사용돼야 할 재원이 정몽규 회장의 역점사업에 동원된 것은 아닌지 의혹을...",
     "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525694",
     "originalUrl": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525694",
     "publisher": "ilyoseoul.co.kr",
     "publishedAt": "2026-11-30T00:22:00.000Z",
     "collectedAt": "2026-11-30T02:57:34.717Z",
     "matchedKeywords": [
-      "대한축구협회",
-      "감사"
+      "대한 축구협회",
+      "감사",
+      "정몽규"
     ],
     "discoveryQueries": [
       "\"정몽규\" 감사",
@@ -492,12 +571,15 @@
     "issueTags": [
       "mcst-audit"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_chung_mong_gyu"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 12,
+    "relevanceScore": 15,
     "relevanceTier": "secondary",
     "labels": [
+      "인물 언급",
       "감사 키워드 포함"
     ],
     "dedupeState": {
@@ -513,8 +595,8 @@
       ],
       "earliestPublishedAt": 1795998120000,
       "latestPublishedAt": 1795998120000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1796101657766,
+      "latestCollectedAt": 1796101657766
     }
   }
 ]
