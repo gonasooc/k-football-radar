@@ -2,39 +2,6 @@
   "version": 1,
   "clusters": [
     {
-      "id": "story_3d8f082c1bb1b334f134",
-      "seedItemId": "item_4a36fa879d666da2",
-      "memberIds": [
-        "item_4a36fa879d666da2",
-        "item_4372557032c9bdda",
-        "item_6f6ee50381cf969d"
-      ]
-    },
-    {
-      "id": "story_0934df9a69b261f5d8c8",
-      "seedItemId": "item_bf58cd6de2a48db2",
-      "memberIds": [
-        "item_bf58cd6de2a48db2",
-        "item_70a99f500d78a1ef"
-      ]
-    },
-    {
-      "id": "story_c51e854346f3ba77207d",
-      "seedItemId": "item_13b4245139506584",
-      "memberIds": [
-        "item_13b4245139506584",
-        "item_f4adc21a8ea5bec7"
-      ]
-    },
-    {
-      "id": "story_402c450948ecf0778755",
-      "seedItemId": "item_970c490bc3559320",
-      "memberIds": [
-        "item_970c490bc3559320",
-        "item_3e1078f795f89e74"
-      ]
-    },
-    {
       "id": "story_cc32ac01f00f8cefe249",
       "seedItemId": "item_6be1eee7ba04a16d",
       "memberIds": [
@@ -1199,7 +1166,6 @@
       "seedItemId": "item_d16c3028b0129aa2",
       "memberIds": [
         "item_d16c3028b0129aa2",
-        "item_b603382eb970e96e",
         "item_37b5797bd7e16384"
       ]
     },
@@ -1749,8 +1715,7 @@
       "memberIds": [
         "item_d692b0c433e4472c",
         "item_6912ad990a24009a",
-        "item_4ae01f622caacc96",
-        "item_11475898d3f0625c"
+        "item_4ae01f622caacc96"
       ]
     },
     {
@@ -2266,6 +2231,14 @@
       ]
     },
     {
+      "id": "story_a22836eabb3198cb7edb",
+      "seedItemId": "youtube_sRNVCqot5Xs",
+      "memberIds": [
+        "youtube_sRNVCqot5Xs",
+        "youtube_ZenscUylqr8"
+      ]
+    },
+    {
       "id": "story_fdbd983557a429f10535",
       "seedItemId": "item_76cd3c0fc532cf92",
       "memberIds": [
@@ -2287,6 +2260,22 @@
       "memberIds": [
         "item_c73a4a6433c9dec8",
         "item_50f6160648f80c0f"
+      ]
+    },
+    {
+      "id": "story_d37836a6fa3483883dfa",
+      "seedItemId": "youtube_aBobpqqZ9T0",
+      "memberIds": [
+        "youtube_aBobpqqZ9T0",
+        "youtube_t_c9dWdqoF4"
+      ]
+    },
+    {
+      "id": "story_e7a4125ebbc8fdc89241",
+      "seedItemId": "youtube_DGRXptAMkQs",
+      "memberIds": [
+        "youtube_DGRXptAMkQs",
+        "youtube_R4RTzVNy7ks"
       ]
     }
   ]
