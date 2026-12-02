@@ -109,7 +109,7 @@
     "id": "item_a94ecfc47949c7d4",
     "type": "news",
     "title": "침묵 깬 신문선 “왜 내가 돌 맞고 피 흘려야 하나”…대한축구협회장...",
-    "summary": "세계일보 DB 이 같은 문제의식은 2025년 제55대 대한축구협회 장 선거 경험에서 비롯됐다. 당시 선거인단은 당연직· 제도 권 임원 66명, 선수 대표 63명, 지도자 대표 48명, 심판 대표 15명으로 구성됐다. 신 교수는...",
+    "summary": "신 교수는 한 매체의 보도를 언급하며 이석재 전 경기도축구협회장이 출마 의사를 밝혔고, 김병지 강원FC... 대한축구협회(KFA)는 앞서 국정 감사 에서 이용수 회장 직무대행이 언급한 12월18일을 선거일로 준비해 온 것으로...",
     "url": "https://www.segye.com/newsView/20261108500107?OutUrl=naver",
     "originalUrl": "https://www.segye.com/newsView/20261108500107?OutUrl=naver",
     "publisher": "segye.com",
@@ -119,8 +119,10 @@
       "대한축구협회",
       "축구협회장",
       "대한축구협회장",
-      "선거인단",
-      "선거인"
+      "KFA",
+      "감사",
+      "김병지",
+      "이석재"
     ],
     "discoveryQueries": [
       "\"김병지\" 감사",
@@ -159,15 +161,19 @@
     ],
     "issueTags": [
       "election",
-      "electoral-college"
+      "mcst-audit"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_kim_byung_ji",
+      "person_lee_seok_jae"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 42,
+    "relevanceScore": 48,
     "relevanceTier": "secondary",
     "labels": [
-      "선거 키워드 포함"
+      "인물 언급",
+      "감사 키워드 포함"
     ],
     "dedupeState": {
       "version": 1,
@@ -182,8 +188,8 @@
       ],
       "earliestPublishedAt": 1794083400000,
       "latestPublishedAt": 1794083400000,
-      "representativeCollectedAt": 1796101657766,
-      "latestCollectedAt": 1796101657766
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
     }
   },
   {
@@ -288,8 +294,8 @@
       ],
       "earliestPublishedAt": 1794051060000,
       "latestPublishedAt": 1794051060000,
-      "representativeCollectedAt": 1796101657766,
-      "latestCollectedAt": 1796101657766
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
     }
   },
   {
@@ -531,8 +537,8 @@
       ],
       "earliestPublishedAt": 1794015960000,
       "latestPublishedAt": 1794015960000,
-      "representativeCollectedAt": 1796101657766,
-      "latestCollectedAt": 1796101657766
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
     }
   },
   {

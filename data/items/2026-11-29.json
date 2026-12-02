@@ -60,8 +60,8 @@
       ],
       "earliestPublishedAt": 1795995840000,
       "latestPublishedAt": 1795995840000,
-      "representativeCollectedAt": 1796101657766,
-      "latestCollectedAt": 1796101657766
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
     }
   },
   {
@@ -126,8 +126,8 @@
       ],
       "earliestPublishedAt": 1795989600000,
       "latestPublishedAt": 1795989600000,
-      "representativeCollectedAt": 1796101657766,
-      "latestCollectedAt": 1796101657766
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
     }
   },
   {
@@ -178,7 +178,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "선거 키워드 포함"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.news1.kr/sports/general-sport/6369533"
+      ],
+      "stories": [
+        "news|news|유승민 회장 \"fifa·afc, 축구협회 정상화 발목…고유 권한 행사할 것\"|news1.kr|2026-11-29T21:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|유승민 회장 \"fifa·afc, 축구협회 정상화 발목…고유 권한 행사할 것\"|news1.kr"
+      ],
+      "earliestPublishedAt": 1795986000000,
+      "latestPublishedAt": 1795986000000,
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
+    }
   },
   {
     "id": "item_f9f1b6d49f4bc21f",
@@ -229,8 +245,8 @@
       ],
       "earliestPublishedAt": 1795964460000,
       "latestPublishedAt": 1795964460000,
-      "representativeCollectedAt": 1796101657766,
-      "latestCollectedAt": 1796101657766
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
     }
   },
   {
@@ -361,8 +377,8 @@
       ],
       "earliestPublishedAt": 1795921680000,
       "latestPublishedAt": 1795921680000,
-      "representativeCollectedAt": 1796101657766,
-      "latestCollectedAt": 1796101657766
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
     }
   },
   {
@@ -427,22 +443,23 @@
       ],
       "earliestPublishedAt": 1795918680000,
       "latestPublishedAt": 1795918680000,
-      "representativeCollectedAt": 1796101657766,
-      "latestCollectedAt": 1796101657766
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
     }
   },
   {
     "id": "item_00991cb815634af7",
     "type": "news",
     "title": "FIFA·AFC 실사단 방한, 한국 축구 ‘비상 상황’ 들여다본다…KFA, ‘관...",
-    "summary": "FIFA·AFC는 27일 대한축구 협회에 공동 명의의 공문을 보내 “다음달 4~5일 실사단이 한국을 찾아 축구 협회... 핵심은 FIFA가 최근 제동을 건 축구협회장 선거 문제의 해결이다. 문화체육관광부 주도로 출범한 혁신위는...",
+    "summary": "서한에는 축구협회 임원진과 대의원, K- 축구 혁신위 원회( 혁신위 )와 면담 계획이 담겼다. 또 정부 및 대한체육회와의 대화도 요구했다. FIFA는 9월에도 축구협회 에 실사단 파견을 공지했다가 내부 일정을 이유로 계획을...",
     "url": "https://sports.donga.com/sports/article/all/20261128/135107325/1",
     "originalUrl": "https://sports.donga.com/sports/article/all/20261128/135107325/1",
     "publisher": "sports.donga.com",
     "publishedAt": "2026-11-29T00:12:00.000Z",
     "collectedAt": "2026-11-29T03:17:05.302Z",
     "matchedKeywords": [
-      "회장 선거"
+      "대의원",
+      "축구 혁신"
     ],
     "discoveryQueries": [
       "\"이용수\" 대한축구협회",
@@ -469,12 +486,13 @@
       "KFA"
     ],
     "issueTags": [
-      "election"
+      "electoral-college",
+      "innovation-committee"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 4,
+    "relevanceScore": 8,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -490,8 +508,8 @@
       ],
       "earliestPublishedAt": 1795911120000,
       "latestPublishedAt": 1795911120000,
-      "representativeCollectedAt": 1796101657766,
-      "latestCollectedAt": 1796101657766
+      "representativeCollectedAt": 1796171035521,
+      "latestCollectedAt": 1796171035521
     }
   }
 ]
