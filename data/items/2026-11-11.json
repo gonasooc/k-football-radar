@@ -46,8 +46,8 @@
       ],
       "earliestPublishedAt": 1794439920000,
       "latestPublishedAt": 1794439920000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -91,8 +91,8 @@
       ],
       "earliestPublishedAt": 1794439680000,
       "latestPublishedAt": 1794439680000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -229,19 +229,19 @@
     "id": "item_9f55cdd07394e33d",
     "type": "news",
     "title": "[손병관의 뉴스프레소] '비거주 종부세 14억' 공제하면 강남·마용성에...",
-    "summary": "2025년 11월 GTX-A 삼성역 철근 누락 사고와 관련해 홍지선이 10월 7일 국회 국정 감사 에서 서울시에 구상권... 정몽규 전 회장이 7월 물러난 뒤 문화체육관광부 주도로 꾸린 'K-축구 혁신위원회'가 2만명 선거인단 직선제를...",
+    "summary": "논란, 축구협회 에 대한 불신이 겹치며 팬들이 등을 돌렸다\"고 분석했다. 정몽규 전 회장이 7월 물러난 뒤 문화체육관광부 주도로 꾸린 'K- 축구 혁신위원회'가 2만명 선거인단 직선제를 내놨으나, 국제 축구 연맹(FIFA)과...",
     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CMPT_CD=P0010&CNTN_CD=A0003284197",
     "originalUrl": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CMPT_CD=P0010&CNTN_CD=A0003284197",
     "publisher": "ohmynews.com",
     "publishedAt": "2026-11-11T22:51:00.000Z",
     "collectedAt": "2026-11-12T08:50:54.770Z",
     "matchedKeywords": [
+      "축구협회",
       "선거인단",
       "선거인",
       "혁신위원회",
       "축구 혁신",
-      "정몽규",
-      "감사"
+      "정몽규"
     ],
     "discoveryQueries": [
       "\"정몽규\" 감사",
@@ -267,11 +267,10 @@
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 15,
+    "relevanceScore": 16,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급",
-      "감사 키워드 포함",
       "선거 키워드 포함"
     ],
     "dedupeState": {
@@ -287,8 +286,8 @@
       ],
       "earliestPublishedAt": 1794437460000,
       "latestPublishedAt": 1794437460000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1721,8 +1720,8 @@
       ],
       "earliestPublishedAt": 1794384720000,
       "latestPublishedAt": 1794384720000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -2055,17 +2054,18 @@
     "id": "item_b80a107356bf8d4d",
     "type": "news",
     "title": "한국축구 암흑기 위기... 출구 안보인다",
-    "summary": "대한축구협회 는 보편적 시청권 확보를 위해 급히 지상파 3사에 중계 권한을 무상 제공했다. 우여곡절 끝에... 선수들도 축구 개혁에 대해 별다른 이견을 내놓지 않은 채 관망하는 분위기다. K- 축구 혁신위원회는 박지성 ...",
+    "summary": "문체부는 “한국 상황에 대해 FIFA가 오해하는 부분이 있다”며 해명 과 설득에 나선다는 입장이지만, 실효가... K-축구혁신위원회는 박지성 공동 위원장이 지난 8월 혁신위 7차 회의를 마치고 영국으로 출국한 뒤 별다른...",
     "url": "https://www.joongang.co.kr/article/25477682",
     "originalUrl": "https://www.joongang.co.kr/article/25477682",
     "publisher": "joongang.co.kr",
     "publishedAt": "2026-11-11T06:52:00.000Z",
     "collectedAt": "2026-11-11T09:51:15.612Z",
     "matchedKeywords": [
-      "대한축구협회",
+      "K-축구혁신위원회",
+      "축구혁신위",
       "혁신위원회",
-      "축구 혁신",
-      "박지성"
+      "박지성",
+      "해명"
     ],
     "discoveryQueries": [
       "\"박지성\" 대한축구협회",
@@ -2098,10 +2098,11 @@
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 13,
+    "relevanceScore": 15,
     "relevanceTier": "secondary",
     "labels": [
-      "인물 언급"
+      "인물 언급",
+      "해명 키워드 포함"
     ],
     "dedupeState": {
       "version": 1,
@@ -2116,8 +2117,8 @@
       ],
       "earliestPublishedAt": 1794379920000,
       "latestPublishedAt": 1794379920000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -2530,8 +2531,8 @@
       ],
       "earliestPublishedAt": 1794373140000,
       "latestPublishedAt": 1794373140000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -2660,8 +2661,8 @@
       ],
       "earliestPublishedAt": 1794372480000,
       "latestPublishedAt": 1794372480000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -2769,8 +2770,8 @@
       ],
       "earliestPublishedAt": 1794369360000,
       "latestPublishedAt": 1794369360000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -2815,8 +2816,8 @@
       ],
       "earliestPublishedAt": 1794368580000,
       "latestPublishedAt": 1794368580000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -2969,15 +2970,15 @@
       ],
       "earliestPublishedAt": 1794366840000,
       "latestPublishedAt": 1794366840000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
     "id": "item_965351ff9eadd0b4",
     "type": "news",
     "title": "24년째 이어진 인연… 팬들 뭉클하게 만든 박지성 아내 김민지가 공개한...",
-    "summary": "전 축구 국가대표팀 주장 박지성 과 그의 아내인 방송인 김민지가 2002 한일 월드컵 4강 신화의 주역인 거스... 있으며 대한축구협회 (KFA) 명예의 전당 최초 7인 중 한 명으로 헌액되기도 했다. 국내에서의 인기와 영향력은...",
+    "summary": "대한민국 축구 국가대표팀 지휘봉을 잡아 사상 첫 월드컵 4위라는 전무 후무한 대업을 달성한 지도자다.... 대한 축구협회 (KFA) 명예의 전당 최초 7인 중 한 명으로 헌액되기도 했다. 국내에서의 인기와 영향력은 2002년...",
     "url": "https://www.wikitree.co.kr/articles/1173695",
     "originalUrl": "https://www.wikitree.co.kr/articles/1173695",
     "publisher": "wikitree.co.kr",
@@ -2985,7 +2986,7 @@
     "collectedAt": "2026-11-11T09:51:15.612Z",
     "matchedKeywords": [
       "박지성",
-      "대한축구협회",
+      "대한 축구협회",
       "KFA"
     ],
     "discoveryQueries": [
@@ -3000,7 +3001,7 @@
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 17,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -3018,8 +3019,8 @@
       ],
       "earliestPublishedAt": 1794366480000,
       "latestPublishedAt": 1794366480000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -3084,8 +3085,8 @@
       ],
       "earliestPublishedAt": 1794366000000,
       "latestPublishedAt": 1794366000000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -3136,8 +3137,8 @@
       ],
       "earliestPublishedAt": 1794363000000,
       "latestPublishedAt": 1794363000000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -3333,8 +3334,8 @@
       ],
       "earliestPublishedAt": 1794359280000,
       "latestPublishedAt": 1794359280000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -3379,8 +3380,8 @@
       ],
       "earliestPublishedAt": 1794359040000,
       "latestPublishedAt": 1794359040000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {

@@ -147,15 +147,15 @@
       ],
       "earliestPublishedAt": 1795618920000,
       "latestPublishedAt": 1795618920000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
     "id": "item_d95ca54e56373f3c",
     "type": "news",
     "title": "거스 포옛, 깜짝 발언 \"홍명보 물러난 후 韓 맡을 엄청난 기회라고 판단...",
-    "summary": "월드컵이 끝난 뒤 홍명보 감독이 물러났고, 나는 대표팀 감독직을 맡을 엄청난 기회라고 판단했다\"고 입을... 대한 축구협회 는 지난 9월 1일 전례 없는 공개 채용을 거쳐 로베르트 모레노 임시 감독을 선임했다. 이 과정에서...",
+    "summary": "그런데 어느 날 아침, 더 이상 감독 후보 에 포함되지 않았단 전화를 받았다\"고 덧붙였다. 대한 축구협회 는 지난 9월 1일 전례 없는 공개 채용을 거쳐 로베르트 모레노 임시 감독 을 선임했다. 이 과정에서 포옛 감독 을 필두로...",
     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553732036",
     "originalUrl": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553732036",
     "publisher": "sportalkorea.com",
@@ -164,10 +164,8 @@
     "matchedKeywords": [
       "홍명보",
       "대한 축구협회",
-      "대표팀 감독",
       "감독",
-      "선임",
-      "감독직"
+      "선임"
     ],
     "discoveryQueries": [
       "\"홍명보\" 대한축구협회",
@@ -186,7 +184,7 @@
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 21,
+    "relevanceScore": 18,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -204,8 +202,8 @@
       ],
       "earliestPublishedAt": 1795615320000,
       "latestPublishedAt": 1795615320000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -265,6 +263,30 @@
     }
   },
   {
+    "id": "item_66f32688e40f3ea4",
+    "type": "news",
+    "title": "계약 만료 앞두고 모레노 감독 '자화자찬'…거취는 불투명",
+    "summary": "현재 대한축구협회 전력강화위원회(전강위)가 모레노 감독에 대한 평가를 진행 중인 가운데 협회 장... 새로 공모하더라도 더 나은 지도자 를 영입할 수 있다는 보장이 없다는 이유에서다. 반면 월드컵까지 대표팀을...",
+    "url": "https://www.hankyung.com/article/2026112505657",
+    "originalUrl": "https://www.hankyung.com/article/2026112505657",
+    "publisher": "hankyung.com",
+    "publishedAt": "2026-11-25T12:05:00.000Z",
+    "collectedAt": "2026-12-02T22:04:24.182Z",
+    "matchedKeywords": [
+      "대한축구협회"
+    ],
+    "discoveryQueries": [
+      "대한축구협회 지도자 제도"
+    ],
+    "issueTags": [],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 6,
+    "relevanceTier": "secondary",
+    "labels": []
+  },
+  {
     "id": "item_db41eead8c15a588",
     "type": "news",
     "title": "한국 축구 차기 사령탑은 안갯속, 이정효의 대답은 명확했다...'국가대표...",
@@ -314,16 +336,15 @@
     "id": "item_435a8ec3e6abe54e",
     "type": "news",
     "title": "반복된 졸전에도 블로그엔 ‘자화자찬’···한국 축구 정식 사령탑 노...",
-    "summary": "하지만 차기 대한 축구협회 장 선거가 선거 제도 개편 문제로 연내 개최가 무산되면서 상황이 복잡해졌다. 회장 대행 체제인 현 집행부 가 새 정식 감독 선임을 밀어붙이기에는 부담이 있고, 내년 3월 A매치를 앞두고...",
+    "summary": "하지만 차기 대한축구협회 장 선거가 선거 제도 개편 문제로 연내 개최가 무산되면서 상황이 복잡해졌다.... 새 사령탑을 공모하더라도 모레노보다 나은 지도자 를 데려온다는 보장이 없는 만큼 선수단의 연속성을 위해...",
     "url": "https://www.khan.co.kr/article/202611252034001",
     "originalUrl": "https://www.khan.co.kr/article/202611252034001",
     "publisher": "khan.co.kr",
     "publishedAt": "2026-11-25T11:34:00.000Z",
     "collectedAt": "2026-11-27T14:22:22.965Z",
     "matchedKeywords": [
-      "대한 축구협회",
-      "제도 개편",
-      "집행부"
+      "대한축구협회",
+      "제도 개편"
     ],
     "discoveryQueries": [
       "대한축구협회 지도자 제도",
@@ -333,13 +354,12 @@
       "축구협회 집행부"
     ],
     "issueTags": [
-      "statute-revision",
-      "kfa-executives"
+      "statute-revision"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 14,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -355,8 +375,8 @@
       ],
       "earliestPublishedAt": 1795606440000,
       "latestPublishedAt": 1795606440000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -409,8 +429,8 @@
       ],
       "earliestPublishedAt": 1795600920000,
       "latestPublishedAt": 1795600920000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -466,16 +486,15 @@
     "id": "item_b0d6506999a17489",
     "type": "news",
     "title": "‘자화자찬 블로그’ 모레노 최종 거취는?···전강위 6경기 면밀 분석...",
-    "summary": "차기 대한 축구협회 장 선거가 선거 제도 개편 진통 속에 연내 개최가 무산되면서 내년 3월 A매치 이전에도 새 집행부 가 출범할 수 있을지 불투명해진 탓이다. 회장 대행 체제인 현 집행부 가 새 정식 감독 선임 작업을...",
+    "summary": "차기 대한축구협회 장 선거가 선거 제도 개편 진통 속에 연내 개최가 무산되면서 내년 3월 A매치 이전에도 새... 일각에서는 새 사령탑을 공모해 뽑더라도 모레노보다 나은 지도자 를 데려온다는 보장이 없고 선수단...",
     "url": "https://sports.khan.co.kr/article/202611251624013?pt=nv",
     "originalUrl": "https://sports.khan.co.kr/article/202611251624013?pt=nv",
     "publisher": "sports.khan.co.kr",
     "publishedAt": "2026-11-25T07:25:00.000Z",
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
-      "대한 축구협회",
-      "제도 개편",
-      "집행부"
+      "대한축구협회",
+      "제도 개편"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -491,13 +510,12 @@
       "축구협회장"
     ],
     "issueTags": [
-      "statute-revision",
-      "kfa-executives"
+      "statute-revision"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 14,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -513,25 +531,23 @@
       ],
       "earliestPublishedAt": 1795591500000,
       "latestPublishedAt": 1795591500000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
     "id": "item_0126093ad57d7266",
     "type": "news",
     "title": "모레노 감독 거취 이번 주 윤곽…전강위, 2차 평가회 진행",
-    "summary": "대한축구협회 전력강화위원회(위원장 현영민·이하 전강위)는 25일 오후 서울 모처에서 비공개회의를 열고... 축구협회 는 2026 북중미 월드컵 조별리그 탈락 이후 홍명보 전 감독이 사퇴하자 스페인 출신 모레노 감독을...",
+    "summary": "대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 25일 오후 서울 모처에서 비공개회의를 열고 모레노 감독의 계약 연장 여부를 논의한다. 축구협회 관계자는 이날 \"전강위 위원들이 오늘 오후 모처에 모여...",
     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000086630",
     "originalUrl": "https://www.jnilbo.com/news/articleView.html?idxno=90000086630",
     "publisher": "jnilbo.com",
     "publishedAt": "2026-11-25T07:20:00.000Z",
     "collectedAt": "2026-11-29T03:17:05.302Z",
     "matchedKeywords": [
-      "대한축구협회",
-      "홍명보",
-      "현영민",
-      "사퇴"
+      "대한 축구협회",
+      "현영민"
     ],
     "discoveryQueries": [
       "\"현영민\" 대한축구협회",
@@ -543,12 +559,11 @@
     ],
     "issueTags": [],
     "personTags": [
-      "person_hong_myung_bo",
       "person_hyun_young_min"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 14,
+    "relevanceScore": 9,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -566,8 +581,8 @@
       ],
       "earliestPublishedAt": 1795591200000,
       "latestPublishedAt": 1795591200000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -626,8 +641,8 @@
       ],
       "earliestPublishedAt": 1795589520000,
       "latestPublishedAt": 1795589520000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -689,15 +704,14 @@
     "id": "item_20391519a44d5200",
     "type": "news",
     "title": "'27일 계약 만료' 모레노 감독, 거취는 어떻게...전력강화위원회, 25일 2...",
-    "summary": "대한축구협회 전력강화위원회는 25일 서울 모처에서 현영민 위원장 주재로 비공개 회의를 열고 모레노 감독... 지난 7월 2026 국제 축구 연맹(FIFA) 북중미 월드컵 조별리그 탈락 이후 홍명보 전 감독의 뒤를 이어 대표팀...",
+    "summary": "대한 축구협회 전력강화위원회는 25일 서울 모처에서 현영민 위원장 주재로 비공개 회의를 열고 모레노 감독 체제에서 치른 A매치 6경기를 종합적으로 평가한다. 지난 18일 대표팀 귀국 직후 진행한 회의에 이은 두 번째...",
     "url": "http://www.osen.co.kr/article/G1112914774",
     "originalUrl": "http://www.osen.co.kr/article/G1112914774",
     "publisher": "osen.co.kr",
     "publishedAt": "2026-11-25T06:09:00.000Z",
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
-      "대한축구협회",
-      "홍명보",
+      "대한 축구협회",
       "현영민",
       "현영민 위원장"
     ],
@@ -719,12 +733,11 @@
     ],
     "issueTags": [],
     "personTags": [
-      "person_hong_myung_bo",
       "person_hyun_young_min"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 12,
+    "relevanceScore": 9,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -742,8 +755,8 @@
       ],
       "earliestPublishedAt": 1795586940000,
       "latestPublishedAt": 1795586940000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -854,8 +867,8 @@
       ],
       "earliestPublishedAt": 1795586160000,
       "latestPublishedAt": 1795586160000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1093,8 +1106,8 @@
       ],
       "earliestPublishedAt": 1795583160000,
       "latestPublishedAt": 1795583160000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1143,8 +1156,8 @@
       ],
       "earliestPublishedAt": 1795582920000,
       "latestPublishedAt": 1795582920000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1198,8 +1211,8 @@
       ],
       "earliestPublishedAt": 1795582920000,
       "latestPublishedAt": 1795582920000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1253,8 +1266,8 @@
       ],
       "earliestPublishedAt": 1795576440000,
       "latestPublishedAt": 1795576440000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1310,8 +1323,8 @@
       ],
       "earliestPublishedAt": 1795575180000,
       "latestPublishedAt": 1795575180000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1426,8 +1439,8 @@
       ],
       "earliestPublishedAt": 1795573440000,
       "latestPublishedAt": 1795573440000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1484,8 +1497,8 @@
       ],
       "earliestPublishedAt": 1795573080000,
       "latestPublishedAt": 1795573080000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1625,8 +1638,8 @@
       ],
       "earliestPublishedAt": 1795570320000,
       "latestPublishedAt": 1795570320000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1808,8 +1821,8 @@
       ],
       "earliestPublishedAt": 1795568640000,
       "latestPublishedAt": 1795568640000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {

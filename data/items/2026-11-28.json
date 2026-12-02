@@ -408,8 +408,8 @@
       ],
       "earliestPublishedAt": 1795845120000,
       "latestPublishedAt": 1795845120000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -471,8 +471,8 @@
       ],
       "earliestPublishedAt": 1795842420000,
       "latestPublishedAt": 1795842420000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -534,27 +534,28 @@
       ],
       "earliestPublishedAt": 1795838400000,
       "latestPublishedAt": 1795838400000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
     "id": "item_2f37ae3ba4e9a60a",
     "type": "news",
     "title": "유승민 체육회장, FIFA·AFC 실사단 직접 만난다…\"충돌 부분 조율하겠다...",
-    "summary": "FIFA와 AFC 공동대표단은 다음 달 4일과 5일 서울을 방문해 축구협회 와 K- 축구 혁신위원회 관계자 등을 만나 정관 개정 과 차기 회장 선거 문제를 논의할 예정입니다. 정몽규 전 회장이 지난 7월 물러난 뒤 수장 공백이...",
+    "summary": "FIFA와 AFC 공동대표단은 다음 달 4일과 5일 서울을 방문해 축구협회와 K-축구혁신위원회 관계자 등을 만나 정관 개정과 차기 회장 선거 문제를 논의할 예정입니다. 정몽규 전 회장이 지난 7월 물러난 뒤 수장 공백이...",
     "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008867819&plink=ORI",
     "originalUrl": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008867819&plink=ORI",
     "publisher": "news.sbs.co.kr",
     "publishedAt": "2026-11-28T03:57:00.000Z",
     "collectedAt": "2026-11-28T04:57:50.586Z",
     "matchedKeywords": [
+      "K-축구혁신위원회",
       "축구협회",
       "회장 선거",
       "정관",
       "정관 개정",
+      "축구혁신위",
       "혁신위원회",
-      "축구 혁신",
       "정몽규"
     ],
     "discoveryQueries": [
@@ -581,7 +582,7 @@
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 20,
+    "relevanceScore": 23,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -599,15 +600,15 @@
       ],
       "earliestPublishedAt": 1795838220000,
       "latestPublishedAt": 1795838220000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
     "id": "item_1f209e8d963e0c72",
     "type": "news",
     "title": "FIFA 실사단, 유승민 대한체육회장과 접견…축구협회장 선거 등 논의",
-    "summary": "FIFA·AFC 실사단은 다음 달 4일부터 5일까지 서울에서 축구협회 관계자와 대의원 들을 비롯해 K- 축구 혁신위원들을 만나 축구협회 정관 개정 계획과 신임 회장 선거 문제를 논의하기로 했습니다. 현재 축구협회 장직은...",
+    "summary": "유 회장은 박지성 과 함께 지난 8월 정부 주도로 만들어진 K-축구 혁신위원회 공동위원장을 맡고 있는데... 앞서 K-축구 혁신위원회는 한국 축구 거버넌스 개혁을 위해 차기 축구협회장 선거 부터 선거 인단을 2만여...",
     "url": "http://www.yonhapnewstv.co.kr/news/AKR202611281245355O1",
     "originalUrl": "http://www.yonhapnewstv.co.kr/news/AKR202611281245355O1",
     "publisher": "yonhapnewstv.co.kr",
@@ -615,11 +616,10 @@
     "collectedAt": "2026-11-28T04:57:50.586Z",
     "matchedKeywords": [
       "회장 선거",
-      "축구협회",
-      "대의원",
-      "정관",
-      "정관 개정",
-      "축구 혁신"
+      "축구협회장",
+      "혁신위원회",
+      "축구 혁신",
+      "박지성"
     ],
     "discoveryQueries": [
       "\"박지성\" 대한축구협회",
@@ -644,15 +644,17 @@
     ],
     "issueTags": [
       "election",
-      "electoral-college",
-      "statute-revision",
       "innovation-committee"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_park_ji_sung"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 31,
-    "labels": [],
+    "relevanceScore": 34,
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -666,15 +668,15 @@
       ],
       "earliestPublishedAt": 1795837560000,
       "latestPublishedAt": 1795837560000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
     "id": "item_38cc7f8d04a4b1ca",
     "type": "news",
     "title": "정부 주도 축구 개혁에 제동 건 FIFA…유승민 회장 직접 만난다",
-    "summary": "정부 주도로 추진돼 온 대한 축구협회 선거 제도 개편 에 FIFA와 AFC가 제동을 건 가운데 대한체육회 운영 규정과 국제 축구 기구의 권고사항이 충돌하는 부분을 조율하겠다는 것이다. 유 회장은 28일 FIFA·AFC 실사단과의...",
+    "summary": "대한 축구협회 선거 제도 개편에 FIFA와 AFC가 제동을 건 가운데 대한체육회 운영 규정 과 국제 축구 기구의... 만나 축구협회 정관 개정 과 차기 회장 선거 문제를 논의할 예정이다. 앞서 FIFA는 지난 8월에도 축구협회 에 K...",
     "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/28/2026112890045.html",
     "originalUrl": "https://news.tvchosun.com/site/data/html_dir/2026/11/28/2026112890045.html",
     "publisher": "news.tvchosun.com",
@@ -682,6 +684,9 @@
     "collectedAt": "2026-11-28T04:57:50.586Z",
     "matchedKeywords": [
       "대한 축구협회",
+      "회장 선거",
+      "정관",
+      "정관 개정",
       "제도 개편"
     ],
     "discoveryQueries": [
@@ -704,12 +709,13 @@
       "K-축구혁신위원회"
     ],
     "issueTags": [
+      "election",
       "statute-revision"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 16,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -725,8 +731,8 @@
       ],
       "earliestPublishedAt": 1795836480000,
       "latestPublishedAt": 1795836480000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -793,15 +799,15 @@
       ],
       "earliestPublishedAt": 1795836480000,
       "latestPublishedAt": 1795836480000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
     "id": "item_189d0eb030ec167e",
     "type": "news",
     "title": "유승민 체육회장, FIFA 실사단 만난다…\"충돌 부분 조율하겠다\"",
-    "summary": "FIFA·AFC 실사단, 12월 4∼5일 방한해 축구협회 정관 개정 논의 유승민 대한체육회장이 다음 달 방한하는 국제축구연맹(FIFA)·아시아축구연맹(AFC) 실사단을 직접 만난다. 유 회장은 28일 연합뉴스와 통화에서 정부 주도로...",
+    "summary": "FIFA·AFC 실사단, 12월 4∼5일 방한해 축구협회 정관 개정 논의 유승민 대한체육회장이 다음 달 방한하는... 그는 사안이 ' 축구 계 일'인 만큼, 박지성 K- 축구 혁신위원회(K-혁신위) 공동위원장 등 축구 인들이 나서는 게...",
     "url": "https://www.yna.co.kr/view/AKR20261128030200007?input=1195m",
     "originalUrl": "https://www.yna.co.kr/view/AKR20261128030200007?input=1195m",
     "publisher": "yna.co.kr",
@@ -810,7 +816,11 @@
     "matchedKeywords": [
       "축구협회",
       "정관",
-      "정관 개정"
+      "정관 개정",
+      "K-혁신위",
+      "혁신위원회",
+      "축구 혁신",
+      "박지성"
     ],
     "discoveryQueries": [
       "\"박지성\" 선거",
@@ -831,14 +841,19 @@
       "K-축구혁신위원회"
     ],
     "issueTags": [
-      "statute-revision"
+      "statute-revision",
+      "innovation-committee"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_park_ji_sung"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 9,
+    "relevanceScore": 16,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -852,22 +867,22 @@
       ],
       "earliestPublishedAt": 1795835940000,
       "latestPublishedAt": 1795835940000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
     "id": "item_fe616862f0c11f8c",
     "type": "news",
     "title": "보복운전 논란에 자취 감췄던 축구 국가대표 출신 방송인… 한 달 만에...",
-    "summary": "한국 축구 계 현안을 두고 직설적인 발언을 내놓기도 했다. 2024년 홍명보 감독 선임 과정에서 공정성 논란이 불거지자 대한 축구협회 의 감독 선임 절차와 조직 운영 방식을 공개적으로 비판했다.",
+    "summary": "앞으로도 좋은 콘텐츠로 찾아뵐 수 있도록 하겠다\"며 감사 인사를 전했다.김영광 근황. / 유튜브 '나... 2024년 홍명보 감독 선임 과정에서 공정성 논란이 불거지자 대한축구협회의 감독 선임 절차와 조직 운영 방식을...",
     "url": "https://www.wikitree.co.kr/articles/1178548",
     "originalUrl": "https://www.wikitree.co.kr/articles/1178548",
     "publisher": "wikitree.co.kr",
     "publishedAt": "2026-11-28T01:06:00.000Z",
     "collectedAt": "2026-11-28T04:57:50.586Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "감독 선임",
       "감독",
       "선임",
@@ -909,8 +924,8 @@
       ],
       "earliestPublishedAt": 1795827960000,
       "latestPublishedAt": 1795827960000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   }
 ]

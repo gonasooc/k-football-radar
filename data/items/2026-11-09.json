@@ -494,8 +494,8 @@
       ],
       "earliestPublishedAt": 1794228360000,
       "latestPublishedAt": 1794228360000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1291,8 +1291,8 @@
       ],
       "earliestPublishedAt": 1794215940000,
       "latestPublishedAt": 1794215940000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -1408,7 +1408,7 @@
     "id": "item_d1d239390ec3320c",
     "type": "news",
     "title": "[포커스] KFA 회장선거, 왜 '내년 3월 안에 치러야 한다'는 말이 나올까",
-    "summary": "이용수 대한축구협회장 직무대행이 국정 감사 에서 공표한 12월 18일 회장 선거 일정이 국제축구연맹(FIFA)의... 정몽규 전 대한축구협회장이 사임한 날짜는 지난 7월 6일이다. 기존 대한체육회 규정에 따르면 회장 궐위 시...",
+    "summary": "이용수 대한축구협회장 직무대행이 국정 감사 에서 공표한 12월 18일 회장 선거 일정이 국제축구연맹(FIFA)의 정관 개정 불허 입장으로 불투명해졌다. 논란의 출발점은 선거인단 확대다. 대한축구협회는 선거인단을 약 2만...",
     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1018890",
     "originalUrl": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1018890",
     "publisher": "spotvnews.co.kr",
@@ -1420,8 +1420,11 @@
       "축구협회장",
       "회장 선거",
       "대한축구협회장",
-      "감사",
-      "정몽규"
+      "선거인단",
+      "선거인",
+      "정관",
+      "정관 개정",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -1452,17 +1455,17 @@
     ],
     "issueTags": [
       "election",
+      "electoral-college",
+      "statute-revision",
       "mcst-audit"
     ],
-    "personTags": [
-      "person_chung_mong_gyu"
-    ],
+    "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 39,
+    "relevanceScore": 46,
     "labels": [
-      "인물 언급",
-      "감사 키워드 포함"
+      "감사 키워드 포함",
+      "선거 키워드 포함"
     ],
     "dedupeState": {
       "version": 1,
@@ -1477,8 +1480,8 @@
       ],
       "earliestPublishedAt": 1794207360000,
       "latestPublishedAt": 1794207360000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -2067,8 +2070,8 @@
       ],
       "earliestPublishedAt": 1794188640000,
       "latestPublishedAt": 1794188640000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   },
   {
@@ -2141,8 +2144,8 @@
       ],
       "earliestPublishedAt": 1794186840000,
       "latestPublishedAt": 1794186840000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1796249064182,
+      "latestCollectedAt": 1796249064182
     }
   }
 ]
