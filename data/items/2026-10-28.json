@@ -178,8 +178,8 @@
       ],
       "earliestPublishedAt": 1793224500000,
       "latestPublishedAt": 1793224500000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -513,8 +513,8 @@
       ],
       "earliestPublishedAt": 1793181180000,
       "latestPublishedAt": 1793181180000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -1400,14 +1400,20 @@
     "id": "item_643ec503b85f6543",
     "type": "news",
     "title": "\"호통 대신 숫자로 승부\"…조계원, 문체위 국감 흔든 '현미경 질의'",
-    "summary": "국회 문화체육관광위원회 국정 감사 에서 더불어민주당 조계원 의원(전남광주 여수을)이 구체적인 수치와 실질적 대안을 앞세운 '현미경 정책 질의'로 주목받았다. 청문회와 국감을 잇달아 비운 축구협회 전 임원부터...",
+    "summary": "국회 문화체육관광위원회 국정 감사 에서 더불어민주당 조계원 의원(전남광주 여수을)이 구체적인 수치와... '홍명보 감독 선임 논란'의 중심인 이임생 전 대한축구협회 기술총괄이사가 청문회에 이어 국감마저...",
     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000077477",
     "originalUrl": "https://www.jnilbo.com/news/articleView.html?idxno=90000077477",
     "publisher": "jnilbo.com",
     "publishedAt": "2026-10-28T03:50:00.000Z",
     "collectedAt": "2026-10-28T06:19:49.513Z",
     "matchedKeywords": [
-      "축구협회",
+      "대한축구협회",
+      "감독 선임",
+      "감독",
+      "선임",
+      "홍명보",
+      "이임생",
+      "이임생 전 대한축구협회",
       "감사",
       "청문회"
     ],
@@ -1425,13 +1431,19 @@
       "축구협회 임원",
       "축구협회 전무"
     ],
-    "issueTags": [],
-    "personTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
+    "personTags": [
+      "person_hong_myung_bo",
+      "person_lee_im_saeng"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 7,
+    "relevanceScore": 20,
     "relevanceTier": "secondary",
     "labels": [
+      "인물 언급",
       "감사 키워드 포함"
     ],
     "dedupeState": {
@@ -1447,8 +1459,8 @@
       ],
       "earliestPublishedAt": 1793159400000,
       "latestPublishedAt": 1793159400000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -1541,8 +1553,8 @@
       ],
       "earliestPublishedAt": 1793157660000,
       "latestPublishedAt": 1793157660000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {

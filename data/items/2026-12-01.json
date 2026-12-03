@@ -146,7 +146,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.wikitree.co.kr/articles/1179552"
+      ],
+      "stories": [
+        "news|news|계약 끝난 모레노 감독…오늘 한국 축구대표팀 관련 중대 소식 나온다|wikitree.co.kr|2026-12-01T22:12:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|계약 끝난 모레노 감독…오늘 한국 축구대표팀 관련 중대 소식 나온다|wikitree.co.kr"
+      ],
+      "earliestPublishedAt": 1796163120000,
+      "latestPublishedAt": 1796163120000,
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
+    }
   },
   {
     "id": "item_fc45f3e518937f65",
@@ -198,8 +214,8 @@
       ],
       "earliestPublishedAt": 1796162700000,
       "latestPublishedAt": 1796162700000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -460,13 +476,29 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://news.tf.co.kr/read/soccer/2395769.htm"
+      ],
+      "stories": [
+        "news|news|열일곱 살의 '눈물', 한국 축구 어른들의 '성적표'다 [박순규의 창]|news.tf.co.kr|2026-12-01T20:52:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|열일곱 살의 '눈물', 한국 축구 어른들의 '성적표'다 [박순규의 창]|news.tf.co.kr"
+      ],
+      "earliestPublishedAt": 1796158320000,
+      "latestPublishedAt": 1796158320000,
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
+    }
   },
   {
     "id": "item_87e79120bd3e998d",
     "type": "news",
     "title": "'모레노호' 운명의 날 밝았다...대한축구협회, 오늘(2일) 오전 11시 긴급...",
-    "summary": "유 회장은 이날 오전 10시 축구협회 관계자 및 대의원 , 이사들과 만나 소통하는 시간을 가질 예정이다. FIFA와 AFC는 오는 4일부터 5일까지 공동대표단을 한국에 파견해 대한 축구협회 의 정관 개정 및 회장 선거 관련...",
+    "summary": "2026 국제축구연맹(FIFA) 북중미 월드컵을 마친 뒤 홍명보 감독이 물러나자 대한축구협회는 공개 채용 절차를... 당초 12월 축구협회장 선거 를 통해 새로운 집행부가 들어설 예정이었던 만큼 모레노 감독의 계약 연장...",
     "url": "http://www.osen.co.kr/article/G1112917326",
     "originalUrl": "http://www.osen.co.kr/article/G1112917326",
     "publisher": "osen.co.kr",
@@ -474,11 +506,10 @@
     "collectedAt": "2026-12-02T00:23:55.521Z",
     "matchedKeywords": [
       "대한축구협회",
-      "대한 축구협회",
+      "축구협회장",
       "회장 선거",
-      "대의원",
-      "정관",
-      "정관 개정"
+      "집행부",
+      "홍명보"
     ],
     "discoveryQueries": [
       "\"홍명보\" 대한축구협회",
@@ -505,15 +536,18 @@
     ],
     "issueTags": [
       "election",
-      "electoral-college",
-      "statute-revision"
+      "kfa-executives"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_hong_myung_bo"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 40,
+    "relevanceScore": 37,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -527,8 +561,8 @@
       ],
       "earliestPublishedAt": 1796154900000,
       "latestPublishedAt": 1796154900000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -721,8 +755,8 @@
       ],
       "earliestPublishedAt": 1796140500000,
       "latestPublishedAt": 1796157240000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -845,7 +879,23 @@
     "relevanceScore": 60,
     "labels": [
       "공식 출처"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://media.kfa.or.kr/bbs/bbs.php?act=bbs_view&con=9632c059c5a3cd23fdcc37cc848932c5&idx=5197"
+      ],
+      "stories": [
+        "official|official|[보도자료] 대한축구협회, 이사회 열고 모레노 감독과 2027 아시안컵까지 재...|kfa 미디어채널|2026-12-01T15:00:00.000Z"
+      ],
+      "nearKeys": [
+        "official|official|[보도자료] 대한축구협회, 이사회 열고 모레노 감독과 2027 아시안컵까지 재...|kfa 미디어채널"
+      ],
+      "earliestPublishedAt": 1796137200000,
+      "latestPublishedAt": 1796137200000,
+      "representativeCollectedAt": 1796334578548,
+      "latestCollectedAt": 1796334578548
+    }
   },
   {
     "id": "item_8845edeaf1924563",
@@ -902,8 +952,8 @@
       ],
       "earliestPublishedAt": 1796137200000,
       "latestPublishedAt": 1796137200000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -1307,7 +1357,23 @@
     "isOfficial": false,
     "relevanceScore": 11,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://news.jtbc.co.kr/article/NB12330812?influxDiv=NAVER"
+      ],
+      "stories": [
+        "news|news|'임시' 꼬리표 떼고 모레노와 동행? 아시안컵까지 연장 '유력'|news.jtbc.co.kr|2026-12-01T11:18:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'임시' 꼬리표 떼고 모레노와 동행? 아시안컵까지 연장 '유력'|news.jtbc.co.kr"
+      ],
+      "earliestPublishedAt": 1796123880000,
+      "latestPublishedAt": 1796123880000,
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
+    }
   },
   {
     "id": "item_df9ccb61c8b0eb7e",
@@ -1393,8 +1459,8 @@
       ],
       "earliestPublishedAt": 1796120880000,
       "latestPublishedAt": 1796120880000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -1497,7 +1563,7 @@
     "id": "item_7bcebfbcd0f5ca5b",
     "type": "news",
     "title": "유승민 체육회장, FIFA·AFC 방한 앞두고 2일 축구협회 방문…선거 제도...",
-    "summary": "4~5일 FIFA·AFC 대표단 면담 전 축구계 의견 먼저 수렴 축구협회 대의원 ·이사 만나 회장 선거 제도 현안 청취 아주경제=강상헌 기자 ksh@ajunews.com 유승민 대한체육회장. [사진=연합뉴스] 유승민 대한체육회장이...",
+    "summary": "앞서 축구협회 는 2026 FIFA 북중미 월드컵 부진과 협회 운영에 대한 불신을 계기로 지난 7월 문체부 주도로 출범한 K- 축구 혁신위원회의 권고를 받아들여 선거 제도 개편을 추진했다. 유 회장과 박지성 이 공동위원장을...",
     "url": "https://www.ajunews.com/view/20261201182916203",
     "originalUrl": "https://www.ajunews.com/view/20261201182916203",
     "publisher": "ajunews.com",
@@ -1505,8 +1571,10 @@
     "collectedAt": "2026-12-02T00:23:55.521Z",
     "matchedKeywords": [
       "축구협회",
-      "회장 선거",
-      "대의원"
+      "제도 개편",
+      "혁신위원회",
+      "축구 혁신",
+      "박지성"
     ],
     "discoveryQueries": [
       "\"박지성\" 대한축구협회",
@@ -1528,15 +1596,19 @@
       "K-축구혁신위원회"
     ],
     "issueTags": [
-      "election",
-      "electoral-college"
+      "statute-revision",
+      "innovation-committee"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_park_ji_sung"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 11,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -1550,8 +1622,8 @@
       ],
       "earliestPublishedAt": 1796117520000,
       "latestPublishedAt": 1796117520000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -1607,8 +1679,8 @@
       ],
       "earliestPublishedAt": 1796116320000,
       "latestPublishedAt": 1796116320000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -1699,7 +1771,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://news.tf.co.kr/read/soccer/2395724.htm"
+      ],
+      "stories": [
+        "news|news|'모레노 운명' 결정할 긴급 이사회, 한국축구 '분수령'…유승민도 축구...|news.tf.co.kr|2026-12-01T08:39:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'모레노 운명' 결정할 긴급 이사회, 한국축구 '분수령'…유승민도 축구...|news.tf.co.kr"
+      ],
+      "earliestPublishedAt": 1796114340000,
+      "latestPublishedAt": 1796114340000,
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
+    }
   },
   {
     "id": "item_aabedd543eaae144",
@@ -1874,7 +1962,7 @@
     "id": "item_4d347a809504672e",
     "type": "news",
     "title": "2일 KFA 긴급 이사회, 모레노 감독 아시안컵까지 동행 '유력'",
-    "summary": "대한 축구협회 는 2일 오전 11시 충남 천안 코리아풋볼파크에서 제9차 긴급 이사회를 열 예정이다. 안건은... 지난 2월 개정 된 대한체육회의 국가대표 선발 및 운영 규정 에 따라, 차기 대표팀 감독 역시 공채로 선발해야...",
+    "summary": "대한 축구협회 는 2일 오전 11시 충남 천안 코리아풋볼파크에서 제9차 긴급 이사회를 열 예정이다. 안건은... 전강위는 최종적으로 모레노 감독과 연장 쪽으로 이용수 회장 직무대행에 보고를 한 것으로 알려졌다. 당초만...",
     "url": "https://www.sportschosun.com/football/2026-12-01/202612010100008060000266",
     "originalUrl": "https://www.sportschosun.com/football/2026-12-01/202612010100008060000266",
     "publisher": "sportschosun.com",
@@ -1922,8 +2010,8 @@
       ],
       "earliestPublishedAt": 1796109240000,
       "latestPublishedAt": 1796109240000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -1984,8 +2072,8 @@
       ],
       "earliestPublishedAt": 1796108400000,
       "latestPublishedAt": 1796108400000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -2039,8 +2127,8 @@
       ],
       "earliestPublishedAt": 1796108280000,
       "latestPublishedAt": 1796108280000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -2298,8 +2386,8 @@
       ],
       "earliestPublishedAt": 1796103720000,
       "latestPublishedAt": 1796103720000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -2386,8 +2474,8 @@
       ],
       "earliestPublishedAt": 1796103600000,
       "latestPublishedAt": 1796103600000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -2475,7 +2563,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.yonhapnewstv.co.kr/news/MYH202612011436435Zp"
+      ],
+      "stories": [
+        "news|news|[단독] 축구협회 내일 긴급 이사회…\"모레노 평가 안건 포함\"|yonhapnewstv.co.kr|2026-12-01T05:37:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[단독] 축구협회 내일 긴급 이사회…\"모레노 평가 안건 포함\"|yonhapnewstv.co.kr"
+      ],
+      "earliestPublishedAt": 1796103420000,
+      "latestPublishedAt": 1796103420000,
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
+    }
   },
   {
     "id": "item_af9edc8c5c801b43",
@@ -2867,7 +2971,7 @@
     "id": "item_e07c485692d70fc4",
     "type": "news",
     "title": "축구협회 내일 긴급 이사회…모레노 감독 재계약 여부 논의",
-    "summary": "로베르트 모레노(스페인) 임시 감독에 대한 평가를 마친 대한 축구협회 가 내일 긴급 이사회를 열고 계약... 후 정몽규 회장이 물러난 뒤 차기 회장 선거마저 연내 무산돼 수 개월째 수장이 공석이 상태다. 차기 집행부에...",
+    "summary": "앞서 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 두 차례 회의를 통해 모레노 임시 감독에... 회장 선거 마저 연내 무산돼 수 개월째 수장이 공석이 상태다. 차기 집행부에 정식 감독 선임을 넘기려던 현...",
     "url": "https://www.newsis.com/view/NISX20261201_0003890596",
     "originalUrl": "https://www.newsis.com/view/NISX20261201_0003890596",
     "publisher": "newsis.com",
@@ -2875,11 +2979,9 @@
     "collectedAt": "2026-12-01T05:07:37.766Z",
     "matchedKeywords": [
       "축구협회",
-      "대한 축구협회",
       "회장 선거",
-      "이사회",
       "집행부",
-      "정몽규"
+      "현영민"
     ],
     "discoveryQueries": [
       "\"정몽규\" 대한축구협회",
@@ -2907,11 +3009,11 @@
       "kfa-executives"
     ],
     "personTags": [
-      "person_chung_mong_gyu"
+      "person_hyun_young_min"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 27,
+    "relevanceScore": 24,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -2929,8 +3031,8 @@
       ],
       "earliestPublishedAt": 1796100480000,
       "latestPublishedAt": 1796100480000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -3124,7 +3226,7 @@
     "id": "item_0685e18a7518b658",
     "type": "news",
     "title": "한국축구에 중요한 내일, '유승민 체육회장과 KFA 대면 소통'+'모레노 선...",
-    "summary": "먼저 축구협회 회장 선거 제도 개혁이 암초를 피해 계속 나아갈 수 있을지 중요한 기로에 서게 된다. K- 축구 혁신위 원회가 주도해 온 선거 제도 개혁을 두고 FIFA와 AFC는 자신들이 갖고 있던 선거 원칙과 부딪친다고 우려를...",
+    "summary": "먼저 축구협회 회장 선거 제도 개혁이 암초를 피해 계속 나아갈 수 있을지 중요한 기로에 서게 된다. K... 2026 북중미 월드컵을 끝으로 홍명보 감독이 물러났고, 축구협회는 회장이 없는 상태에서 장기적으로 팀을 이끌...",
     "url": "http://www.footballist.co.kr/news/articleView.html?idxno=217457",
     "originalUrl": "http://www.footballist.co.kr/news/articleView.html?idxno=217457",
     "publisher": "footballist.co.kr",
@@ -3134,7 +3236,7 @@
       "KFA",
       "축구협회",
       "회장 선거",
-      "축구 혁신"
+      "홍명보"
     ],
     "discoveryQueries": [
       "\"홍명보\" 대한축구협회",
@@ -3160,15 +3262,18 @@
       "KFA"
     ],
     "issueTags": [
-      "election",
-      "innovation-committee"
+      "election"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_hong_myung_bo"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 31,
+    "relevanceScore": 30,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -3182,8 +3287,8 @@
       ],
       "earliestPublishedAt": 1796098980000,
       "latestPublishedAt": 1796098980000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -3310,8 +3415,8 @@
       ],
       "earliestPublishedAt": 1796096580000,
       "latestPublishedAt": 1796096580000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -3427,25 +3532,24 @@
       ],
       "earliestPublishedAt": 1796095920000,
       "latestPublishedAt": 1796095920000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
     "id": "item_ce57351f54328880",
     "type": "news",
     "title": "\"축구협회 관리단체 지정할수도...\" 유승민 회장, 축구계 직접 만난다",
-    "summary": "회원 협회 가 독립적으로 운영돼야 하며 집행부를 뽑을 때도 자율성을 보장받아야 한다고 규정 한다. 정부가... FIFA·AFC 공동대표단은 오는 4~5일 한국을 방문해 축구협회 정관 개정 과 회장 선거 문제를 논의한다. 두 단체는...",
+    "summary": "북중미 월드컵 부진과 축구협회 운영에 대한 불신을 계기로 지난 7월 문화체육관광부 주도로 출범한 K 축구 혁신위원회의 권고를 받아들인 것이다. 유 회장과 박지성 도 혁신위에 참여했다. 선거 일정이 틀어진 건 FIFA와...",
     "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03037286645674256",
     "originalUrl": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03037286645674256",
     "publisher": "edaily.co.kr",
     "publishedAt": "2026-12-01T03:26:00.000Z",
     "collectedAt": "2026-12-01T05:07:37.766Z",
     "matchedKeywords": [
-      "축구협회",
-      "회장 선거",
-      "정관",
-      "정관 개정"
+      "혁신위원회",
+      "축구 혁신",
+      "박지성"
     ],
     "discoveryQueries": [
       "\"박지성\" 대한축구협회",
@@ -3470,15 +3574,18 @@
       "K-축구혁신위원회"
     ],
     "issueTags": [
-      "election",
-      "statute-revision"
+      "innovation-committee"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_park_ji_sung"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 13,
+    "relevanceScore": 7,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -3492,8 +3599,8 @@
       ],
       "earliestPublishedAt": 1796095560000,
       "latestPublishedAt": 1796095560000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -3635,8 +3742,8 @@
       ],
       "earliestPublishedAt": 1796093220000,
       "latestPublishedAt": 1796093220000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {

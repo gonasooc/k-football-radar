@@ -691,8 +691,8 @@
       ],
       "earliestPublishedAt": 1794820260000,
       "latestPublishedAt": 1794820260000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -810,8 +810,8 @@
       ],
       "earliestPublishedAt": 1794816000000,
       "latestPublishedAt": 1794816000000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -916,8 +916,8 @@
       ],
       "earliestPublishedAt": 1794802560000,
       "latestPublishedAt": 1794802560000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -1087,20 +1087,20 @@
     "id": "item_b964db10194882f4",
     "type": "news",
     "title": "[민학수 칼럼] 길 잃은 한국 축구",
-    "summary": "대한축구협회 의 개혁 과정이 그렇다. 정몽규 전 회장 퇴진 이후 정부 주도로 출범한 K- 축구 혁신위원회는... 협회 장 선거인단을 기존 192명에서 약 2만 명으로 늘리고 온라인 투표를 도입하는 방안을 추진했다. 박지성 과...",
+    "summary": "대표팀 내부 갈등설을 해명 하기 위해서였다. 이들은 대화를 통해 서로를 이해하게 됐으며, 개인적 갈등이나... 정몽규 전 회장 퇴진 이후 정부 주도로 출범한 K-축구 혁신위원회는 협회장 선거인단을 기존 192명에서 약 2만...",
     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=883519",
     "originalUrl": "http://www.hansbiz.co.kr/news/articleView.html?idxno=883519",
     "publisher": "hansbiz.co.kr",
     "publishedAt": "2026-11-16T00:32:00.000Z",
     "collectedAt": "2026-11-16T03:09:16.088Z",
     "matchedKeywords": [
-      "대한축구협회",
+      "회장 선거",
       "선거인단",
       "선거인",
       "혁신위원회",
       "축구 혁신",
       "정몽규",
-      "박지성"
+      "해명"
     ],
     "discoveryQueries": [
       "\"박지성\" 대한축구협회",
@@ -1123,19 +1123,20 @@
       "K-축구혁신위원회"
     ],
     "issueTags": [
+      "election",
       "electoral-college",
       "innovation-committee"
     ],
     "personTags": [
-      "person_chung_mong_gyu",
-      "person_park_ji_sung"
+      "person_chung_mong_gyu"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 22,
+    "relevanceScore": 19,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급",
+      "해명 키워드 포함",
       "선거 키워드 포함"
     ],
     "dedupeState": {
@@ -1151,8 +1152,8 @@
       ],
       "earliestPublishedAt": 1794789120000,
       "latestPublishedAt": 1794789120000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   }
 ]

@@ -60,8 +60,8 @@
       ],
       "earliestPublishedAt": 1795995840000,
       "latestPublishedAt": 1795995840000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -134,7 +134,7 @@
     "id": "item_361f5e500e988cbc",
     "type": "news",
     "title": "유승민 회장 \"FIFA·AFC, 축구협회 정상화 발목…고유 권한 행사할 것\"",
-    "summary": "당초 12월 차기 회장 선거를 진행할 예정이었으나 FIFA와 AFC가 축구협회 에 공동 서한을 보내 K- 축구 혁신위 원회가 권고한 선거제도 개혁안에 우려를 나타냈다. 축구협회 는 혁신위 의 권고에 따라 선거인단을 약 2만 명으로...",
+    "summary": "지난 7월 정몽규 전 회장이 물러난 뒤 축구협회 는 이용수 부회장 직무대행 체제로 운영되고 있다. 당초 12월 차기 회장 선거를 진행할 예정이었으나 FIFA와 AFC가 축구협회 에 공동 서한을 보내 K- 축구 혁신위원회가 권고한...",
     "url": "https://www.news1.kr/sports/general-sport/6369533",
     "originalUrl": "https://www.news1.kr/sports/general-sport/6369533",
     "publisher": "news1.kr",
@@ -143,9 +143,10 @@
     "matchedKeywords": [
       "축구협회",
       "회장 선거",
-      "선거인단",
-      "선거인",
-      "축구 혁신"
+      "혁신위원회",
+      "축구 혁신",
+      "부회장",
+      "정몽규"
     ],
     "discoveryQueries": [
       "\"이용수\" 대한축구협회",
@@ -168,16 +169,18 @@
     ],
     "issueTags": [
       "election",
-      "electoral-college",
-      "innovation-committee"
+      "innovation-committee",
+      "kfa-executives"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_chung_mong_gyu"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 17,
+    "relevanceScore": 18,
     "relevanceTier": "secondary",
     "labels": [
-      "선거 키워드 포함"
+      "인물 언급"
     ],
     "dedupeState": {
       "version": 1,
@@ -192,8 +195,8 @@
       ],
       "earliestPublishedAt": 1795986000000,
       "latestPublishedAt": 1795986000000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -245,8 +248,8 @@
       ],
       "earliestPublishedAt": 1795964460000,
       "latestPublishedAt": 1795964460000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
@@ -377,26 +380,21 @@
       ],
       "earliestPublishedAt": 1795921680000,
       "latestPublishedAt": 1795921680000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
     "id": "item_abe8b452f79dca38",
     "type": "news",
     "title": "[아주사설 I 기본·원칙·상식] FIFA·AFC 방한, 한국 축구 쇄신의 계기...",
-    "summary": "대한 축구협회 정관 개정 과 차기 회장 선거 등 한국 축구 의 지배구조 개편 문제를 논의하기 위해서다.... 정부와 대한체육회, 축구협회 도 기관 간 힘겨루기를 경계해야 한다. 국내 체육단체 운영 규정 과 국제 축구 기구의...",
+    "summary": "않도록 제도 적 장치를 마련해야 한다. 회장이 바뀌더라도 조직의 운영 방식이 달라지지 않는다면 개혁은 결국 공염불에 그칠 것이다. 정부와 대한 체육회, 축구협회 도 기관 간 힘겨루기를 경계해야 한다. 국내 체육단체...",
     "url": "https://www.ajunews.com/view/20261129102058224",
     "originalUrl": "https://www.ajunews.com/view/20261129102058224",
     "publisher": "ajunews.com",
     "publishedAt": "2026-11-29T02:18:00.000Z",
     "collectedAt": "2026-11-29T03:17:05.302Z",
-    "matchedKeywords": [
-      "대한 축구협회",
-      "회장 선거",
-      "정관",
-      "정관 개정"
-    ],
+    "matchedKeywords": [],
     "discoveryQueries": [
       "\"정몽규\" 대한축구협회",
       "\"정몽규\" 선거",
@@ -421,14 +419,11 @@
       "축구협회장",
       "K-축구혁신위원회"
     ],
-    "issueTags": [
-      "election",
-      "statute-revision"
-    ],
+    "issueTags": [],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 16,
+    "relevanceScore": 0,
     "labels": [],
     "dedupeState": {
       "version": 1,
@@ -443,8 +438,8 @@
       ],
       "earliestPublishedAt": 1795918680000,
       "latestPublishedAt": 1795918680000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796334576967,
+      "latestCollectedAt": 1796334576967
     }
   },
   {
