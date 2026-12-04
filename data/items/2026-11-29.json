@@ -60,8 +60,8 @@
       ],
       "earliestPublishedAt": 1795995840000,
       "latestPublishedAt": 1795995840000,
-      "representativeCollectedAt": 1796334576967,
-      "latestCollectedAt": 1796334576967
+      "representativeCollectedAt": 1796383011752,
+      "latestCollectedAt": 1796383011752
     }
   },
   {
@@ -195,23 +195,22 @@
       ],
       "earliestPublishedAt": 1795986000000,
       "latestPublishedAt": 1795986000000,
-      "representativeCollectedAt": 1796334576967,
-      "latestCollectedAt": 1796334576967
+      "representativeCollectedAt": 1796383011752,
+      "latestCollectedAt": 1796383011752
     }
   },
   {
     "id": "item_f9f1b6d49f4bc21f",
     "type": "news",
     "title": "K-컬처 시대, 체육은 '뒷전'...왜 체육청이 필요한가 [이영규의 비욘더...",
-    "summary": "한국 축구 의 위상을 높인 차범근을 비롯해, 이후 박찬호와 박세리, 김연아, 박지성 , 손흥민 등 수많은 스포츠... 대한 축구협회 는 수장 공백과 운영을 둘러싼 논란으로 장기간 혼선을 겪고 있고, 체육 행정 전반에서도 현장의...",
+    "summary": "내려지는 정책 적 판단이 현장의 혼란을 키울 수 있다는 사실이다. 특히 대한축구협회 장 선거를 둘러싼... 엘리트 스포츠의 국제 경쟁력 회복은 물론 학교체육과 유소년 선수 육성, 생활체육 활성화, 장애인체육의 접근성...",
     "url": "https://news.tf.co.kr/read/sports/2394688.htm",
     "originalUrl": "https://news.tf.co.kr/read/sports/2394688.htm",
     "publisher": "news.tf.co.kr",
     "publishedAt": "2026-11-29T15:01:00.000Z",
     "collectedAt": "2026-11-29T20:55:15.768Z",
     "matchedKeywords": [
-      "대한 축구협회",
-      "박지성"
+      "대한축구협회"
     ],
     "discoveryQueries": [
       "\"박지성\" 대한축구협회",
@@ -225,16 +224,12 @@
       "축구협회장"
     ],
     "issueTags": [],
-    "personTags": [
-      "person_park_ji_sung"
-    ],
+    "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 9,
+    "relevanceScore": 6,
     "relevanceTier": "secondary",
-    "labels": [
-      "인물 언급"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -248,8 +243,8 @@
       ],
       "earliestPublishedAt": 1795964460000,
       "latestPublishedAt": 1795964460000,
-      "representativeCollectedAt": 1796334576967,
-      "latestCollectedAt": 1796334576967
+      "representativeCollectedAt": 1796383011752,
+      "latestCollectedAt": 1796383011752
     }
   },
   {
@@ -380,8 +375,8 @@
       ],
       "earliestPublishedAt": 1795921680000,
       "latestPublishedAt": 1795921680000,
-      "representativeCollectedAt": 1796334576967,
-      "latestCollectedAt": 1796334576967
+      "representativeCollectedAt": 1796383011752,
+      "latestCollectedAt": 1796383011752
     }
   },
   {
@@ -438,23 +433,26 @@
       ],
       "earliestPublishedAt": 1795918680000,
       "latestPublishedAt": 1795918680000,
-      "representativeCollectedAt": 1796334576967,
-      "latestCollectedAt": 1796334576967
+      "representativeCollectedAt": 1796383011752,
+      "latestCollectedAt": 1796383011752
     }
   },
   {
     "id": "item_00991cb815634af7",
     "type": "news",
     "title": "FIFA·AFC 실사단 방한, 한국 축구 ‘비상 상황’ 들여다본다…KFA, ‘관...",
-    "summary": "서한에는 축구협회 임원진과 대의원, K- 축구 혁신위 원회( 혁신위 )와 면담 계획이 담겼다. 또 정부 및 대한체육회와의 대화도 요구했다. FIFA는 9월에도 축구협회 에 실사단 파견을 공지했다가 내부 일정을 이유로 계획을...",
+    "summary": "서한에는 축구협회 임원 진과 대의원, K-축구혁신위원회(혁신위)와 면담 계획이 담겼다. 또 정부 및 대한체육회와의 대화도 요구했다. FIFA는 9월에도 축구협회에 실사단 파견을 공지했다가 내부 일정을 이유로 계획을...",
     "url": "https://sports.donga.com/sports/article/all/20261128/135107325/1",
     "originalUrl": "https://sports.donga.com/sports/article/all/20261128/135107325/1",
     "publisher": "sports.donga.com",
     "publishedAt": "2026-11-29T00:12:00.000Z",
     "collectedAt": "2026-11-29T03:17:05.302Z",
     "matchedKeywords": [
+      "K-축구혁신위원회",
       "대의원",
-      "축구 혁신"
+      "축구혁신위",
+      "혁신위원회",
+      "임원"
     ],
     "discoveryQueries": [
       "\"이용수\" 대한축구협회",
@@ -482,12 +480,13 @@
     ],
     "issueTags": [
       "electoral-college",
-      "innovation-committee"
+      "innovation-committee",
+      "kfa-executives"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 8,
+    "relevanceScore": 18,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -503,8 +502,8 @@
       ],
       "earliestPublishedAt": 1795911120000,
       "latestPublishedAt": 1795911120000,
-      "representativeCollectedAt": 1796249064182,
-      "latestCollectedAt": 1796249064182
+      "representativeCollectedAt": 1796383011752,
+      "latestCollectedAt": 1796383011752
     }
   }
 ]
