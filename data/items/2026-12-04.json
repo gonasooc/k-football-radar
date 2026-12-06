@@ -62,8 +62,8 @@
       ],
       "earliestPublishedAt": 1796427600000,
       "latestPublishedAt": 1796427600000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -268,8 +268,8 @@
       ],
       "earliestPublishedAt": 1796419800000,
       "latestPublishedAt": 1796419800000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -335,8 +335,8 @@
       ],
       "earliestPublishedAt": 1796415300000,
       "latestPublishedAt": 1796415300000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -403,8 +403,8 @@
       ],
       "earliestPublishedAt": 1796414400000,
       "latestPublishedAt": 1796414400000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -519,8 +519,8 @@
       ],
       "earliestPublishedAt": 1796399160000,
       "latestPublishedAt": 1796399160000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -578,8 +578,8 @@
       ],
       "earliestPublishedAt": 1796398560000,
       "latestPublishedAt": 1796398560000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -860,8 +860,8 @@
       ],
       "earliestPublishedAt": 1796390760000,
       "latestPublishedAt": 1796390760000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -1203,8 +1203,8 @@
       ],
       "earliestPublishedAt": 1796388660000,
       "latestPublishedAt": 1796421660000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -1261,8 +1261,8 @@
       ],
       "earliestPublishedAt": 1796388540000,
       "latestPublishedAt": 1796388540000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -1315,15 +1315,15 @@
       ],
       "earliestPublishedAt": 1796388240000,
       "latestPublishedAt": 1796388240000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
     "id": "item_62c1476a186654e3",
     "type": "news",
     "title": "유승민 체육회장 \"FIFA·AFC도 축구협회장 선거 개혁 공감…TF 만들기로...",
-    "summary": "대한 축구협회 장 선거 제도 개편 을 위해 대한체육회·국제 축구 연맹(FIFA)·아시아 축구 연맹(AFC)이 공동 태스크포스(TF)를 구성하기로 했다. 연내 실시가 무산된 차기 회장 선거를 조속히 치르자는 데에도 뜻을 모았다....",
+    "summary": "K- 축구 혁신위원회(혁신위)가 추진한 대한 축구협회 장 선거 제도 개혁에 여러 차례 제동을 걸고 나선 FIFA와 AFC는 5명으로 실사단을 꾸려 지난 3일 3박4일 일정으로 내한했다. 혁신위는 홍명보 전 대표팀 감독이 이끌던...",
     "url": "https://www.xportsnews.com/article/2226146",
     "originalUrl": "https://www.xportsnews.com/article/2226146",
     "publisher": "xportsnews.com",
@@ -1333,7 +1333,9 @@
       "축구협회장",
       "회장 선거",
       "대한 축구협회",
-      "제도 개편"
+      "혁신위원회",
+      "축구 혁신",
+      "홍명보"
     ],
     "discoveryQueries": [
       "\"박지성\" 대한축구협회",
@@ -1363,13 +1365,17 @@
     ],
     "issueTags": [
       "election",
-      "statute-revision"
+      "innovation-committee"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_hong_myung_bo"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 34,
-    "labels": [],
+    "relevanceScore": 33,
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -1383,8 +1389,8 @@
       ],
       "earliestPublishedAt": 1796388000000,
       "latestPublishedAt": 1796388000000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -1437,8 +1443,8 @@
       ],
       "earliestPublishedAt": 1796387880000,
       "latestPublishedAt": 1796387880000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -1651,7 +1657,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.mdtoday.co.kr/news/articleView.html?idxno=629637"
+      ],
+      "stories": [
+        "news|news|유승민 \"조속하고 공정한 선거\" 합의…fifa·afc와 공동 논의|mdtoday.co.kr|2026-12-04T11:58:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|유승민 \"조속하고 공정한 선거\" 합의…fifa·afc와 공동 논의|mdtoday.co.kr"
+      ],
+      "earliestPublishedAt": 1796385480000,
+      "latestPublishedAt": 1796385480000,
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
+    }
   },
   {
     "id": "youtube_ErzxFltR2Do",
@@ -1911,8 +1933,8 @@
       ],
       "earliestPublishedAt": 1796383320000,
       "latestPublishedAt": 1796383320000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -2242,8 +2264,8 @@
       ],
       "earliestPublishedAt": 1796378280000,
       "latestPublishedAt": 1796378280000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -2313,8 +2335,8 @@
       ],
       "earliestPublishedAt": 1796377320000,
       "latestPublishedAt": 1796377320000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -2435,8 +2457,8 @@
       ],
       "earliestPublishedAt": 1796376300000,
       "latestPublishedAt": 1796376300000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -2500,8 +2522,8 @@
       ],
       "earliestPublishedAt": 1796375640000,
       "latestPublishedAt": 1796375640000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -2549,8 +2571,8 @@
       ],
       "earliestPublishedAt": 1796374920000,
       "latestPublishedAt": 1796374920000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -2780,8 +2802,8 @@
       ],
       "earliestPublishedAt": 1796373060000,
       "latestPublishedAt": 1796373060000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -2978,8 +3000,8 @@
       ],
       "earliestPublishedAt": 1796372340000,
       "latestPublishedAt": 1796372340000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3046,8 +3068,8 @@
       ],
       "earliestPublishedAt": 1796372160000,
       "latestPublishedAt": 1796372160000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3213,8 +3235,8 @@
       ],
       "earliestPublishedAt": 1796371080000,
       "latestPublishedAt": 1796371080000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3315,8 +3337,8 @@
       ],
       "earliestPublishedAt": 1796370300000,
       "latestPublishedAt": 1796370300000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3442,8 +3464,8 @@
       ],
       "earliestPublishedAt": 1796369820000,
       "latestPublishedAt": 1796369820000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3592,8 +3614,8 @@
       ],
       "earliestPublishedAt": 1796369640000,
       "latestPublishedAt": 1796369640000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3636,8 +3658,8 @@
       ],
       "earliestPublishedAt": 1796369280000,
       "latestPublishedAt": 1796369280000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3750,8 +3772,8 @@
       ],
       "earliestPublishedAt": 1796369040000,
       "latestPublishedAt": 1796369040000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3817,8 +3839,8 @@
       ],
       "earliestPublishedAt": 1796368800000,
       "latestPublishedAt": 1796368800000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3881,8 +3903,8 @@
       ],
       "earliestPublishedAt": 1796368680000,
       "latestPublishedAt": 1796368680000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -3938,8 +3960,8 @@
       ],
       "earliestPublishedAt": 1796368620000,
       "latestPublishedAt": 1796368620000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -4130,8 +4152,8 @@
       ],
       "earliestPublishedAt": 1796367720000,
       "latestPublishedAt": 1796367720000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -4387,8 +4409,8 @@
       ],
       "earliestPublishedAt": 1796366940000,
       "latestPublishedAt": 1796366940000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -4502,8 +4524,8 @@
       ],
       "earliestPublishedAt": 1796366760000,
       "latestPublishedAt": 1796366760000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -4565,8 +4587,8 @@
       ],
       "earliestPublishedAt": 1796366700000,
       "latestPublishedAt": 1796366700000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -4626,8 +4648,8 @@
       ],
       "earliestPublishedAt": 1796366700000,
       "latestPublishedAt": 1796366700000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -4737,8 +4759,8 @@
       ],
       "earliestPublishedAt": 1796366160000,
       "latestPublishedAt": 1796366160000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -4785,8 +4807,8 @@
       ],
       "earliestPublishedAt": 1796366100000,
       "latestPublishedAt": 1796366100000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -5203,8 +5225,8 @@
       ],
       "earliestPublishedAt": 1796365020000,
       "latestPublishedAt": 1796365020000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -5358,8 +5380,8 @@
       ],
       "earliestPublishedAt": 1796364900000,
       "latestPublishedAt": 1796364900000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -5518,8 +5540,8 @@
       ],
       "earliestPublishedAt": 1796364600000,
       "latestPublishedAt": 1796364600000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -5585,8 +5607,8 @@
       ],
       "earliestPublishedAt": 1796364540000,
       "latestPublishedAt": 1796364540000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -5628,8 +5650,8 @@
       ],
       "earliestPublishedAt": 1796364360000,
       "latestPublishedAt": 1796364360000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -5793,8 +5815,8 @@
       ],
       "earliestPublishedAt": 1796363640000,
       "latestPublishedAt": 1796363640000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -5998,8 +6020,8 @@
       ],
       "earliestPublishedAt": 1796362200000,
       "latestPublishedAt": 1796362200000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6058,8 +6080,8 @@
       ],
       "earliestPublishedAt": 1796362020000,
       "latestPublishedAt": 1796362020000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6211,8 +6233,8 @@
       ],
       "earliestPublishedAt": 1796361840000,
       "latestPublishedAt": 1796361840000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6276,8 +6298,8 @@
       ],
       "earliestPublishedAt": 1796361780000,
       "latestPublishedAt": 1796361780000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6320,8 +6342,8 @@
       ],
       "earliestPublishedAt": 1796361720000,
       "latestPublishedAt": 1796361720000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6420,8 +6442,8 @@
       ],
       "earliestPublishedAt": 1796361420000,
       "latestPublishedAt": 1796361420000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6531,8 +6553,8 @@
       ],
       "earliestPublishedAt": 1796361300000,
       "latestPublishedAt": 1796361300000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6639,8 +6661,8 @@
       ],
       "earliestPublishedAt": 1796361240000,
       "latestPublishedAt": 1796361240000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6682,8 +6704,8 @@
       ],
       "earliestPublishedAt": 1796361120000,
       "latestPublishedAt": 1796361120000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6784,8 +6806,8 @@
       ],
       "earliestPublishedAt": 1796361120000,
       "latestPublishedAt": 1796361120000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -6900,8 +6922,8 @@
       ],
       "earliestPublishedAt": 1796360940000,
       "latestPublishedAt": 1796360940000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7022,8 +7044,8 @@
       ],
       "earliestPublishedAt": 1796360640000,
       "latestPublishedAt": 1796360640000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7066,8 +7088,8 @@
       ],
       "earliestPublishedAt": 1796360640000,
       "latestPublishedAt": 1796360640000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7199,8 +7221,8 @@
       ],
       "earliestPublishedAt": 1796360340000,
       "latestPublishedAt": 1796360340000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7337,8 +7359,8 @@
       ],
       "earliestPublishedAt": 1796359980000,
       "latestPublishedAt": 1796359980000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7385,8 +7407,8 @@
       ],
       "earliestPublishedAt": 1796359680000,
       "latestPublishedAt": 1796359680000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7672,8 +7694,8 @@
       ],
       "earliestPublishedAt": 1796356680000,
       "latestPublishedAt": 1796356680000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7732,8 +7754,8 @@
       ],
       "earliestPublishedAt": 1796356200000,
       "latestPublishedAt": 1796356200000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7785,8 +7807,8 @@
       ],
       "earliestPublishedAt": 1796356140000,
       "latestPublishedAt": 1796356140000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7845,8 +7867,8 @@
       ],
       "earliestPublishedAt": 1796355900000,
       "latestPublishedAt": 1796355900000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7904,8 +7926,8 @@
       ],
       "earliestPublishedAt": 1796355720000,
       "latestPublishedAt": 1796355720000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -7994,8 +8016,8 @@
       ],
       "earliestPublishedAt": 1796355600000,
       "latestPublishedAt": 1796355600000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -8050,8 +8072,8 @@
       ],
       "earliestPublishedAt": 1796355600000,
       "latestPublishedAt": 1796355600000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -8097,8 +8119,8 @@
       ],
       "earliestPublishedAt": 1796355120000,
       "latestPublishedAt": 1796355120000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -8805,8 +8827,8 @@
       ],
       "earliestPublishedAt": 1796353920000,
       "latestPublishedAt": 1796353920000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -8871,8 +8893,8 @@
       ],
       "earliestPublishedAt": 1796353860000,
       "latestPublishedAt": 1796353860000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -8930,8 +8952,8 @@
       ],
       "earliestPublishedAt": 1796353800000,
       "latestPublishedAt": 1796353800000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -8982,8 +9004,8 @@
       ],
       "earliestPublishedAt": 1796353680000,
       "latestPublishedAt": 1796353680000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -9082,8 +9104,8 @@
       ],
       "earliestPublishedAt": 1796353680000,
       "latestPublishedAt": 1796353680000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -9186,8 +9208,8 @@
       ],
       "earliestPublishedAt": 1796353020000,
       "latestPublishedAt": 1796353020000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -9231,8 +9253,8 @@
       ],
       "earliestPublishedAt": 1796352360000,
       "latestPublishedAt": 1796352360000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -9611,8 +9633,8 @@
       ],
       "earliestPublishedAt": 1796352120000,
       "latestPublishedAt": 1796352120000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -9697,8 +9719,8 @@
       ],
       "earliestPublishedAt": 1796350500000,
       "latestPublishedAt": 1796350500000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -9789,8 +9811,8 @@
       ],
       "earliestPublishedAt": 1796348160000,
       "latestPublishedAt": 1796348160000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -9839,8 +9861,8 @@
       ],
       "earliestPublishedAt": 1796347200000,
       "latestPublishedAt": 1796347200000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -9948,8 +9970,8 @@
       ],
       "earliestPublishedAt": 1796346600000,
       "latestPublishedAt": 1796346600000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -10002,8 +10024,8 @@
       ],
       "earliestPublishedAt": 1796344260000,
       "latestPublishedAt": 1796344260000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   },
   {
@@ -10053,8 +10075,8 @@
       ],
       "earliestPublishedAt": 1796342880000,
       "latestPublishedAt": 1796342880000,
-      "representativeCollectedAt": 1796549332504,
-      "latestCollectedAt": 1796549332504
+      "representativeCollectedAt": 1796580986631,
+      "latestCollectedAt": 1796580986631
     }
   }
 ]
