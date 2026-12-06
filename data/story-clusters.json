@@ -2,22 +2,6 @@
   "version": 1,
   "clusters": [
     {
-      "id": "story_7b0ebe264d1e2bead57d",
-      "seedItemId": "item_4148d4c710546426",
-      "memberIds": [
-        "item_4148d4c710546426",
-        "item_1948ded19be16e92"
-      ]
-    },
-    {
-      "id": "story_59dbaf4beb316403abb1",
-      "seedItemId": "item_9036da3ab923bf49",
-      "memberIds": [
-        "item_9036da3ab923bf49",
-        "item_9ce54de3083bdefb"
-      ]
-    },
-    {
       "id": "story_ee1316e79fd3dbb9f9a6",
       "seedItemId": "item_d576a6b652c625c7",
       "memberIds": [
@@ -495,7 +479,7 @@
       "memberIds": [
         "item_5f7c0fcaf5277c7d",
         "item_b5c491156e488bc3",
-        "item_3ec00381f09d94e0"
+        "item_e9e8d46bbf9a7095"
       ]
     },
     {
@@ -620,7 +604,8 @@
       "seedItemId": "item_656da39b621a5533",
       "memberIds": [
         "item_656da39b621a5533",
-        "item_2c0fb1f7124159e3"
+        "item_2c0fb1f7124159e3",
+        "item_3ec00381f09d94e0"
       ]
     },
     {
@@ -630,14 +615,6 @@
         "item_3604c12b929eb1bc",
         "item_9822b843fcbce0d9",
         "item_573039f5663e3077"
-      ]
-    },
-    {
-      "id": "story_0f8cab777e18043f16b7",
-      "seedItemId": "item_e9e8d46bbf9a7095",
-      "memberIds": [
-        "item_e9e8d46bbf9a7095",
-        "item_cb72d3d73d7bdd98"
       ]
     },
     {
@@ -2292,15 +2269,14 @@
       "seedItemId": "item_d4dd96a8fe826321",
       "memberIds": [
         "item_d4dd96a8fe826321",
-        "item_48aecd902bd8d76f",
+        "item_bf6f11f48aee1707",
         "item_c3b1cdede7ab3899"
       ]
     },
     {
-      "id": "story_8af96902e6e1282136fb",
-      "seedItemId": "item_bf6f11f48aee1707",
+      "id": "story_94fa8932172518c483cc",
+      "seedItemId": "item_0761023cd6513dae",
       "memberIds": [
-        "item_bf6f11f48aee1707",
         "item_0761023cd6513dae",
         "item_e4b488a4199613b3"
       ]
@@ -2492,9 +2468,7 @@
       "seedItemId": "item_3ebb06ce91edc3de",
       "memberIds": [
         "item_3ebb06ce91edc3de",
-        "item_e971d2124018bd58",
-        "item_223bba3f6bbe524b",
-        "item_e0df27352a464b31"
+        "item_8463074183491026"
       ]
     },
     {
@@ -2511,7 +2485,8 @@
       "seedItemId": "item_b27068a6b6735e92",
       "memberIds": [
         "item_b27068a6b6735e92",
-        "item_ecdfc9b26a3bb59a"
+        "item_ecdfc9b26a3bb59a",
+        "item_dda7e3873ec9eca0"
       ]
     },
     {
@@ -2547,23 +2522,48 @@
       ]
     },
     {
-      "id": "story_92f47e34c1d82af80679",
-      "seedItemId": "item_8463074183491026",
-      "memberIds": [
-        "item_8463074183491026",
-        "item_04e16088b4b0f80c",
-        "item_27a6655380c574dd",
-        "item_29053487276eb623",
-        "item_50ef0023a7314623",
-        "item_c86faeb461cd32b3"
-      ]
-    },
-    {
       "id": "story_80f960d802871dfa9de7",
       "seedItemId": "item_b9b3631dac2516ea",
       "memberIds": [
         "item_b9b3631dac2516ea",
         "item_83ab6daeb9612e39"
+      ]
+    },
+    {
+      "id": "story_dd88d203eff301de349f",
+      "seedItemId": "item_04e16088b4b0f80c",
+      "memberIds": [
+        "item_04e16088b4b0f80c",
+        "item_27a6655380c574dd",
+        "item_29053487276eb623",
+        "item_50ef0023a7314623",
+        "item_c86faeb461cd32b3",
+        "item_99148e20efaa7786"
+      ]
+    },
+    {
+      "id": "story_5fd09c08ad8d14ebd5a2",
+      "seedItemId": "item_e971d2124018bd58",
+      "memberIds": [
+        "item_e971d2124018bd58",
+        "item_ac7eba429747722f"
+      ]
+    },
+    {
+      "id": "story_c2a627c8ace7aa2f72d0",
+      "seedItemId": "item_c47e8bdc907a45c1",
+      "memberIds": [
+        "item_c47e8bdc907a45c1",
+        "item_4264a00be206d644"
+      ]
+    },
+    {
+      "id": "story_e787c2d4c7340dedaefb",
+      "seedItemId": "item_ae3bb5de0ddd2539",
+      "memberIds": [
+        "item_ae3bb5de0ddd2539",
+        "item_223bba3f6bbe524b",
+        "item_e0df27352a464b31"
       ]
     }
   ]
