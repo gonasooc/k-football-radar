@@ -32,7 +32,7 @@ UI를 추가·수정·검토하기 전에 관련 부분을 확인합니다. 이 
 
 ## 진행 중·예정·보류 작업
 
-- [docs/work/W-008-main-r2-snapshot-compression.md](work/W-008-main-r2-snapshot-compression.md) — R2 snapshot 저장 압축 — 진행 중(live canary·운영 반영 남음)
+등록된 작업이 없습니다.
 
 상태는 `예정`, `진행 중`, `보류`, `완료`를 사용합니다. 새 작업은 [docs/work/_template.md](work/_template.md)를 복사해 `W-번호-생성당시브랜치-주제.md`로 저장하고 이 목록에 연결합니다. 상세 내용은 작업 문서에서 관리합니다.
 
@@ -45,6 +45,7 @@ UI를 추가·수정·검토하기 전에 관련 부분을 확인합니다. 이 
 - [docs/work/W-005-main-reclassify-news-dry-run.md](work/W-005-main-reclassify-news-dry-run.md) — 뉴스 재분류 dry-run 도입 — 2026-09-29 완료
 - [docs/work/W-006-main-standalone-collector-state.md](work/W-006-main-standalone-collector-state.md) — 단독 수집의 수집기별 상태 갱신 — 2026-09-29 완료
 - [docs/work/W-007-main-review-fixes.md](work/W-007-main-review-fixes.md) — 코드 검토에서 확인한 오류 5건 수정 — 2026-10-02 완료
+- [docs/work/W-008-main-r2-snapshot-compression.md](work/W-008-main-r2-snapshot-compression.md) — R2 snapshot 저장 압축(Brotli) 도입과 카나리 검증 — 2026-12-09 완료
 
 완료 후에도 원래 작업 문서를 보존하고 링크를 이곳으로 옮깁니다.
 

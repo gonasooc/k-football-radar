@@ -1,15 +1,15 @@
 # W-008 · R2 snapshot 저장 압축
 
-- 상태: 진행 중
+- 상태: 완료
 - 최근 갱신: 2026-12-09
 - 관련 문서: [docs/README.md](../README.md), [docs/r2-data-deployment.md](../r2-data-deployment.md), [docs/architecture.md](../architecture.md), [docs/specs.md](../specs.md)
 
 ## 현재 상황
 
-R2 발행 스크립트가 v1 key·manifest를 유지한 채 snapshot을 Brotli·gzip으로 압축해 저장할 수 있고, `current.json` 교체 전에 HeadObject와 GetObject로 저장 bytes를 풀어 원문 SHA-256을 검증하도록 구현했다. 교차 검증 후 코드 기본값을 무압축(`identity`)으로 바꾸고 세 수집 workflow에 GitHub Variable `R2_SNAPSHOT_ENCODING`을 연결해, 병합만으로는 저장 형식이 바뀌지 않는다. 단위 테스트, 타입 검사, lint는 로컬에서 통과했다. 실제 R2 canary와 Variable 설정(운영 전환)은 아직 하지 않았다.
+R2 발행 스크립트의 Brotli 저장 압축과 수동 카나리 워크플로([.github/workflows/canary-r2.yml](../../.github/workflows/canary-r2.yml))를 `main`에 반영했다(`81f0bc905`, `4b2053863`). 라이브 카나리(`br`·`gzip` 모두 통과, S3 `GetObject` 및 공개 도메인 검증·자동 삭제 확인) 후 GitHub Variable `R2_SNAPSHOT_ENCODING=br`을 설정했고, 첫 Brotli 압축 발행(원문 4,710,870 B → 저장 647,090 B, -86.3%)과 운영 `/api/health`(`source: "r2"`, `stale: false`, 새 수집 시각 일치)까지 무중단으로 확인해 작업을 마쳤다.
 
-- 완료 조건: `pnpm run canary:r2`가 실제 R2와 공개 도메인에서 통과하고, 압축 발행이 수집 workflow에서 성공한 뒤 `/api/health`가 새 수집 시각과 `data.stale: false`를 보인다.
-- 사람이 판단할 사항: canary 통과 후 GitHub Variable `R2_SNAPSHOT_ENCODING=br`을 설정할 시점(운영자).
+- 완료 조건: `pnpm run canary:r2`가 실제 R2와 공개 도메인에서 통과하고, 압축 발행이 수집 workflow에서 성공한 뒤 `/api/health`가 새 수집 시각과 `data.stale: false`를 보인다. (충족)
+- 사람이 판단할 사항: 없음.
 
 ## 진행과 판단
 
@@ -48,23 +48,29 @@ R2 발행 스크립트가 v1 key·manifest를 유지한 채 snapshot을 Brotli·
   - `pnpm test` — 통과, **461개 테스트 / 84개 스위트 전체 통과** (`tests/publish-r2-data.test.ts` 49개, `tests/canary-r2-compression.test.ts` 12개, `tests/data-snapshot.test.ts` 16개 포함)
   - `pnpm run validate:data` — 통과 (항목 3,720건, 묶음 297개)
   - `pnpm run build` — 통과 (9/9 정적 페이지 생성)
-- 실제 R2 발행, `pnpm run canary:r2` 라이브 실행, 운영 `/api/health` 확인 — 미실행(운영자 자격 증명 필요).
+- 라이브 카나리 검증 (2026-12-09 04:51Z, GitHub Actions `canary-r2.yml` on `4b2053863`, Node v22.23.5):
+  - `br`: S3 `HEAD` 213 B, S3 `GET` 압축 바이트·원문 SHA-256 일치, `data.k-football-radar.app` `compressed`(2회)·`node` 모두 `content-encoding=br` 디코드 통과, `identity` 엣지 자동 해제 원문 SHA-256 일치, 임시 `canary/` 객체 삭제 완료.
+  - `gzip`: S3 `HEAD` 250 B, S3 `GET` 및 공개 도메인 4개 프로브 통과, 임시 `canary/` 객체 삭제 완료. (`Recommendation: br`)
+- 라이브 압축 발행 및 운영 확인 (2026-12-09 05:05Z~05:07Z, GitHub Variable `R2_SNAPSHOT_ENCODING=br` 설정 후 `collect.yml` 수동 실행):
+  - `Publish data snapshot to R2` 통과: `snapshots/7b6c4b765711ad487e63d30357ce6e196f96086ae1596808877ca0777a90e136.json` (`stored 647090 bytes as br, raw 4710870 bytes`, `-86.3%`, `collected 2026-12-09T05:03:21.749Z`).
+  - `https://data.k-football-radar.app/current.json`과 `https://k-football-radar.app/api/health` 대조 통과: `"status": "ok"`, `"source": "r2"`, `"stale": false`, `"lastError": null`, `"snapshot": "2026-12-09T05:03:21.749Z"` 일치(앱 재배포 없음).
 
 ### 세션 메모
 
 - 2026-12-09 · Claude Code (Orca 작업자) — 발행 압축 구현, 단위 테스트, 운영 문서 갱신 완료. 다음 행동은 canary 실행과 workflow 변수 연결 판단이다.
 - 2026-12-09 · Claude Code (Orca 작업자) — Codex canary 교차 검토(read-only) 후 합의된 수정 반영: 기본값 `identity`, workflow Variable 연결, HeadObject 새 업로드·재사용 분리, GetObject 헤더 정규화, 진입점 가드. 다음 행동은 canary 수정 반영 확인과 `pnpm run canary:r2` 실행이다.
+- 2026-12-09 14:09 KST · Antigravity — 수동 카나리 워크플로(`.github/workflows/canary-r2.yml`) 추가·푸시 후 라이브 카나리(`br`/`gzip` PASS), `R2_SNAPSHOT_ENCODING=br` 활성화, 첫 Brotli 발행(`647,090 B`)과 운영 `/api/health` 정상 반영까지 확인하고 W-008을 완료로 마감.
 
 ## 남은 일
 
 - [x] 발행 스크립트 압축·HeadObject·GetObject 검증 구현과 단위 테스트
 - [x] [docs/r2-data-deployment.md](../r2-data-deployment.md)에 압축 저장, 검증, 되돌리기, canary, 보존 기간 반영
-- [ ] 실제 R2 자격 증명으로 `pnpm run canary:r2` 실행하고 결과 기록
-- [ ] S3 API GetObject가 압축 bytes를 그대로 돌려주는지 확인(Codex canary에 GetObject 확인 반영 후 canary 결과로)
+- [x] 실제 R2 자격 증명으로 `pnpm run canary:r2` 실행하고 결과 기록
+- [x] S3 API GetObject가 압축 bytes를 그대로 돌려주는지 확인(Codex canary에 GetObject 확인 반영 후 canary 결과로)
 - [x] 수집 workflow 발행 단계에 `R2_SNAPSHOT_ENCODING` 연결(GitHub Variable, 미설정 시 `identity`)
 - [x] 교차 검증 합의 수정 반영(기본값 `identity`, HeadObject 새 업로드·재사용 분리, GetObject 헤더 정규화, 진입점 가드)
-- [ ] canary 통과 후 운영자가 GitHub Variable `R2_SNAPSHOT_ENCODING=br` 설정
-- [ ] 설정 후 첫 압축 발행 로그(`stored ... bytes as br`, raw bytes)와 `/api/health` 확인
+- [x] canary 통과 후 운영자가 GitHub Variable `R2_SNAPSHOT_ENCODING=br` 설정
+- [x] 설정 후 첫 압축 발행 로그(`stored ... bytes as br`, raw bytes)와 `/api/health` 확인
 - [x] [docs/specs.md](../specs.md) 환경변수 표에 `R2_SNAPSHOT_ENCODING`, [docs/architecture.md](../architecture.md) 데이터 발행 행에 `scripts/r2-snapshot-upload.ts`·`scripts/canary-r2-compression.ts` 반영
 
-재개에 필요한 코드 상태: 브랜치 `main`, 기준 커밋 `994213712`. 이 작업의 변경(`scripts/r2-snapshot-upload.ts`, `scripts/publish-r2-data.ts`, `tests/publish-r2-data.test.ts`, workflow 3개, 문서 3개)과 Codex의 canary 작업이 같은 작업 트리에 미커밋 상태다. 커밋·푸시·배포는 하지 않았다.
+재개에 필요한 코드 상태: 해당 없음(브랜치 `main`에 `81f0bc905`, `4b2053863` 반영 및 운영 검증 완료).
