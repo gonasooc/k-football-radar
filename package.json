@@ -22,6 +22,7 @@
     "backfill:youtube-tags": "node --import tsx scripts/backfill-youtube-tags.ts",
     "backfill:youtube-tags:local": "node --env-file=.env --import tsx scripts/backfill-youtube-tags.ts",
     "publish:r2": "node --import tsx scripts/publish-r2-data.ts",
+    "canary:r2": "node --import tsx scripts/canary-r2-compression.ts",
     "reclassify:news": "node --import tsx scripts/reclassify-news.ts",
     "restore:news": "node --import tsx scripts/restore-evicted-news.ts",
     "rebuild:story-clusters": "node --import tsx scripts/rebuild-story-clusters.ts",

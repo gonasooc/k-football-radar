@@ -67,8 +67,9 @@ CI는 `lint → typecheck → test → validate:data → build` 순서로 모두
 | `NAVER_QUERY_DELAY_MS`, `NAVER_FETCH_TIMEOUT_MS`, `OFFICIAL_SOURCE_TIMEOUT_MS` | 수집 호출 간격과 타임아웃 | 수집 스크립트 |
 | `YOUTUBE_BACKFILL_DAYS`, `YOUTUBE_MAX_PAGES_PER_QUERY`, `YOUTUBE_MAX_PAGES_PER_CHANNEL`, `YOUTUBE_SHORTS_REDIRECT_PROBE`, `YOUTUBE_PUBLISHED_AFTER`, `YOUTUBE_PUBLISHED_BEFORE` | 유튜브 수집 범위와 쿼터 제어 | 수집 스크립트 |
 | `ITEM_RETENTION_DAYS`, `MAX_RETAINED_ITEMS`, `MAX_RETAINED_SECONDARY_ITEMS`, `MAX_RETAINED_YOUTUBE_ITEMS` | 보존 기간과 종류별 건수 상한 | 수집 스크립트 |
-| `CLOUDFLARE_ACCOUNT_ID`, `R2_BUCKET_NAME` | R2 발행 대상. GitHub Variables | 발행 스크립트 |
-| `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | R2 쓰기 인증. GitHub Secrets | 발행 스크립트 |
+| `CLOUDFLARE_ACCOUNT_ID`, `R2_BUCKET_NAME` | R2 발행 대상. GitHub Variables | 발행·카나리 스크립트 |
+| `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | R2 쓰기 인증. GitHub Secrets | 발행·카나리 스크립트 |
+| `R2_SNAPSHOT_ENCODING` | R2 snapshot 저장 인코딩(`identity` 기본, `br`·`gzip` 선택). GitHub Variable | 발행 스크립트 |
 | `K_FOOTBALL_RADAR_*` | 홈서버 Compose가 읽는 이미지·사이트·데이터·네트워크 설정 | 운영 배포 |
 
 수집 튜닝과 보존 관련 값은 모두 선택이며, 비어 있거나 허용 범위를 벗어나면 코드 안의 기본값을 사용한다(`lib/item-retention.ts`).

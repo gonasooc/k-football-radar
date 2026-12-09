@@ -9,7 +9,7 @@
 | 수집 워크플로 | 예약·수동 실행으로 수집 스크립트를 돌리고, 데이터 검증 뒤 `data/`를 커밋하고 R2에 발행한다 | `.github/workflows/collect.yml`, `.github/workflows/collect-youtube.yml` |
 | 수집 스크립트 | 외부 API·웹페이지에서 메타데이터를 모아 분류·중복 제거·묶음 계산 후 저장한다 | `scripts/update-data.ts`, `scripts/collect-youtube.ts` |
 | 저장소 데이터 | 수집 입력과 Git 이력을 담당한다. 정책 파일과 수집 산출물이 함께 있다 | `data/` |
-| 데이터 발행 | 전체 데이터를 하나로 직렬화해 SHA-256 기반 immutable snapshot으로 올리고 `current.json`을 교체한다 | `scripts/publish-r2-data.ts` |
+| 데이터 발행 | 전체 데이터를 하나로 직렬화해 SHA-256 기반 immutable snapshot으로 올리고 HeadObject·GetObject 검증 뒤 `current.json`을 교체한다 | `scripts/publish-r2-data.ts`, `scripts/r2-snapshot-upload.ts`, `scripts/canary-r2-compression.ts` |
 | Cloudflare R2 | 운영 앱이 읽는 데이터 제공 경로. `snapshots/<SHA-256>.json`과 `current.json`을 보관한다 | [docs/r2-data-deployment.md](r2-data-deployment.md) |
 | 웹 애플리케이션 | R2 snapshot을 읽어 화면과 공개 API를 만든다. 외부 수집 API를 런타임에 호출하지 않는다 | `app/`, `components/`, `lib/` |
 | 홈서버 배포 | 불변 Docker 이미지를 만들고 선택한 릴리스만 공유 ingress network와 Cloudflare Tunnel 뒤에서 실행한다 | `Dockerfile`, `deploy/macos/` |

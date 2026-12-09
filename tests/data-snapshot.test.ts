@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
-import { describe, it } from "node:test";
+import { once } from "node:events";
+import { createServer } from "node:http";
+import { describe, it, type TestContext } from "node:test";
 
 import { getDataBundle } from "../lib/data";
 import {
@@ -10,6 +12,7 @@ import {
   toPublicDataBundle
 } from "../lib/data-snapshot";
 import { createRemoteDataLoader } from "../lib/remote-data";
+import { encodeSnapshotBody, type SnapshotEncoding } from "../scripts/r2-snapshot-upload";
 
 describe("R2 data snapshots", () => {
   it("round-trips completed and empty collection cursors independently of the displayed timestamp", () => {
@@ -335,5 +338,87 @@ describe("R2 data snapshots", () => {
     });
 
     await assert.rejects(loader.getDataBundle(), /status 503/);
+  });
+});
+
+function httpSnapshot(encoding: SnapshotEncoding, lastCollectedAt = "2026-07-17T00:00:00.000Z") {
+  const snapshot = serializeDataSnapshot({
+    items: [], issues: [], people: [],
+    sources: [{ id: "official", name: "공식자료", type: "official", url: "https://example.org", enabled: true }],
+    collectionState: { lastCollectedAt, lastRunStatus: "success", lastRunNewItems: 0, totalItems: 0 }
+  });
+  return { ...snapshot, encoding };
+}
+
+async function serveSnapshots(t: TestContext, initial: ReturnType<typeof httpSnapshot>) {
+  let current = initial;
+  const paths: string[] = [];
+  const server = createServer((request, response) => {
+    paths.push(request.url!);
+    response.setHeader("Content-Type", "application/json; charset=utf-8");
+    if (request.url === "/current.json") return void response.end(JSON.stringify(current.manifest));
+    if (request.url !== `/${current.manifest.objectKey}`) return void response.writeHead(404).end();
+    const bytes = encodeSnapshotBody(current.body, current.encoding);
+    if (current.encoding !== "identity") response.setHeader("Content-Encoding", current.encoding);
+    response.setHeader("Content-Length", bytes.byteLength);
+    response.end(bytes);
+  });
+  // The loader requires the localhost hostname for HTTP. Accept either loopback family.
+  server.listen(0);
+  await once(server, "listening");
+  t.after(() => new Promise<void>((resolve) => server.close(() => resolve())));
+  const address = server.address();
+  assert.ok(address && typeof address === "object");
+  const baseUrl = `http://localhost:${address.port}`;
+  return { baseUrl, paths, publish(snapshot: typeof current) { current = snapshot; } };
+}
+
+describe("v1 snapshots over HTTP", () => {
+  for (const encoding of ["br", "gzip"] as const) {
+    it(`decodes and caches a cold ${encoding} snapshot at its raw SHA-256 key`, async (t) => {
+      const snapshot = httpSnapshot(encoding);
+      const { baseUrl, paths } = await serveSnapshots(t, snapshot);
+      const loader = createRemoteDataLoader({ baseUrl });
+      const first = await loader.getDataBundle();
+      assert.deepEqual(first, JSON.parse(snapshot.body));
+      assert.strictEqual(await loader.getDataBundle(), first);
+      assert.equal(loader.getStatus().stale, false);
+      assert.deepEqual(paths, ["/current.json", `/snapshots/${getSha256(snapshot.body)}.json`]);
+    });
+  }
+
+  it("refreshes a cached legacy snapshot to a new Brotli snapshot in the background", async (t) => {
+    const legacy = httpSnapshot("identity");
+    const compressed = httpSnapshot("br", "2026-07-18T00:00:00.000Z");
+    const { baseUrl, publish, paths } = await serveSnapshots(t, legacy);
+    let now = 1_000;
+    const loader = createRemoteDataLoader({ baseUrl, cacheTtlMs: 1_000, now: () => now });
+    const first = await loader.getDataBundle();
+    assert.deepEqual(first, JSON.parse(legacy.body));
+    publish(compressed);
+    now += 1_001;
+    assert.strictEqual(await loader.getDataBundle(), first);
+    await loader.whenRefreshed();
+    const updated = await loader.getDataBundle();
+    assert.deepEqual(updated, JSON.parse(compressed.body));
+    assert.strictEqual(await loader.getDataBundle(), updated);
+    assert.equal(loader.getStatus().stale, false);
+    assert.equal(loader.getStatus().snapshot, compressed.manifest.collectedAt);
+    assert.deepEqual(paths, ["/current.json", `/${legacy.manifest.objectKey}`, "/current.json", `/${compressed.manifest.objectKey}`]);
+  });
+
+  it("rejects compressed responses with the wrong decoded length, checksum or schema", async (t) => {
+    const snapshot = httpSnapshot("br");
+    const { baseUrl, publish } = await serveSnapshots(t, snapshot);
+    const loader = createRemoteDataLoader({ baseUrl });
+    publish({ ...snapshot, body: snapshot.body + " " });
+    await assert.rejects(loader.getDataBundle(), /size mismatch/);
+    publish({ ...snapshot, body: snapshot.body.replace("success", "partial") });
+    await assert.rejects(loader.getDataBundle(), /checksum mismatch/);
+    const body = snapshot.body.replace('"enabled":true', '"enabled":null');
+    const sha256 = getSha256(body);
+    publish({ ...snapshot, body, manifest: { ...snapshot.manifest, sha256, objectKey: `snapshots/${sha256}.json` } });
+    await assert.rejects(loader.getDataBundle(), { name: "ZodError" });
+    assert.equal(loader.getStatus().snapshot, null);
   });
 });
