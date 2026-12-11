@@ -25,7 +25,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.sportsseoul.com/news/read/1655851?ref=naver"
+      ],
+      "stories": [
+        "news|news|4개월만 공식 석상 등장한 박지성, 이번엔 메시와 그라운드 누빈다…맨...|sportsseoul.com|2026-12-10T23:40:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|4개월만 공식 석상 등장한 박지성, 이번엔 메시와 그라운드 누빈다…맨...|sportsseoul.com"
+      ],
+      "earliestPublishedAt": 1796946000000,
+      "latestPublishedAt": 1796946000000,
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
+    }
   },
   {
     "id": "item_7c9d4564ddf71a59",
@@ -49,7 +65,23 @@
     "isOfficial": false,
     "relevanceScore": 3,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.hankyung.com/article/2026121134547"
+      ],
+      "stories": [
+        "news|news|\"강유정, 김어준 방송 출연 내역 누락\"…姜측 \"단순 착오로 보완 제출 완...|hankyung.com|2026-12-10T23:38:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|\"강유정, 김어준 방송 출연 내역 누락\"…姜측 \"단순 착오로 보완 제출 완...|hankyung.com"
+      ],
+      "earliestPublishedAt": 1796945880000,
+      "latestPublishedAt": 1796945880000,
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
+    }
   },
   {
     "id": "item_396205d342968424",
@@ -123,7 +155,23 @@
     "relevanceScore": 13,
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.mt.co.kr/culture/2026/12/11/2026121009411490295"
+      ],
+      "stories": [
+        "news|news|\"축협 그냥 둬\" fifa 경고에 혁신위 문 닫나…답은 체육회뿐?|mt.co.kr|2026-12-10T23:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|\"축협 그냥 둬\" fifa 경고에 혁신위 문 닫나…답은 체육회뿐?|mt.co.kr"
+      ],
+      "earliestPublishedAt": 1796943600000,
+      "latestPublishedAt": 1796943600000,
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
+    }
   },
   {
     "id": "item_f0f95aa14dc495ff",
@@ -209,7 +257,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.newsis.com/view/NISX20261210_0003903985"
+      ],
+      "stories": [
+        "news|news|'정식 사령탑' 모레노, 한국 돌아와 아시안컵 로드맵 밝힌다|newsis.com|2026-12-10T21:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'정식 사령탑' 모레노, 한국 돌아와 아시안컵 로드맵 밝힌다|newsis.com"
+      ],
+      "earliestPublishedAt": 1796936400000,
+      "latestPublishedAt": 1796936400000,
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
+    }
   },
   {
     "id": "item_f27a3d0378874a5c",
@@ -233,7 +297,23 @@
     "isOfficial": false,
     "relevanceScore": 6,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.kwnews.co.kr/article/20261210501542"
+      ],
+      "stories": [
+        "news|news|1년의 시간 더 벌어둔 모레노, 2027년 어떤 색깔 입힐까|kwnews.co.kr|2026-12-10T15:03:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|1년의 시간 더 벌어둔 모레노, 2027년 어떤 색깔 입힐까|kwnews.co.kr"
+      ],
+      "earliestPublishedAt": 1796914980000,
+      "latestPublishedAt": 1796914980000,
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
+    }
   },
   {
     "id": "item_6fcec537484e7bba",
@@ -268,13 +348,14 @@
     "id": "item_7b02bb323cc37995",
     "type": "news",
     "title": "벤투, 전북현대 사령탑으로 부임…4년 만에 한국 복귀",
-    "summary": "이후 아랍에미리트 대표팀 감독 을 맡았으며 이번 전북현대 감독 선임 으로 4년 만에 한국 축구 무대에 복귀하게 됐다. 전북은 벤투 감독 선임 과 함께 히카르도 페레즈 수석코치, 티아고 마이아 전력분석 코치, 비토르...",
+    "summary": "월드컵 이후 대한축구협회 와 재계약이 성사되지 않으면서 대표팀 지휘봉을 내려놨다. 이후 아랍에미리트 대표팀 감독을 맡았으며 이번 전북현대 감독 선임으로 4년 만에 한국 축구 무대에 복귀하게 됐다. 전북은 벤투...",
     "url": "https://www.g-enews.com/view.php?ud=202612101958469133b065b72042_1",
     "originalUrl": "https://www.g-enews.com/view.php?ud=202612101958469133b065b72042_1",
     "publisher": "g-enews.com",
     "publishedAt": "2026-12-10T11:02:00.000Z",
     "collectedAt": "2026-12-11T03:52:59.137Z",
     "matchedKeywords": [
+      "대한축구협회",
       "감독 선임",
       "대표팀 감독",
       "감독",
@@ -292,9 +373,25 @@
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 4,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.g-enews.com/view.php?ud=202612101958469133b065b72042_1"
+      ],
+      "stories": [
+        "news|news|벤투, 전북현대 사령탑으로 부임…4년 만에 한국 복귀|g-enews.com|2026-12-10T11:02:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|벤투, 전북현대 사령탑으로 부임…4년 만에 한국 복귀|g-enews.com"
+      ],
+      "earliestPublishedAt": 1796900520000,
+      "latestPublishedAt": 1796900520000,
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
+    }
   },
   {
     "id": "item_7bd1aa3c2b91152c",
@@ -475,7 +572,23 @@
     "isOfficial": false,
     "relevanceScore": 6,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.xportsnews.com/article/2227858"
+      ],
+      "stories": [
+        "news|news|[오피셜] '월드컵 16강' 벤투 감독, 전북 현대 사령탑 부임 공식발표…...|xportsnews.com|2026-12-10T08:03:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[오피셜] '월드컵 16강' 벤투 감독, 전북 현대 사령탑 부임 공식발표…...|xportsnews.com"
+      ],
+      "earliestPublishedAt": 1796889780000,
+      "latestPublishedAt": 1796889780000,
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
+    }
   },
   {
     "id": "item_545926c1e44b26ff",
@@ -524,8 +637,8 @@
       ],
       "earliestPublishedAt": 1796887320000,
       "latestPublishedAt": 1796887320000,
-      "representativeCollectedAt": 1796961179137,
-      "latestCollectedAt": 1796961179137
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
     }
   },
   {
@@ -572,8 +685,8 @@
       ],
       "earliestPublishedAt": 1796886360000,
       "latestPublishedAt": 1796886360000,
-      "representativeCollectedAt": 1796961179137,
-      "latestCollectedAt": 1796961179137
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
     }
   },
   {
@@ -637,8 +750,8 @@
       ],
       "earliestPublishedAt": 1796883480000,
       "latestPublishedAt": 1796883480000,
-      "representativeCollectedAt": 1796961179137,
-      "latestCollectedAt": 1796961179137
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
     }
   },
   {
@@ -683,8 +796,8 @@
       ],
       "earliestPublishedAt": 1796883360000,
       "latestPublishedAt": 1796883360000,
-      "representativeCollectedAt": 1796961179137,
-      "latestCollectedAt": 1796961179137
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
     }
   },
   {
@@ -731,8 +844,8 @@
       ],
       "earliestPublishedAt": 1796881320000,
       "latestPublishedAt": 1796881320000,
-      "representativeCollectedAt": 1796961179137,
-      "latestCollectedAt": 1796961179137
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
     }
   },
   {
@@ -797,8 +910,8 @@
       ],
       "earliestPublishedAt": 1796865060000,
       "latestPublishedAt": 1796865060000,
-      "representativeCollectedAt": 1796961179137,
-      "latestCollectedAt": 1796961179137
+      "representativeCollectedAt": 1797024388721,
+      "latestCollectedAt": 1797024388721
     }
   }
 ]
