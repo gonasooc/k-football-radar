@@ -40,7 +40,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.gukjenews.com/news/articleView.html?idxno=3780302"
+      ],
+      "stories": [
+        "news|news|박한동 한국대학축구연맹 회장 \"대학축구는 한국축구의 든든한 뿌리이자...|gukjenews.com|2026-12-12T23:58:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|박한동 한국대학축구연맹 회장 \"대학축구는 한국축구의 든든한 뿌리이자...|gukjenews.com"
+      ],
+      "earliestPublishedAt": 1797119880000,
+      "latestPublishedAt": 1797119880000,
+      "representativeCollectedAt": 1797186516047,
+      "latestCollectedAt": 1797186516047
+    }
   },
   {
     "id": "item_11cfcf3c15a8dc3d",
@@ -74,7 +90,7 @@
     "id": "item_f78a5011134edf58",
     "type": "news",
     "title": "'韓 대표팀 탈락' 포옛 감독, 이강인 소속팀에 일침…\"과거 아틀레티코...",
-    "summary": "이후 한국 축구 대표팀 감독 직에 도전했으나 최종적으로 대한축구협회의 선택을 받지 못했다. 최근에는 남미 매체 'DS스포츠'와의 인터뷰를 통해 한국 대표팀 감독 직을 기다리느라 여름을 통째로 보냈다는 사실을...",
+    "summary": "이후 한국 축구대표팀 감독직에 도전했으나 최종적으로 대한축구협회 의 선택을 받지 못했다. 최근에는 남미 매체 'DS스포츠'와의 인터뷰를 통해 한국 대표팀 감독직을 기다리느라 여름을 통째로 보냈다는 사실을...",
     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102199",
     "originalUrl": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102199",
     "publisher": "fourfourtwo.co.kr",
@@ -84,7 +100,8 @@
       "대한축구협회",
       "대표팀 감독",
       "감독",
-      "도전"
+      "도전",
+      "감독직"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -98,7 +115,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102199"
+      ],
+      "stories": [
+        "news|news|'韓 대표팀 탈락' 포옛 감독, 이강인 소속팀에 일침…\"과거 아틀레티코...|fourfourtwo.co.kr|2026-12-12T19:30:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'韓 대표팀 탈락' 포옛 감독, 이강인 소속팀에 일침…\"과거 아틀레티코...|fourfourtwo.co.kr"
+      ],
+      "earliestPublishedAt": 1797103800000,
+      "latestPublishedAt": 1797103800000,
+      "representativeCollectedAt": 1797186516047,
+      "latestCollectedAt": 1797186516047
+    }
   },
   {
     "id": "item_1b8a4fdc30e2c972",
@@ -133,7 +166,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://weekly.chosun.com/news/articleView.html?idxno=60647"
+      ],
+      "stories": [
+        "news|news|매일 천안으로 출근한 외국인 감독…한국 축구는 모레노를 믿어도 될까|weekly.chosun.com|2026-12-12T19:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|매일 천안으로 출근한 외국인 감독…한국 축구는 모레노를 믿어도 될까|weekly.chosun.com"
+      ],
+      "earliestPublishedAt": 1797102000000,
+      "latestPublishedAt": 1797102000000,
+      "representativeCollectedAt": 1797186516047,
+      "latestCollectedAt": 1797186516047
+    }
   },
   {
     "id": "item_8b3da0e4aa486612",
@@ -163,7 +212,23 @@
     "isOfficial": false,
     "relevanceScore": 4,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://news.tf.co.kr/read/soccer/2400320.htm"
+      ],
+      "stories": [
+        "news|news|이정효는 올렸고, 이정규는 지켰다…벌써 설레는 '두 남자의 재회' [박순...|news.tf.co.kr|2026-12-12T15:01:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|이정효는 올렸고, 이정규는 지켰다…벌써 설레는 '두 남자의 재회' [박순...|news.tf.co.kr"
+      ],
+      "earliestPublishedAt": 1797087660000,
+      "latestPublishedAt": 1797087660000,
+      "representativeCollectedAt": 1797186516047,
+      "latestCollectedAt": 1797186516047
+    }
   },
   {
     "id": "item_034aa04bc9ee3cc7",
@@ -264,8 +329,8 @@
       ],
       "earliestPublishedAt": 1797041040000,
       "latestPublishedAt": 1797041040000,
-      "representativeCollectedAt": 1797131916472,
-      "latestCollectedAt": 1797131916472
+      "representativeCollectedAt": 1797186516047,
+      "latestCollectedAt": 1797186516047
     }
   },
   {
