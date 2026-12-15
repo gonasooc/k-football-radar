@@ -45,7 +45,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://view.asiae.co.kr/article/2026121110135371518"
+      ],
+      "stories": [
+        "news|news|'달라진 트렌드…'선수 출신이 직접 뛴다'|view.asiae.co.kr|2026-12-13T23:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'달라진 트렌드…'선수 출신이 직접 뛴다'|view.asiae.co.kr"
+      ],
+      "earliestPublishedAt": 1797202800000,
+      "latestPublishedAt": 1797202800000,
+      "representativeCollectedAt": 1797313253773,
+      "latestCollectedAt": 1797313253773
+    }
   },
   {
     "id": "item_1adb0406a57a788e",
@@ -86,7 +102,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.news1.kr/sports/soccer/6384868"
+      ],
+      "stories": [
+        "news|news|낡은 경기장·떠나는 스타·사라진 재미…팬들은 왜 k리그를 외면하나|news1.kr|2026-12-13T21:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|낡은 경기장·떠나는 스타·사라진 재미…팬들은 왜 k리그를 외면하나|news1.kr"
+      ],
+      "earliestPublishedAt": 1797195600000,
+      "latestPublishedAt": 1797195600000,
+      "representativeCollectedAt": 1797313253773,
+      "latestCollectedAt": 1797313253773
+    }
   },
   {
     "id": "youtube_tux-kMmCwds",
@@ -171,8 +203,8 @@
       ],
       "earliestPublishedAt": 1797176580000,
       "latestPublishedAt": 1797176580000,
-      "representativeCollectedAt": 1797236222927,
-      "latestCollectedAt": 1797236222927
+      "representativeCollectedAt": 1797313253773,
+      "latestCollectedAt": 1797313253773
     }
   },
   {
@@ -217,8 +249,8 @@
       ],
       "earliestPublishedAt": 1797163800000,
       "latestPublishedAt": 1797163800000,
-      "representativeCollectedAt": 1797236222927,
-      "latestCollectedAt": 1797236222927
+      "representativeCollectedAt": 1797313253773,
+      "latestCollectedAt": 1797313253773
     }
   },
   {
@@ -260,8 +292,8 @@
       ],
       "earliestPublishedAt": 1797162960000,
       "latestPublishedAt": 1797162960000,
-      "representativeCollectedAt": 1797236222927,
-      "latestCollectedAt": 1797236222927
+      "representativeCollectedAt": 1797313253773,
+      "latestCollectedAt": 1797313253773
     }
   },
   {
@@ -363,7 +395,7 @@
     "id": "item_62e2c6aa894f6862",
     "type": "news",
     "title": "대학축구 경쟁력의 초석 다진 김상호 기술위원장, KUFC 어워즈 감사패 ...",
-    "summary": "김상호 감독 을 초대 기술위원장으로 선임 해 연령별 상비군 제도 도입에 본격적으로 나섰다. 김 위원장이... A 대표팀 감독 , 지원들과 기념 촬영을 하고 있다(사진=김병용 기자) 첫 U-19 상비군 선발전에는 홍명보 축구...",
+    "summary": "어워즈'에서 감사 패 수여 후 소감을 밝히고 있다(사진=김병용 기자) \"후배들이 더 좋은 환경에서 자신의 꿈을... 회장, 홍명보 당시 A대표팀 감독, 지원들과 기념 촬영을 하고 있다(사진=김병용 기자) 첫 U-19 상비군...",
     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780323",
     "originalUrl": "https://www.gukjenews.com/news/articleView.html?idxno=3780323",
     "publisher": "gukjenews.com",
@@ -401,8 +433,8 @@
       ],
       "earliestPublishedAt": 1797122400000,
       "latestPublishedAt": 1797122400000,
-      "representativeCollectedAt": 1797236222927,
-      "latestCollectedAt": 1797236222927
+      "representativeCollectedAt": 1797313253773,
+      "latestCollectedAt": 1797313253773
     }
   }
 ]
