@@ -597,8 +597,8 @@
       ],
       "earliestPublishedAt": 1795591200000,
       "latestPublishedAt": 1795591200000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
@@ -657,8 +657,8 @@
       ],
       "earliestPublishedAt": 1795589520000,
       "latestPublishedAt": 1795589520000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
@@ -771,8 +771,8 @@
       ],
       "earliestPublishedAt": 1795586940000,
       "latestPublishedAt": 1795586940000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
@@ -883,8 +883,8 @@
       ],
       "earliestPublishedAt": 1795586160000,
       "latestPublishedAt": 1795586160000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
@@ -1122,8 +1122,8 @@
       ],
       "earliestPublishedAt": 1795583160000,
       "latestPublishedAt": 1795583160000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
@@ -1180,14 +1180,19 @@
     "id": "item_c1058f6672a1387d",
     "type": "news",
     "title": "'韓 대표팀 임시 감독 끝' 모레노, 드디어 거취 결정된다... '계약 만료 ...",
-    "summary": "대한 축구협회 전력강화위원회는 25일 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고 스페인 출신 모레노 임시 감독이 이끈 대표팀의 최근 A매치 6경기에 대한 종합 평가를 진행한다. 기존 모레노 감독의 계약...",
+    "summary": "대한축구협회 전력강화위원회는 25일 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고 스페인... 여기에 대한축구협회장 보궐 선거 마저 연내 개최가 무산되면서, 임시 감독 체제를 연장하기보다 차기 집행부...",
     "url": "https://www.starnewskorea.com/sports/2026/11/25/2026112513441478976",
     "originalUrl": "https://www.starnewskorea.com/sports/2026/11/25/2026112513441478976",
     "publisher": "starnewskorea.com",
     "publishedAt": "2026-11-25T05:02:00.000Z",
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
+      "축구협회장",
+      "대한축구협회장",
+      "집행부",
+      "감독",
+      "차기",
       "현영민",
       "현영민 위원장"
     ],
@@ -1203,13 +1208,17 @@
       "축구협회 집행부",
       "축구협회장"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "election",
+      "kfa-executives",
+      "coach-appointment"
+    ],
     "personTags": [
       "person_hyun_young_min"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 9,
+    "relevanceScore": 21,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -1227,8 +1236,8 @@
       ],
       "earliestPublishedAt": 1795582920000,
       "latestPublishedAt": 1795582920000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
@@ -1290,7 +1299,7 @@
     "id": "item_8cea4a2015f3f980",
     "type": "news",
     "title": "\"방대한 자료까지 제출했다\" 모레노 운명의 날… KFA 전강위, 오늘 비공...",
-    "summary": "대한 축구협회 (KFA) 전력강화위원회(전강위)는 25일 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고, 모레노 임시 감독이 지휘한 A매치 6경기에 대한 종합 평가 작업에 돌입한다. 모레노 감독의 계약 기간은 오는...",
+    "summary": "대한축구협회(KFA) 전력강화위원회(전강위)는 25일 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고... 여기에 대한축구협회장 보궐 선거 마저 연내 개최가 무산돼, 차기 집행부가 정식 사령탑을 선임해야 한다는...",
     "url": "https://www.fnnews.com/news/202611251151458137",
     "originalUrl": "https://www.fnnews.com/news/202611251151458137",
     "publisher": "fnnews.com",
@@ -1298,7 +1307,13 @@
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
       "KFA",
-      "대한 축구협회",
+      "대한축구협회",
+      "축구협회장",
+      "대한축구협회장",
+      "집행부",
+      "사령탑",
+      "선임",
+      "차기",
       "현영민",
       "현영민 위원장"
     ],
@@ -1315,13 +1330,17 @@
       "축구협회장",
       "KFA"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "election",
+      "kfa-executives",
+      "coach-appointment"
+    ],
     "personTags": [
       "person_hyun_young_min"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 29,
+    "relevanceScore": 41,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -1339,8 +1358,8 @@
       ],
       "earliestPublishedAt": 1795575180000,
       "latestPublishedAt": 1795575180000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
@@ -1439,8 +1458,8 @@
       ],
       "earliestPublishedAt": 1795574520000,
       "latestPublishedAt": 1795574520000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
@@ -1556,8 +1575,8 @@
       ],
       "earliestPublishedAt": 1795573080000,
       "latestPublishedAt": 1795573080000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
@@ -1650,14 +1669,16 @@
     "id": "item_bb70a81fb68c5bac",
     "type": "news",
     "title": "모레노 재계약 촉각…축구협회 전강위 오늘 비공개 개최",
-    "summary": "축구협회 전력강화위원회는 오늘 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고 모레노 감독을 종합 평가한다. 모레노 임시 감독의 계약 기간은 오는 27일 만료된다. 협회 는 전강위 회의를 거쳐 모레노...",
+    "summary": "축구협회 전력강화위원회는 오늘 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고 모레노 감독을... 아시안컵과 대한축구협회장 보궐 선거 연기도 변수다. 당초 모레노 임시 감독은 6경기 평가 결과에 따라...",
     "url": "https://www.newsis.com/view/NISX20261125_0003882281",
     "originalUrl": "https://www.newsis.com/view/NISX20261125_0003882281",
     "publisher": "newsis.com",
     "publishedAt": "2026-11-25T01:32:00.000Z",
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
-      "축구협회",
+      "대한축구협회",
+      "축구협회장",
+      "대한축구협회장",
       "현영민",
       "현영민 위원장"
     ],
@@ -1673,13 +1694,15 @@
       "축구협회 집행부",
       "축구협회장"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "election"
+    ],
     "personTags": [
       "person_hyun_young_min"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 13,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -1697,8 +1720,8 @@
       ],
       "earliestPublishedAt": 1795570320000,
       "latestPublishedAt": 1795570320000,
-      "representativeCollectedAt": 1797384861995,
-      "latestCollectedAt": 1797384861995
+      "representativeCollectedAt": 1797425619900,
+      "latestCollectedAt": 1797425619900
     }
   },
   {
