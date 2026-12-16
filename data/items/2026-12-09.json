@@ -54,7 +54,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.hankyung.com/article/2026120901221"
+      ],
+      "stories": [
+        "news|news|[데스크 칼럼] 느림보 일본에 뒤지는 한국|hankyung.com|2026-12-09T15:20:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[데스크 칼럼] 느림보 일본에 뒤지는 한국|hankyung.com"
+      ],
+      "earliestPublishedAt": 1796829600000,
+      "latestPublishedAt": 1796829600000,
+      "representativeCollectedAt": 1797384861995,
+      "latestCollectedAt": 1797384861995
+    }
   },
   {
     "id": "item_c4665d64dbd5633c",
@@ -304,8 +320,8 @@
       ],
       "earliestPublishedAt": 1796796360000,
       "latestPublishedAt": 1796796360000,
-      "representativeCollectedAt": 1797313253773,
-      "latestCollectedAt": 1797313253773
+      "representativeCollectedAt": 1797384861995,
+      "latestCollectedAt": 1797384861995
     }
   },
   {
@@ -375,8 +391,8 @@
       ],
       "earliestPublishedAt": 1796787720000,
       "latestPublishedAt": 1796787720000,
-      "representativeCollectedAt": 1797313253773,
-      "latestCollectedAt": 1797313253773
+      "representativeCollectedAt": 1797384861995,
+      "latestCollectedAt": 1797384861995
     }
   },
   {
