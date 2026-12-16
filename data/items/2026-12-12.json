@@ -54,8 +54,8 @@
       ],
       "earliestPublishedAt": 1797119880000,
       "latestPublishedAt": 1797119880000,
-      "representativeCollectedAt": 1797425619900,
-      "latestCollectedAt": 1797425619900
+      "representativeCollectedAt": 1797458189559,
+      "latestCollectedAt": 1797458189559
     }
   },
   {
@@ -180,8 +180,8 @@
       ],
       "earliestPublishedAt": 1797102000000,
       "latestPublishedAt": 1797102000000,
-      "representativeCollectedAt": 1797425619900,
-      "latestCollectedAt": 1797425619900
+      "representativeCollectedAt": 1797458189559,
+      "latestCollectedAt": 1797458189559
     }
   },
   {
@@ -309,7 +309,23 @@
     "isOfficial": false,
     "relevanceScore": 14,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.sportschosun.com/football/2026-12-12/202612120100072710005605"
+      ],
+      "stories": [
+        "news|news|[오피셜]카타르 '공식발표', '임시 감독'에 무릎 꿇었던 로페테기 끝내...|sportschosun.com|2026-12-12T03:33:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[오피셜]카타르 '공식발표', '임시 감독'에 무릎 꿇었던 로페테기 끝내...|sportschosun.com"
+      ],
+      "earliestPublishedAt": 1797046380000,
+      "latestPublishedAt": 1797046380000,
+      "representativeCollectedAt": 1797458189559,
+      "latestCollectedAt": 1797458189559
+    }
   },
   {
     "id": "item_04569f00b4692181",
@@ -361,8 +377,8 @@
       ],
       "earliestPublishedAt": 1797041040000,
       "latestPublishedAt": 1797041040000,
-      "representativeCollectedAt": 1797425619900,
-      "latestCollectedAt": 1797425619900
+      "representativeCollectedAt": 1797458189559,
+      "latestCollectedAt": 1797458189559
     }
   },
   {
