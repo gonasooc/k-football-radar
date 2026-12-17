@@ -25,7 +25,23 @@
     "isOfficial": false,
     "relevanceScore": 4,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.dailian.co.kr/news/view/1728069/?sc=Naver"
+      ],
+      "stories": [
+        "news|news|자존심 회복 노리는 k리그 구단, 외국인 감독이 대세?|dailian.co.kr|2026-12-16T23:41:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|자존심 회복 노리는 k리그 구단, 외국인 감독이 대세?|dailian.co.kr"
+      ],
+      "earliestPublishedAt": 1797464460000,
+      "latestPublishedAt": 1797464460000,
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
+    }
   },
   {
     "id": "item_e12f203ec9f53d99",
@@ -73,7 +89,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.yna.co.kr/view/AKR20261215165100005?input=1195m"
+      ],
+      "stories": [
+        "news|news|[2026결산] 화제의 인물 : 국내|yna.co.kr|2026-12-16T22:11:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[2026결산] 화제의 인물 : 국내|yna.co.kr"
+      ],
+      "earliestPublishedAt": 1797459060000,
+      "latestPublishedAt": 1797459060000,
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
+    }
   },
   {
     "id": "item_b0f9db75b032589c",
@@ -128,7 +160,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://sports.donga.com/sports/article/all/20261216/135214226/1"
+      ],
+      "stories": [
+        "news|news|[사커피플] ag 금메달에도 마냥 웃지 못했던 이민성 감독이 돌아본 다사...|sports.donga.com|2026-12-16T21:01:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[사커피플] ag 금메달에도 마냥 웃지 못했던 이민성 감독이 돌아본 다사...|sports.donga.com"
+      ],
+      "earliestPublishedAt": 1797454860000,
+      "latestPublishedAt": 1797454860000,
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
+    }
   },
   {
     "id": "item_543161aefdb9eb45",
@@ -211,8 +259,8 @@
       ],
       "earliestPublishedAt": 1797433260000,
       "latestPublishedAt": 1797433260000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -401,15 +449,31 @@
     "isOfficial": false,
     "relevanceScore": 3,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.ytn.co.kr/_ln/0107_202612162215368641"
+      ],
+      "stories": [
+        "news|news|모레노 감독 입국...모레 정식 취임 기자회견|ytn.co.kr|2026-12-16T13:15:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|모레노 감독 입국...모레 정식 취임 기자회견|ytn.co.kr"
+      ],
+      "earliestPublishedAt": 1797426900000,
+      "latestPublishedAt": 1797426900000,
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
+    }
   },
   {
-    "id": "item_095e695a4457e0b3",
+    "id": "item_880ca369b0d7847c",
     "type": "news",
     "title": "K리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...",
     "summary": "[A 전 심판 부위원장/음성변조 : \"회장 선거 에서 또 ( 정몽규 ) 회장이 다시 당선되고 하면 우리 체제가 그대로 유지될 수 있지 않을까 하는 그런 마음에서 제 자의적으로 한 얘기죠.\"] 설상가상으로 협회 등록 심판 수도...",
-    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740839&ref=A",
-    "originalUrl": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740839&ref=A",
+    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741516&ref=A",
+    "originalUrl": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741516&ref=A",
     "publisher": "news.kbs.co.kr",
     "publishedAt": "2026-12-16T12:51:00.000Z",
     "collectedAt": "2026-12-16T21:56:29.559Z",
@@ -442,19 +506,21 @@
       "version": 1,
       "urls": [
         "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740839&ref=A",
-        "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741103&ref=A"
+        "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741103&ref=A",
+        "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741516&ref=A"
       ],
       "stories": [
         "news|news|k리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...|news.kbs.co.kr|2026-12-16T12:51:00.000Z",
-        "news|news|k리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...|news.kbs.co.kr|2026-12-16T22:45:00.000Z"
+        "news|news|k리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...|news.kbs.co.kr|2026-12-16T22:45:00.000Z",
+        "news|news|k리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...|news.kbs.co.kr|2026-12-17T03:54:00.000Z"
       ],
       "nearKeys": [
         "news|news|k리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...|news.kbs.co.kr"
       ],
       "earliestPublishedAt": 1797425460000,
-      "latestPublishedAt": 1797461100000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "latestPublishedAt": 1797479640000,
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -502,8 +568,8 @@
       ],
       "earliestPublishedAt": 1797423360000,
       "latestPublishedAt": 1797423360000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -562,8 +628,8 @@
       ],
       "earliestPublishedAt": 1797420720000,
       "latestPublishedAt": 1797420720000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -663,8 +729,8 @@
       ],
       "earliestPublishedAt": 1797413760000,
       "latestPublishedAt": 1797413760000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -710,8 +776,8 @@
       ],
       "earliestPublishedAt": 1797413640000,
       "latestPublishedAt": 1797413640000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -758,8 +824,8 @@
       ],
       "earliestPublishedAt": 1797411900000,
       "latestPublishedAt": 1797411900000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -810,8 +876,8 @@
       ],
       "earliestPublishedAt": 1797409680000,
       "latestPublishedAt": 1797409680000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -863,9 +929,41 @@
       ],
       "earliestPublishedAt": 1797409200000,
       "latestPublishedAt": 1797409200000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
+  },
+  {
+    "id": "item_734c32f21806ae63",
+    "type": "news",
+    "title": "'정규직 전환' 모레노 감독, 韓 입국…18일 기자회견 앞으로 계획 밝혀",
+    "summary": "대한 축구협회 전력강화위원회는 감독 선임 여부에 대한 평가 작업에 들어갔고, 지난 2일 모레노 감독 에게 2027 아시안컵까지 대표팀 지휘봉을 맡기기로 결정했다. 모레노 감독 은 임시 사령탑 시절에도 천안...",
+    "url": "https://www.newspim.com/news/view/20261216001117",
+    "originalUrl": "https://www.newspim.com/news/view/20261216001117",
+    "publisher": "newspim.com",
+    "publishedAt": "2026-12-16T08:10:00.000Z",
+    "collectedAt": "2026-12-17T10:34:57.222Z",
+    "matchedKeywords": [
+      "대한 축구협회",
+      "감독 선임",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "선임"
+    ],
+    "discoveryQueries": [
+      "대표팀 감독 선임",
+      "축구협회 감독 선임"
+    ],
+    "issueTags": [
+      "coach-appointment"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 10,
+    "relevanceTier": "secondary",
+    "labels": []
   },
   {
     "id": "item_1ae5e2092b20c99f",
@@ -912,9 +1010,45 @@
       ],
       "earliestPublishedAt": 1797407520000,
       "latestPublishedAt": 1797407520000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
+  },
+  {
+    "id": "item_05a2ace1233130d5",
+    "type": "news",
+    "title": "정식 사령탑 된 모레노 감독 입국…18일 취임 기자회견",
+    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 모레노 감독을 공식 사령탑으로 영입하기로...",
+    "url": "https://www.kyeonggi.com/article/20261216580484",
+    "originalUrl": "https://www.kyeonggi.com/article/20261216580484",
+    "publisher": "kyeonggi.com",
+    "publishedAt": "2026-12-16T07:43:00.000Z",
+    "collectedAt": "2026-12-17T10:34:57.222Z",
+    "matchedKeywords": [
+      "대한 축구협회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "복귀",
+      "현영민"
+    ],
+    "discoveryQueries": [
+      "\"현영민\" 대한축구협회",
+      "\"현영민\" 축구협회"
+    ],
+    "issueTags": [
+      "coach-appointment"
+    ],
+    "personTags": [
+      "person_hyun_young_min"
+    ],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 13,
+    "relevanceTier": "secondary",
+    "labels": [
+      "인물 언급"
+    ]
   },
   {
     "id": "item_b344daeba7456789",
@@ -1004,8 +1138,8 @@
       ],
       "earliestPublishedAt": 1797406860000,
       "latestPublishedAt": 1797406860000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -1053,23 +1187,27 @@
       ],
       "earliestPublishedAt": 1797405600000,
       "latestPublishedAt": 1797405600000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
     "id": "item_8d8dd79578b05ae6",
     "type": "news",
     "title": "'한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비",
-    "summary": "모레노 감독은 모레(18일) 천안 코리아풋볼 파크에서 정식 감독 부임 소감과 향후 계획을 설명하는 기자회견에 나서고, 오는 22일 서울월드컵경기장에서 예정된 2026 KFA 어워즈에 참석합니다. 임시 사령탑 시절 천안...",
+    "summary": "모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 평가를 거쳐 모레노 감독을 정식 감독으로 영입하기로 결정했습니다. 임기는 2027년...",
     "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008896180&plink=ORI",
     "originalUrl": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008896180&plink=ORI",
     "publisher": "news.sbs.co.kr",
     "publishedAt": "2026-12-16T07:19:00.000Z",
     "collectedAt": "2026-12-16T12:53:39.900Z",
     "matchedKeywords": [
+      "대한 축구협회",
+      "전력강화위원회",
       "감독",
-      "부임"
+      "전력강화위원",
+      "복귀",
+      "현영민"
     ],
     "discoveryQueries": [
       "\"현영민\" 대한축구협회",
@@ -1080,12 +1218,16 @@
     "issueTags": [
       "coach-appointment"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_hyun_young_min"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 4,
+    "relevanceScore": 13,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -1099,8 +1241,8 @@
       ],
       "earliestPublishedAt": 1797405540000,
       "latestPublishedAt": 1797405540000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -1146,8 +1288,8 @@
       ],
       "earliestPublishedAt": 1797405240000,
       "latestPublishedAt": 1797405240000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -1236,23 +1378,27 @@
       ],
       "earliestPublishedAt": 1797405120000,
       "latestPublishedAt": 1797405120000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
     "id": "item_679e344188b48155",
     "type": "news",
     "title": "'한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비",
-    "summary": "모레노 감독은 18일 천안 코리아풋볼 파크에서 정식 감독 부임 소감과 향후 계획을 설명하는 기자회견에 나서고, 22일에는 서울월드컵경기장에서 예정된 2026 KFA 어워즈에도 참석한다. 더불어 모레노 감독과...",
+    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 마침내 모레노 감독을 공식 사령탑으로...",
     "url": "https://www.yna.co.kr/view/AKR20261216145100007?input=1195m",
     "originalUrl": "https://www.yna.co.kr/view/AKR20261216145100007?input=1195m",
     "publisher": "yna.co.kr",
     "publishedAt": "2026-12-16T07:02:00.000Z",
     "collectedAt": "2026-12-16T12:53:39.900Z",
     "matchedKeywords": [
+      "대한 축구협회",
+      "전력강화위원회",
       "감독",
-      "부임"
+      "전력강화위원",
+      "복귀",
+      "현영민"
     ],
     "discoveryQueries": [
       "\"현영민\" 대한축구협회",
@@ -1263,12 +1409,16 @@
     "issueTags": [
       "coach-appointment"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_hyun_young_min"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 4,
+    "relevanceScore": 13,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -1282,8 +1432,8 @@
       ],
       "earliestPublishedAt": 1797404520000,
       "latestPublishedAt": 1797404520000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -1327,8 +1477,8 @@
       ],
       "earliestPublishedAt": 1797396240000,
       "latestPublishedAt": 1797396240000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -1385,8 +1535,8 @@
       ],
       "earliestPublishedAt": 1797388020000,
       "latestPublishedAt": 1797388020000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   }
 ]

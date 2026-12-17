@@ -264,8 +264,8 @@
       ],
       "earliestPublishedAt": 1795470360000,
       "latestPublishedAt": 1795470360000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -515,8 +515,8 @@
       ],
       "earliestPublishedAt": 1795449600000,
       "latestPublishedAt": 1795449600000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -621,8 +621,8 @@
       ],
       "earliestPublishedAt": 1795446120000,
       "latestPublishedAt": 1795446120000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -852,8 +852,8 @@
       ],
       "earliestPublishedAt": 1795436460000,
       "latestPublishedAt": 1795474020000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -1412,8 +1412,8 @@
       ],
       "earliestPublishedAt": 1795428540000,
       "latestPublishedAt": 1795428540000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -1520,8 +1520,8 @@
       ],
       "earliestPublishedAt": 1795425000000,
       "latestPublishedAt": 1795425000000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -1916,8 +1916,8 @@
       ],
       "earliestPublishedAt": 1795419480000,
       "latestPublishedAt": 1795419480000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -2055,8 +2055,8 @@
       ],
       "earliestPublishedAt": 1795415460000,
       "latestPublishedAt": 1795415460000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -2163,8 +2163,8 @@
       ],
       "earliestPublishedAt": 1795415100000,
       "latestPublishedAt": 1795415100000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -2453,15 +2453,15 @@
       ],
       "earliestPublishedAt": 1795410960000,
       "latestPublishedAt": 1795410960000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
     "id": "item_3d959bb95568e4e3",
     "type": "news",
     "title": "'유소년 축구 51억'에 '칸쿤 비즈니스석'까지…감사원, 대한축구협회·...",
-    "summary": "대한 축구협회 는 물론 국민 세금으로 운영되는 전국 18개 시·도민 프로 축구 단까지 감사 대상에 올랐다.... 칸쿤이 오히려 싸서 총 4000만원가량 절감했다\"고 해명 했다. 그러나 구단에 배포한 공문에서 칸쿤 일정을 빠뜨린...",
+    "summary": "축구협회 는 앞서 2024년과 2025년에도 문체부 감사 를 받았다. 당시에는 국가대표팀 감독 선임 과정과 조직 운영, 계약·회계 문제 등이 점검 대상이었다. 그러나 국회에서는 감사 뒤 문체부 의 후속 조치가 처분 요구나...",
     "url": "http://www.spochoo.com/news/articleView.html?idxno=132335",
     "originalUrl": "http://www.spochoo.com/news/articleView.html?idxno=132335",
     "publisher": "spochoo.com",
@@ -2470,8 +2470,12 @@
     "matchedKeywords": [
       "대한축구협회",
       "감사",
-      "대한 축구협회",
-      "해명"
+      "축구협회",
+      "문체부 감사",
+      "감독 선임",
+      "대표팀 감독",
+      "감독",
+      "선임"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -2484,14 +2488,14 @@
       "축구협회 해명"
     ],
     "issueTags": [
-      "mcst-audit"
+      "mcst-audit",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 49,
+    "relevanceScore": 48,
     "labels": [
-      "해명 키워드 포함",
       "감사 키워드 포함"
     ],
     "dedupeState": {
@@ -2507,8 +2511,8 @@
       ],
       "earliestPublishedAt": 1795410360000,
       "latestPublishedAt": 1795410360000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -2562,8 +2566,8 @@
       ],
       "earliestPublishedAt": 1795408560000,
       "latestPublishedAt": 1795408560000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -2656,8 +2660,8 @@
       ],
       "earliestPublishedAt": 1795406160000,
       "latestPublishedAt": 1795406160000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -2901,8 +2905,8 @@
       ],
       "earliestPublishedAt": 1795399500000,
       "latestPublishedAt": 1795399500000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -3037,8 +3041,8 @@
       ],
       "earliestPublishedAt": 1795398960000,
       "latestPublishedAt": 1795398960000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
@@ -3082,8 +3086,8 @@
       ],
       "earliestPublishedAt": 1795397460000,
       "latestPublishedAt": 1795397460000,
-      "representativeCollectedAt": 1797475796274,
-      "latestCollectedAt": 1797475796274
+      "representativeCollectedAt": 1797503697222,
+      "latestCollectedAt": 1797503697222
     }
   },
   {
