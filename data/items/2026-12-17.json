@@ -515,6 +515,22 @@
     "relevanceScore": 20,
     "relevanceTier": "secondary",
     "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.youtube.com/watch?v=Rg8u6I3GLG4"
+      ],
+      "stories": [
+        "youtube|youtube|대한축구협회 사태 북한이었더라면|tae yong-ho tv|2026-12-17T02:06:40Z"
+      ],
+      "nearKeys": [
+        "youtube|youtube|대한축구협회 사태 북한이었더라면|tae yong-ho tv"
+      ],
+      "earliestPublishedAt": 1797473200000,
+      "latestPublishedAt": 1797473200000,
+      "representativeCollectedAt": 1797530142663,
+      "latestCollectedAt": 1797530142663
+    },
     "youtube": {
       "videoId": "Rg8u6I3GLG4",
       "channelId": "UCwVew-Vse9fK_Sl6bvF9xTA",

@@ -655,6 +655,22 @@
     "relevanceScore": 3,
     "relevanceTier": "secondary",
     "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.youtube.com/watch?v=MUZtOxSVehE"
+      ],
+      "stories": [
+        "youtube|youtube|민주당 내부 갈등부터 축구협회·예산안까지 총정리 ｜매불쇼 26.12.04|팟빵아카이브|2026-12-16T10:42:53Z"
+      ],
+      "nearKeys": [
+        "youtube|youtube|민주당 내부 갈등부터 축구협회·예산안까지 총정리 ｜매불쇼 26.12.04|팟빵아카이브"
+      ],
+      "earliestPublishedAt": 1797417773000,
+      "latestPublishedAt": 1797417773000,
+      "representativeCollectedAt": 1797530142663,
+      "latestCollectedAt": 1797530142663
+    },
     "youtube": {
       "videoId": "MUZtOxSVehE",
       "channelId": "UC9VVwmM6YFQAqfF8q4qsy8A",
