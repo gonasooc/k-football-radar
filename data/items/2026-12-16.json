@@ -238,6 +238,22 @@
     "relevanceScore": 6,
     "relevanceTier": "secondary",
     "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.youtube.com/watch?v=VOeXFH6yGGQ"
+      ],
+      "stories": [
+        "youtube|youtube|오심 줄었다는데…흔들리는 판정 신뢰, 해법은? / 연합뉴스tv (yonhapnewstv)|연합뉴스tv|2026-12-16T14:34:35Z"
+      ],
+      "nearKeys": [
+        "youtube|youtube|오심 줄었다는데…흔들리는 판정 신뢰, 해법은? / 연합뉴스tv (yonhapnewstv)|연합뉴스tv"
+      ],
+      "earliestPublishedAt": 1797431675000,
+      "latestPublishedAt": 1797431675000,
+      "representativeCollectedAt": 1797486868152,
+      "latestCollectedAt": 1797486868152
+    },
     "youtube": {
       "videoId": "VOeXFH6yGGQ",
       "channelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
@@ -340,8 +356,8 @@
       ],
       "earliestPublishedAt": 1797429837000,
       "latestPublishedAt": 1797445976000,
-      "representativeCollectedAt": 1797455110505,
-      "latestCollectedAt": 1797455110505
+      "representativeCollectedAt": 1797486868152,
+      "latestCollectedAt": 1797486868152
     },
     "youtube": {
       "videoId": "uhGuhwEgTUA",
@@ -548,6 +564,53 @@
       "latestPublishedAt": 1797420720000,
       "representativeCollectedAt": 1797475796274,
       "latestCollectedAt": 1797475796274
+    }
+  },
+  {
+    "id": "youtube_MUZtOxSVehE",
+    "type": "youtube",
+    "title": "민주당 내부 갈등부터 축구협회·예산안까지 총정리 ｜매불쇼 26.12.04",
+    "summary": "윤석열 탄핵소추안 투표 불성립 사태를 통해 본 민주주의의 절차적 중요성과 국회의 현실을 분석합니다. 이번 영상에서는 대통령 탄핵소추안 투표가 무산된 국가적 상황을 심도 있게 다룹니다. 민주주의는 내용만큼이나 절차적 정당성이 중요함에도 불구하고, 투표조차 이루어지지 않은 현 상황에 대해 출연진들이 날카로운 비판을 이어갑니다. 국민이 지켜보는 중대한 사안인 만큼 집권 여당의 책임 있는 자세가 요구되는 시점입니다. 또한 대법원장 탄핵 논란과 축구협회 문제, 그리고 복지 현안까지 우리 사회를 관통하는 다양한 이슈들을 짚어봅니다. 민주주의 가치를 지키기 위해 무엇이 필요한지, 정치적 논쟁 너머의 본질적인 문제들을 정리했습니다. 매불쇼의 주요 현안 분석을 매일 확인하고 싶으시다면 구독 부탁드립니다. 오늘 다룬 주제...",
+    "url": "https://www.youtube.com/watch?v=MUZtOxSVehE",
+    "originalUrl": "https://www.youtube.com/watch?v=MUZtOxSVehE",
+    "publisher": "팟빵아카이브",
+    "publishedAt": "2026-12-16T10:42:53Z",
+    "collectedAt": "2026-12-17T05:54:28.152Z",
+    "matchedKeywords": [
+      "축구협회"
+    ],
+    "discoveryQueries": [
+      "\"대한축구협회\"|\"축구협회\"|\"KFA\""
+    ],
+    "issueTags": [],
+    "personTags": [],
+    "sourceType": "youtube",
+    "isOfficial": false,
+    "relevanceScore": 3,
+    "relevanceTier": "secondary",
+    "labels": [],
+    "youtube": {
+      "videoId": "MUZtOxSVehE",
+      "channelId": "UC9VVwmM6YFQAqfF8q4qsy8A",
+      "channelStatus": "unlisted",
+      "contentRelevanceTier": "secondary",
+      "tags": [
+        "매불쇼",
+        "최욱",
+        "대한민국",
+        "주식",
+        "민주당",
+        "민주주의",
+        "대법원장 탄핵",
+        "한덕수",
+        "이재명"
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/MUZtOxSVehE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "durationSeconds": 426
     }
   },
   {
