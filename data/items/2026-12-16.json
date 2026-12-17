@@ -1,5 +1,81 @@
 [
   {
+    "id": "item_15034beda9dafd19",
+    "type": "news",
+    "title": "자존심 회복 노리는 K리그 구단, 외국인 감독이 대세?",
+    "summary": "그러자 기존 정정용 감독 과 결별하고 2022년 카타르월드컵에서 한국 대표팀 을 16강에 올려 놓은 ‘빅네임’ 파울루 벤투 감독 을 선임 했다. 벤투 감독 은 2018년부터 2022년까지 4년간 한국 대표팀 을 이끌며 국내 축구 환경과...",
+    "url": "https://www.dailian.co.kr/news/view/1728069/?sc=Naver",
+    "originalUrl": "https://www.dailian.co.kr/news/view/1728069/?sc=Naver",
+    "publisher": "dailian.co.kr",
+    "publishedAt": "2026-12-16T23:41:00.000Z",
+    "collectedAt": "2026-12-17T02:49:56.274Z",
+    "matchedKeywords": [
+      "감독",
+      "선임"
+    ],
+    "discoveryQueries": [
+      "대표팀 감독",
+      "대표팀 감독 선임"
+    ],
+    "issueTags": [
+      "coach-appointment"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 4,
+    "relevanceTier": "secondary",
+    "labels": []
+  },
+  {
+    "id": "item_e12f203ec9f53d99",
+    "type": "news",
+    "title": "[2026결산] 화제의 인물 : 국내",
+    "summary": "오세훈 서울시장은 '6·3 지방 선거 '에서 사상 첫 5선 서울시장이라는 기록을 쓴 데 이어 '명태균 여론조사비... 정몽규 전 대한 축구협회 장과 함께 국회 청문회에 증인으로 불려 나갔고, 감독 선임 의혹과 관련해 경찰의...",
+    "url": "https://www.yna.co.kr/view/AKR20261215165100005?input=1195m",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261215165100005?input=1195m",
+    "publisher": "yna.co.kr",
+    "publishedAt": "2026-12-16T22:11:00.000Z",
+    "collectedAt": "2026-12-17T02:49:56.274Z",
+    "matchedKeywords": [
+      "대한 축구협회",
+      "감독 선임",
+      "감독",
+      "선임",
+      "정몽규",
+      "청문회"
+    ],
+    "discoveryQueries": [
+      "\"정몽규\" 대한축구협회",
+      "\"정몽규\" 선거",
+      "\"정몽규\" 축구협회",
+      "\"홍명보\" 대한축구협회",
+      "\"홍명보\" 선거",
+      "\"홍명보\" 축구협회",
+      "대표팀 감독",
+      "대표팀 감독 선임",
+      "대한축구협회",
+      "대한축구협회장",
+      "축구협회 감독 선임",
+      "축구협회 감독 후보",
+      "축구협회 회장 선거",
+      "축구협회장"
+    ],
+    "issueTags": [
+      "coach-appointment"
+    ],
+    "personTags": [
+      "person_chung_mong_gyu"
+    ],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 15,
+    "relevanceTier": "secondary",
+    "labels": [
+      "인물 언급"
+    ]
+  },
+  {
     "id": "item_b0f9db75b032589c",
     "type": "news",
     "title": "‘가능한 사랑’, 아카데미 예비후보…韓영화 7년 만에 노미네이트 도전",
@@ -20,6 +96,39 @@
     "relevanceScore": 0,
     "relevanceTier": "secondary",
     "labels": []
+  },
+  {
+    "id": "item_df3e6fb92da78db6",
+    "type": "news",
+    "title": "[사커피플] AG 금메달에도 마냥 웃지 못했던 이민성 감독이 돌아본 다사...",
+    "summary": "이 감독은 “ 정몽규 전 대한 축구협회 장이 오래 전부터 선수들이 병역특례와 관련한 발언에 신중하도록 지도할 것을 당부했다. 나 역시 선수들에게 여러 번 강조했다”며 “정당한 노력도 함께 묻힌 것 같아 더욱...",
+    "url": "https://sports.donga.com/sports/article/all/20261216/135214226/1",
+    "originalUrl": "https://sports.donga.com/sports/article/all/20261216/135214226/1",
+    "publisher": "sports.donga.com",
+    "publishedAt": "2026-12-16T21:01:00.000Z",
+    "collectedAt": "2026-12-17T02:49:56.274Z",
+    "matchedKeywords": [
+      "대한 축구협회",
+      "정몽규"
+    ],
+    "discoveryQueries": [
+      "\"정몽규\" 대한축구협회",
+      "\"정몽규\" 축구협회",
+      "대한축구협회",
+      "대한축구협회장",
+      "축구협회장"
+    ],
+    "issueTags": [],
+    "personTags": [
+      "person_chung_mong_gyu"
+    ],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 9,
+    "relevanceTier": "secondary",
+    "labels": [
+      "인물 언급"
+    ]
   },
   {
     "id": "item_543161aefdb9eb45",
@@ -88,7 +197,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://news.tf.co.kr/read/soccer/2401858.htm"
+      ],
+      "stories": [
+        "news|news|‘야생마’ 김주성의 정년퇴직, 한국축구의 새 이정표 [박순규의 창]|news.tf.co.kr|2026-12-16T15:01:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|‘야생마’ 김주성의 정년퇴직, 한국축구의 새 이정표 [박순규의 창]|news.tf.co.kr"
+      ],
+      "earliestPublishedAt": 1797433260000,
+      "latestPublishedAt": 1797433260000,
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
+    }
   },
   {
     "id": "youtube_VOeXFH6yGGQ",
@@ -159,7 +284,23 @@
     "isOfficial": false,
     "relevanceScore": 6,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.yonhapnewstv.co.kr/news/MYH20261216233348OTJ"
+      ],
+      "stories": [
+        "news|news|오심 줄었다는데…흔들리는 판정 신뢰, 해법은?|yonhapnewstv.co.kr|2026-12-16T14:34:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|오심 줄었다는데…흔들리는 판정 신뢰, 해법은?|yonhapnewstv.co.kr"
+      ],
+      "earliestPublishedAt": 1797431640000,
+      "latestPublishedAt": 1797431640000,
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
+    }
   },
   {
     "id": "youtube_uhGuhwEgTUA",
@@ -223,6 +364,30 @@
     }
   },
   {
+    "id": "item_3de1e041ad60e4eb",
+    "type": "news",
+    "title": "모레노 감독 입국...모레 정식 취임 기자회견",
+    "summary": "축구협회 전력강화위원회는 모레노 감독에게 합격점을 줬고 이사회 를 거쳐 1년짜리 정식 감독 계약을 맺었습니다. 모레노 감독은 주로 유럽에 머물면서 유럽파 선수들 경기를 지켜본 뒤 다음 달 말이나 2월 초 다시...",
+    "url": "https://www.ytn.co.kr/_ln/0107_202612162215368641",
+    "originalUrl": "https://www.ytn.co.kr/_ln/0107_202612162215368641",
+    "publisher": "ytn.co.kr",
+    "publishedAt": "2026-12-16T13:15:00.000Z",
+    "collectedAt": "2026-12-17T02:49:56.274Z",
+    "matchedKeywords": [
+      "축구협회"
+    ],
+    "discoveryQueries": [
+      "축구협회 이사회"
+    ],
+    "issueTags": [],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 3,
+    "relevanceTier": "secondary",
+    "labels": []
+  },
+  {
     "id": "item_095e695a4457e0b3",
     "type": "news",
     "title": "K리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...",
@@ -256,7 +421,25 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740839&ref=A",
+        "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741103&ref=A"
+      ],
+      "stories": [
+        "news|news|k리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...|news.kbs.co.kr|2026-12-16T12:51:00.000Z",
+        "news|news|k리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...|news.kbs.co.kr|2026-12-16T22:45:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|k리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...|news.kbs.co.kr"
+      ],
+      "earliestPublishedAt": 1797425460000,
+      "latestPublishedAt": 1797461100000,
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
+    }
   },
   {
     "id": "item_d06f2e6e74117821",
@@ -303,8 +486,8 @@
       ],
       "earliestPublishedAt": 1797423360000,
       "latestPublishedAt": 1797423360000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -349,7 +532,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.g-enews.com/view.php?ud=20261216202509815031a5c2dd38_1"
+      ],
+      "stories": [
+        "news|news|'정식 사령탑' 모레노 감독 입국...18일 기자회견서 '아시안컵 우승' 청...|g-enews.com|2026-12-16T11:32:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'정식 사령탑' 모레노 감독 입국...18일 기자회견서 '아시안컵 우승' 청...|g-enews.com"
+      ],
+      "earliestPublishedAt": 1797420720000,
+      "latestPublishedAt": 1797420720000,
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
+    }
   },
   {
     "id": "item_4a8b93b1116fbcb5",
@@ -401,8 +600,8 @@
       ],
       "earliestPublishedAt": 1797413760000,
       "latestPublishedAt": 1797413760000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -448,8 +647,8 @@
       ],
       "earliestPublishedAt": 1797413640000,
       "latestPublishedAt": 1797413640000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -496,8 +695,8 @@
       ],
       "earliestPublishedAt": 1797411900000,
       "latestPublishedAt": 1797411900000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -548,8 +747,8 @@
       ],
       "earliestPublishedAt": 1797409680000,
       "latestPublishedAt": 1797409680000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -601,8 +800,8 @@
       ],
       "earliestPublishedAt": 1797409200000,
       "latestPublishedAt": 1797409200000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -650,8 +849,8 @@
       ],
       "earliestPublishedAt": 1797407520000,
       "latestPublishedAt": 1797407520000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -742,8 +941,8 @@
       ],
       "earliestPublishedAt": 1797406860000,
       "latestPublishedAt": 1797406860000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -791,8 +990,8 @@
       ],
       "earliestPublishedAt": 1797405600000,
       "latestPublishedAt": 1797405600000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -837,8 +1036,8 @@
       ],
       "earliestPublishedAt": 1797405540000,
       "latestPublishedAt": 1797405540000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -884,8 +1083,8 @@
       ],
       "earliestPublishedAt": 1797405240000,
       "latestPublishedAt": 1797405240000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -974,8 +1173,8 @@
       ],
       "earliestPublishedAt": 1797405120000,
       "latestPublishedAt": 1797405120000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -1020,8 +1219,8 @@
       ],
       "earliestPublishedAt": 1797404520000,
       "latestPublishedAt": 1797404520000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -1065,8 +1264,8 @@
       ],
       "earliestPublishedAt": 1797396240000,
       "latestPublishedAt": 1797396240000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -1123,8 +1322,8 @@
       ],
       "earliestPublishedAt": 1797388020000,
       "latestPublishedAt": 1797388020000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   }
 ]

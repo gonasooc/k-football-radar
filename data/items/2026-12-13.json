@@ -59,8 +59,8 @@
       ],
       "earliestPublishedAt": 1797202800000,
       "latestPublishedAt": 1797202800000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -116,8 +116,8 @@
       ],
       "earliestPublishedAt": 1797195600000,
       "latestPublishedAt": 1797195600000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -227,7 +227,7 @@
     "id": "item_d4afe0952c619e20",
     "type": "news",
     "title": "대한축구협회 김경식 경기감독관, 2026 한국대학축구연맹 어워즈서 경기...",
-    "summary": "김경식 경기감독관이 지난 11일 용인대학교 무도대학 벽소홀에서 열린 '2026 한국대학축구연맹 어워즈'에서 올 한 해 대학축구 발전과 성공적인 대회 운영에 기여한 공로를 인정받아 경기감독관상을 수상 후 김승희 KFA ...",
+    "summary": "후 김승희 KFA 전무와 기념 촬영에 임하고 있다(사진=김병용 기자) 이날 시상에는 대한축구협회 김승희 전무가... 관계자들에게 감사 와 격려의 마음을 전했다. 김경식 경기감독관은 \"축구를 사랑하는 축구 가족 여러분과...",
     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780637",
     "originalUrl": "https://www.gukjenews.com/news/articleView.html?idxno=3780637",
     "publisher": "gukjenews.com",
@@ -235,7 +235,11 @@
     "collectedAt": "2026-12-13T18:28:36.047Z",
     "matchedKeywords": [
       "대한축구협회",
-      "KFA"
+      "KFA",
+      "전무",
+      "김승희 전무",
+      "대한축구협회 김승희",
+      "감사"
     ],
     "discoveryQueries": [
       "\"김승희\" 감사",
@@ -246,13 +250,20 @@
       "축구협회 전무",
       "KFA"
     ],
-    "issueTags": [],
-    "personTags": [],
+    "issueTags": [
+      "kfa-executives"
+    ],
+    "personTags": [
+      "person_kim_seung_hee"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 26,
+    "relevanceScore": 35,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급",
+      "감사 키워드 포함"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -266,15 +277,15 @@
       ],
       "earliestPublishedAt": 1797163800000,
       "latestPublishedAt": 1797163800000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
     "id": "item_1e420b30d9a94a32",
     "type": "news",
     "title": "\"선수가 없으면 심판도 없다\" KFA 김선욱·이호준 심판, 대학축구 시상...",
-    "summary": "대한축구협회 김선욱 심판(우)과 이호준 심판(좌)이 지난 11일 열린 '2026 한국대학축구연맹 시상식'에서 영예의 심판상을 수상 후 김현태 KFA 대회위원장과 기념 촬영에 임하고 있다(사진=김병용 기자) \"선수가 없으면 심판도...",
+    "summary": "대한 축구협회 김선욱 심판(우)과 이호준 심판(좌)이 지난 11일 열린 '2026 한국대학 축구 연맹 시상식'에서... 한국대학 축구 연맹 박한동 회장님을 비롯한 관계자분들께 감사 드린다\"고 인사를 전했다. 이어 \"저희는 선수가...",
     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780627",
     "originalUrl": "https://www.gukjenews.com/news/articleView.html?idxno=3780627",
     "publisher": "gukjenews.com",
@@ -282,7 +293,8 @@
     "collectedAt": "2026-12-13T18:28:36.047Z",
     "matchedKeywords": [
       "KFA",
-      "대한축구협회"
+      "대한 축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -293,9 +305,11 @@
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 26,
+    "relevanceScore": 28,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "감사 키워드 포함"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -309,8 +323,8 @@
       ],
       "earliestPublishedAt": 1797162960000,
       "latestPublishedAt": 1797162960000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   },
   {
@@ -466,8 +480,8 @@
       ],
       "earliestPublishedAt": 1797122400000,
       "latestPublishedAt": 1797122400000,
-      "representativeCollectedAt": 1797458189559,
-      "latestCollectedAt": 1797458189559
+      "representativeCollectedAt": 1797475796274,
+      "latestCollectedAt": 1797475796274
     }
   }
 ]
