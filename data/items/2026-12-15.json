@@ -88,8 +88,8 @@
       ],
       "earliestPublishedAt": 1797353940000,
       "latestPublishedAt": 1797353940000,
-      "representativeCollectedAt": 1797578017974,
-      "latestCollectedAt": 1797578017974
+      "representativeCollectedAt": 1797603949362,
+      "latestCollectedAt": 1797603949362
     }
   },
   {
@@ -135,8 +135,8 @@
       ],
       "earliestPublishedAt": 1797328500000,
       "latestPublishedAt": 1797328500000,
-      "representativeCollectedAt": 1797578017974,
-      "latestCollectedAt": 1797578017974
+      "representativeCollectedAt": 1797603949362,
+      "latestCollectedAt": 1797603949362
     }
   },
   {
@@ -206,8 +206,8 @@
       ],
       "earliestPublishedAt": 1797326520000,
       "latestPublishedAt": 1797326520000,
-      "representativeCollectedAt": 1797578017974,
-      "latestCollectedAt": 1797578017974
+      "representativeCollectedAt": 1797603949362,
+      "latestCollectedAt": 1797603949362
     }
   },
   {
@@ -253,8 +253,8 @@
       ],
       "earliestPublishedAt": 1797324600000,
       "latestPublishedAt": 1797324600000,
-      "representativeCollectedAt": 1797578017974,
-      "latestCollectedAt": 1797578017974
+      "representativeCollectedAt": 1797603949362,
+      "latestCollectedAt": 1797603949362
     }
   },
   {
@@ -330,7 +330,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.xportsnews.com/article/2229141"
+      ],
+      "stories": [
+        "news|news|[오피셜] '韓 축구 대형 천재' 깜짝 뉴스! 이제 k리그 감독할 수 있다…...|xportsnews.com|2026-12-15T03:13:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[오피셜] '韓 축구 대형 천재' 깜짝 뉴스! 이제 k리그 감독할 수 있다…...|xportsnews.com"
+      ],
+      "earliestPublishedAt": 1797304380000,
+      "latestPublishedAt": 1797304380000,
+      "representativeCollectedAt": 1797603949362,
+      "latestCollectedAt": 1797603949362
+    }
   },
   {
     "id": "item_69a9f31b47e230a0",
@@ -369,8 +385,8 @@
       ],
       "earliestPublishedAt": 1797300840000,
       "latestPublishedAt": 1797300840000,
-      "representativeCollectedAt": 1797578017974,
-      "latestCollectedAt": 1797578017974
+      "representativeCollectedAt": 1797603949362,
+      "latestCollectedAt": 1797603949362
     }
   },
   {
@@ -488,8 +504,8 @@
       ],
       "earliestPublishedAt": 1797296400000,
       "latestPublishedAt": 1797296400000,
-      "representativeCollectedAt": 1797578017974,
-      "latestCollectedAt": 1797578017974
+      "representativeCollectedAt": 1797603949362,
+      "latestCollectedAt": 1797603949362
     }
   }
 ]
