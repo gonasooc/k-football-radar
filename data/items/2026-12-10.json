@@ -169,8 +169,8 @@
       ],
       "earliestPublishedAt": 1796943600000,
       "latestPublishedAt": 1796943600000,
-      "representativeCollectedAt": 1797555604752,
-      "latestCollectedAt": 1797555604752
+      "representativeCollectedAt": 1797578017974,
+      "latestCollectedAt": 1797578017974
     }
   },
   {
@@ -233,7 +233,7 @@
     "id": "item_d82bb23536daba4d",
     "type": "news",
     "title": "'정식 사령탑' 모레노, 한국 돌아와 아시안컵 로드맵 밝힌다",
-    "summary": "11월 말 계약이 만료된 그는 대한 축구협회 전력강화위원회의 평가 후 이사회 를 통해 최근 정식 감독으로 재계약을 맺었다. 계약 기간은 2027년 12월 예정된 아시아 축구 연맹(AFC) 아시안컵 종료 시까지다. 당초 내년 1~2월...",
+    "summary": "연내 무산된 대한 축구협회 차기 회장 선거도 내년 2분기로 미뤄지면서 모레노 감독의 두 번째 계약 연장은 아시안컵 성적을 두고 새 집행부 에서 결정할 전망이다. 모레노호는 내년 3월(2경기)과 6월(2경기), 9~10월...",
     "url": "https://www.newsis.com/view/NISX20261210_0003903985",
     "originalUrl": "https://www.newsis.com/view/NISX20261210_0003903985",
     "publisher": "newsis.com",
@@ -241,7 +241,10 @@
     "collectedAt": "2026-12-11T03:52:59.137Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "회장 선거",
+      "집행부",
+      "감독",
+      "차기"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -250,12 +253,14 @@
       "축구협회 회장 선거"
     ],
     "issueTags": [
-      "kfa-executives"
+      "election",
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 18,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -271,8 +276,8 @@
       ],
       "earliestPublishedAt": 1796936400000,
       "latestPublishedAt": 1796936400000,
-      "representativeCollectedAt": 1797555604752,
-      "latestCollectedAt": 1797555604752
+      "representativeCollectedAt": 1797578017974,
+      "latestCollectedAt": 1797578017974
     }
   },
   {
@@ -634,8 +639,8 @@
       ],
       "earliestPublishedAt": 1796887320000,
       "latestPublishedAt": 1796887320000,
-      "representativeCollectedAt": 1797555604752,
-      "latestCollectedAt": 1797555604752
+      "representativeCollectedAt": 1797578017974,
+      "latestCollectedAt": 1797578017974
     }
   },
   {
@@ -690,7 +695,7 @@
     "id": "item_7cfc2997cbe002da",
     "type": "news",
     "title": "KFA선거 TF구성 합의했지만…‘거버넌스 개혁부터’ FIFA, ‘선거부터’...",
-    "summary": "대한 축구협회 (KFA) 회장 선거제도와 더불어 거버넌스 개혁을 두고 대립각을 세운 국제 축구 연맹(FIFA)... 체육회 이사회 의결을 거쳐 최대 6개월 연장이 가능하다. 정몽규 전 회장은 지난 7월6일 사퇴했다. FIFA·AFC는 KFA의...",
+    "summary": "대한 축구협회 (KFA) 회장 선거제도와 더불어 거버넌스 개혁을 두고 대립각을 세운 국제 축구 연맹(FIFA)... 정몽규 전 회장은 지난 7월6일 사퇴했다. FIFA·AFC는 KFA의 국내 상위 단체인 체육회의 이런 규정을 인지하고 있다....",
     "url": "https://www.sportsseoul.com/news/read/1655723?ref=naver",
     "originalUrl": "https://www.sportsseoul.com/news/read/1655723?ref=naver",
     "publisher": "sportsseoul.com",
@@ -700,7 +705,6 @@
       "대한 축구협회",
       "KFA",
       "회장 선거",
-      "이사회",
       "정몽규",
       "사퇴"
     ],
@@ -722,15 +726,14 @@
       "KFA"
     ],
     "issueTags": [
-      "election",
-      "kfa-executives"
+      "election"
     ],
     "personTags": [
       "person_chung_mong_gyu"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 19,
+    "relevanceScore": 15,
     "labels": [
       "인물 언급"
     ],
@@ -747,8 +750,8 @@
       ],
       "earliestPublishedAt": 1796883480000,
       "latestPublishedAt": 1796883480000,
-      "representativeCollectedAt": 1797555604752,
-      "latestCollectedAt": 1797555604752
+      "representativeCollectedAt": 1797578017974,
+      "latestCollectedAt": 1797578017974
     }
   },
   {
@@ -907,8 +910,8 @@
       ],
       "earliestPublishedAt": 1796865060000,
       "latestPublishedAt": 1796865060000,
-      "representativeCollectedAt": 1797555604752,
-      "latestCollectedAt": 1797555604752
+      "representativeCollectedAt": 1797578017974,
+      "latestCollectedAt": 1797578017974
     }
   }
 ]
