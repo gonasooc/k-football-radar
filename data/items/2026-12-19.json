@@ -1,5 +1,42 @@
 [
   {
+    "id": "item_c5db6500d1f87b20",
+    "type": "news",
+    "title": "모레노 감독, 한국에 집 마련하고 현지화 집중…내년 12월 아시안컵에 ...",
+    "summary": "대한축구협회는 지난 2일 이사회를 열어 모레노 감독 과 외국인 코칭스태프 6명의 정식 선임 및 재계약을... 지난 9월 임시 감독 자격으로 대표팀 지휘봉을 잡았고, 9월부터 11월까지 A매치 6차례를 치렀다. 성적은 3승 1무...",
+    "url": "https://www.wikitree.co.kr/articles/1184684",
+    "originalUrl": "https://www.wikitree.co.kr/articles/1184684",
+    "publisher": "wikitree.co.kr",
+    "publishedAt": "2026-12-19T12:36:00.000Z",
+    "collectedAt": "2026-12-19T14:40:36.004Z",
+    "matchedKeywords": [
+      "대한축구협회",
+      "이사회",
+      "감독",
+      "선임"
+    ],
+    "discoveryQueries": [
+      "\"홍명보\" 대한축구협회",
+      "\"홍명보\" 축구협회",
+      "대표팀 감독",
+      "대표팀 감독 선임",
+      "대한축구협회",
+      "대한축구협회 지도자 자격",
+      "축구협회 감독 선임",
+      "축구협회 이사회"
+    ],
+    "issueTags": [
+      "kfa-executives",
+      "coach-appointment"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 14,
+    "relevanceTier": "secondary",
+    "labels": []
+  },
+  {
     "id": "item_58e94f31d0483c07",
     "type": "news",
     "title": "[오피셜] '대한축구협회 올해의 선수' 강인아, 나도 상 받았다! ATM 공격...",
@@ -26,7 +63,23 @@
     "isOfficial": false,
     "relevanceScore": 26,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102505"
+      ],
+      "stories": [
+        "news|news|[오피셜] '대한축구협회 올해의 선수' 강인아, 나도 상 받았다! atm 공격...|fourfourtwo.co.kr|2026-12-19T04:30:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[오피셜] '대한축구협회 올해의 선수' 강인아, 나도 상 받았다! atm 공격...|fourfourtwo.co.kr"
+      ],
+      "earliestPublishedAt": 1797654600000,
+      "latestPublishedAt": 1797654600000,
+      "representativeCollectedAt": 1797691236004,
+      "latestCollectedAt": 1797691236004
+    }
   },
   {
     "id": "item_43c6d8987ac29785",
@@ -59,7 +112,23 @@
     "isOfficial": false,
     "relevanceScore": 14,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.osen.co.kr/article/G1112925149"
+      ],
+      "stories": [
+        "news|news|\"한국 축구 장단점? 두세 시간은 말할 수 있다\" 웃은 모레노, 뼈아픈 2패...|osen.co.kr|2026-12-19T02:45:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|\"한국 축구 장단점? 두세 시간은 말할 수 있다\" 웃은 모레노, 뼈아픈 2패...|osen.co.kr"
+      ],
+      "earliestPublishedAt": 1797648300000,
+      "latestPublishedAt": 1797648300000,
+      "representativeCollectedAt": 1797691236004,
+      "latestCollectedAt": 1797691236004
+    }
   },
   {
     "id": "item_4e4cce768e12b5b3",
@@ -88,7 +157,23 @@
     "isOfficial": false,
     "relevanceScore": 16,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.stoo.com/article.php?aid=110447874857"
+      ],
+      "stories": [
+        "news|news|'정식 사령탑' 모레노 감독 \"새로운 도전, 같은 확신…한국 축구를 자랑...|stoo.com|2026-12-19T01:06:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'정식 사령탑' 모레노 감독 \"새로운 도전, 같은 확신…한국 축구를 자랑...|stoo.com"
+      ],
+      "earliestPublishedAt": 1797642360000,
+      "latestPublishedAt": 1797642360000,
+      "representativeCollectedAt": 1797691236004,
+      "latestCollectedAt": 1797691236004
+    }
   },
   {
     "id": "item_1fe6e47b1408a728",
@@ -130,8 +215,8 @@
       ],
       "earliestPublishedAt": 1797638760000,
       "latestPublishedAt": 1797638760000,
-      "representativeCollectedAt": 1797669447180,
-      "latestCollectedAt": 1797669447180
+      "representativeCollectedAt": 1797691236004,
+      "latestCollectedAt": 1797691236004
     }
   }
 ]
