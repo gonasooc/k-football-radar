@@ -1,5 +1,97 @@
 [
   {
+    "id": "item_2d3e04ef5bfded0a",
+    "type": "news",
+    "title": "\"크로스도 제대로 못 올리고...\" 캡틴 손흥민 지적 들었던 설영우, 분데...",
+    "summary": "설영우는 국가 대표팀 에서도 최근 비판을 받았다. 북중미월드컵을 앞두고 홍명보 감독 체제에서 중용됐지만 오른쪽이 아닌 왼쪽 풀백으로 출전했을 때 경기력이 도마 위에 올랐다. 특히 공격 전개와 크로스의 정확도에...",
+    "url": "http://www.osen.co.kr/article/G1112925557",
+    "originalUrl": "http://www.osen.co.kr/article/G1112925557",
+    "publisher": "osen.co.kr",
+    "publishedAt": "2026-12-20T15:57:00.000Z",
+    "collectedAt": "2026-12-20T18:51:17.300Z",
+    "matchedKeywords": [
+      "홍명보"
+    ],
+    "discoveryQueries": [
+      "대표팀 감독"
+    ],
+    "issueTags": [],
+    "personTags": [
+      "person_hong_myung_bo"
+    ],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 3,
+    "relevanceTier": "secondary",
+    "labels": [
+      "인물 언급"
+    ]
+  },
+  {
+    "id": "item_28c08b9a2307956a",
+    "type": "news",
+    "title": "'이런 외국인 사령탑 있었나' 모레노 감독, 한국에 너무 진심이다! 전쟁...",
+    "summary": "결국 대한축구협회( KFA )는 지난 2일 이사회를 통해 모레노 감독과 외국인 코칭스태프 5명의 재계약을... KFA 에 따르면 모레노 감독은 \"이제 한국이 새로운 보금자리가 될 것이다. 한국에 거주하면서 경기장을 직접...",
+    "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800193",
+    "originalUrl": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800193",
+    "publisher": "sportalkorea.com",
+    "publishedAt": "2026-12-20T15:07:00.000Z",
+    "collectedAt": "2026-12-20T18:51:17.300Z",
+    "matchedKeywords": [
+      "대한축구협회",
+      "KFA",
+      "이사회"
+    ],
+    "discoveryQueries": [
+      "대표팀 감독",
+      "대한축구협회",
+      "전력강화위원회",
+      "축구협회 이사회",
+      "KFA"
+    ],
+    "issueTags": [
+      "kfa-executives"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 10,
+    "relevanceTier": "secondary",
+    "labels": []
+  },
+  {
+    "id": "item_e4bd2462a8d77be6",
+    "type": "news",
+    "title": "‘정식 사령탑’ 모레노 감독, 전쟁기념관 깜짝 등장…“먼저 나라를 이...",
+    "summary": "앞서 대한축구협회(KFA)는 지난 2일 제9차 이사회를 통해 모레노 감독 의 대표팀 사령탑 연장 계약을 확정, 발표했다. 계약 기간은 내년 아시안컵 본선까지다. 임시 사령탑으로 치른 지난 9~11월 A매치 6경기에서 제 색깔을...",
+    "url": "https://www.sportsseoul.com/news/read/1657793?ref=naver",
+    "originalUrl": "https://www.sportsseoul.com/news/read/1657793?ref=naver",
+    "publisher": "sportsseoul.com",
+    "publishedAt": "2026-12-20T15:03:00.000Z",
+    "collectedAt": "2026-12-20T18:51:17.300Z",
+    "matchedKeywords": [
+      "대한축구협회",
+      "KFA",
+      "이사회"
+    ],
+    "discoveryQueries": [
+      "대표팀 감독",
+      "대한축구협회",
+      "축구협회 감사",
+      "축구협회 이사회",
+      "KFA"
+    ],
+    "issueTags": [
+      "kfa-executives"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 10,
+    "relevanceTier": "secondary",
+    "labels": []
+  },
+  {
     "id": "youtube_jl4CYx-obwk",
     "type": "youtube",
     "title": "한국에는 ‘압박’ 북한에는 ‘러브콜’…외신 “1기보다 더 노골적” [9시 뉴스] / KBS 2026.12.20.",
@@ -129,7 +221,51 @@
     "relevanceTier": "secondary",
     "labels": [
       "해명 키워드 포함"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237373"
+      ],
+      "stories": [
+        "news|news|[단독] '해체 위기' 여주fc, 에이전시 돈 받고 선수 등록…축구협회 \"아...|mbn.co.kr|2026-12-20T11:13:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[단독] '해체 위기' 여주fc, 에이전시 돈 받고 선수 등록…축구협회 \"아...|mbn.co.kr"
+      ],
+      "earliestPublishedAt": 1797765180000,
+      "latestPublishedAt": 1797765180000,
+      "representativeCollectedAt": 1797792677300,
+      "latestCollectedAt": 1797792677300
+    }
+  },
+  {
+    "id": "item_10e5431bae927dd1",
+    "type": "news",
+    "title": "'안정' 택한 한국 축구... 다시 시험대 오른 모레노·손흥민 리더십",
+    "summary": "대한축구협회 제공 | 서울=한스경제 박종민 기자 | 대대적인 변화보다 '안정'을 택한 한국 축구가 약 1년 후 아시아 정상에 설 수 있을지 관심이 쏠린다. 대한축구협회 (KFA)는 지난 2일 로베르트 모레노(49)를 정식...",
+    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896339",
+    "originalUrl": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896339",
+    "publisher": "hansbiz.co.kr",
+    "publishedAt": "2026-12-20T06:10:00.000Z",
+    "collectedAt": "2026-12-20T18:51:17.300Z",
+    "matchedKeywords": [
+      "대한축구협회",
+      "KFA"
+    ],
+    "discoveryQueries": [
+      "대표팀 감독 선임",
+      "대한축구협회",
+      "축구협회 감독 선임",
+      "KFA"
+    ],
+    "issueTags": [],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 6,
+    "relevanceTier": "secondary",
+    "labels": []
   },
   {
     "id": "item_549893c2490d590b",
