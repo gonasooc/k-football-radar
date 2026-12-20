@@ -59,7 +59,23 @@
     "isOfficial": false,
     "relevanceScore": 14,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.osen.co.kr/article/G1112925140"
+      ],
+      "stories": [
+        "news|news|\"국민들 tv 앞에서 닭살 돋게 하고 싶다\" 韓 정식 사령탑 모레노의 야심...|osen.co.kr|2026-12-18T23:30:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|\"국민들 tv 앞에서 닭살 돋게 하고 싶다\" 韓 정식 사령탑 모레노의 야심...|osen.co.kr"
+      ],
+      "earliestPublishedAt": 1797636600000,
+      "latestPublishedAt": 1797636600000,
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
+    }
   },
   {
     "id": "item_ae8f169ec3f64235",
@@ -110,8 +126,8 @@
       ],
       "earliestPublishedAt": 1797635040000,
       "latestPublishedAt": 1797635040000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -159,8 +175,8 @@
       ],
       "earliestPublishedAt": 1797634920000,
       "latestPublishedAt": 1797634920000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -209,8 +225,8 @@
       ],
       "earliestPublishedAt": 1797630900000,
       "latestPublishedAt": 1797630900000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -257,9 +273,39 @@
       ],
       "earliestPublishedAt": 1797625800000,
       "latestPublishedAt": 1797625800000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
+  },
+  {
+    "id": "item_21beeff2368e585b",
+    "type": "news",
+    "title": "[IN PRESS] \"아시안컵 우승? 약속 의미 없어\" 모레노 감독의 다짐…\"목표...",
+    "summary": "대한 축구협회 는 18일 천안 코리아풋볼파크에서 대한민국 축구 국가대표팀 정식 사령탑으로 선임 된 모레노 감독 기자회견을 진행했다. 모레노 감독 은 지난 9월 대한민국 축구 국가대표 임시 감독 으로 선임 됐다. 9월부터...",
+    "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701003",
+    "originalUrl": "https://www.interfootball.co.kr/news/articleView.html?idxno=701003",
+    "publisher": "interfootball.co.kr",
+    "publishedAt": "2026-12-18T16:04:00.000Z",
+    "collectedAt": "2026-12-20T07:06:21.351Z",
+    "matchedKeywords": [
+      "대한 축구협회",
+      "감독",
+      "사령탑",
+      "선임"
+    ],
+    "discoveryQueries": [
+      "대한축구협회",
+      "축구협회 감독 선임"
+    ],
+    "issueTags": [
+      "coach-appointment"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 10,
+    "relevanceTier": "secondary",
+    "labels": []
   },
   {
     "id": "item_e041e6c2112dd950",
@@ -352,8 +398,8 @@
       ],
       "earliestPublishedAt": 1797596400000,
       "latestPublishedAt": 1797596400000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -396,8 +442,8 @@
       ],
       "earliestPublishedAt": 1797590880000,
       "latestPublishedAt": 1797590880000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -496,8 +542,8 @@
       ],
       "earliestPublishedAt": 1797588720000,
       "latestPublishedAt": 1797588720000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -569,8 +615,8 @@
       ],
       "earliestPublishedAt": 1797581880000,
       "latestPublishedAt": 1797581880000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -707,8 +753,8 @@
       ],
       "earliestPublishedAt": 1797578160000,
       "latestPublishedAt": 1797578160000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -754,8 +800,8 @@
       ],
       "earliestPublishedAt": 1797576900000,
       "latestPublishedAt": 1797576900000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -846,8 +892,8 @@
       ],
       "earliestPublishedAt": 1797574860000,
       "latestPublishedAt": 1797574860000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -991,8 +1037,8 @@
       ],
       "earliestPublishedAt": 1797572460000,
       "latestPublishedAt": 1797572460000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -1041,8 +1087,8 @@
       ],
       "earliestPublishedAt": 1797572280000,
       "latestPublishedAt": 1797572280000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -1091,8 +1137,8 @@
       ],
       "earliestPublishedAt": 1797572160000,
       "latestPublishedAt": 1797572160000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -1209,8 +1255,8 @@
       ],
       "earliestPublishedAt": 1797569520000,
       "latestPublishedAt": 1797569520000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -1277,8 +1323,8 @@
       ],
       "earliestPublishedAt": 1797568740000,
       "latestPublishedAt": 1797568740000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -1363,8 +1409,8 @@
       ],
       "earliestPublishedAt": 1797567720000,
       "latestPublishedAt": 1797567720000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -1407,8 +1453,8 @@
       ],
       "earliestPublishedAt": 1797567480000,
       "latestPublishedAt": 1797567480000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -1459,7 +1505,7 @@
     "id": "item_ddc1d02608a6a968",
     "type": "news",
     "title": "임시 꼬리표 뗀 모레노 감독 “내 주장은 손흥민”…아시안컵까지 화두...",
-    "summary": "앞서 대한 축구협회 (KFA)는 지난 2일 제9차 이사회 를 통해 모레노 감독의 대표팀 사령탑 연장 계약을 확정, 발표했다. 계약 기간은 내년 12월 예정된 아시아 축구 연맹 아시안컵 본선까지다. 그는 “모두 하나 돼 함께 뛰고...",
+    "summary": "앞서 대한 축구협회 (KFA)는 지난 2일 제9차 이사회를 통해 모레노 감독의 대표팀 사령탑 연장 계약을 확정... 또 국회 문화체육관광위 국정 감사 에서 ‘주장’ 손흥민을 향해 여러 선수가 이름 대신 ‘7번, 그분’으로 부르는...",
     "url": "https://www.sportsseoul.com/news/read/1657495?ref=naver",
     "originalUrl": "https://www.sportsseoul.com/news/read/1657495?ref=naver",
     "publisher": "sportsseoul.com",
@@ -1468,7 +1514,8 @@
     "matchedKeywords": [
       "대한 축구협회",
       "KFA",
-      "이사회"
+      "이사회",
+      "감사"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -1482,9 +1529,11 @@
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 12,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "감사 키워드 포함"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -1498,8 +1547,8 @@
       ],
       "earliestPublishedAt": 1797566880000,
       "latestPublishedAt": 1797566880000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -1763,8 +1812,8 @@
       ],
       "earliestPublishedAt": 1797566100000,
       "latestPublishedAt": 1797566100000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -2096,8 +2145,8 @@
       ],
       "earliestPublishedAt": 1797563880000,
       "latestPublishedAt": 1797563880000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
@@ -2196,9 +2245,38 @@
       ],
       "earliestPublishedAt": 1797563400000,
       "latestPublishedAt": 1797563400000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
+  },
+  {
+    "id": "item_6b2dd205c3992fc6",
+    "type": "news",
+    "title": "\"韓 대표팀 기회 영광\" 한국에 집 알아보는 모레노 '정식 감독'...\"모두가...",
+    "summary": "먼저 모레노 감독은 \"저와 우리 코칭스태프들을 믿어준 대한 축구협회 에 감사 의 말씀을 전한다. 오늘은 우리 코칭스태프 모두에게 기쁜 날이다. 지난 3개월 동안 함께해주신 모든 분들께 감사 드린다. 그뿐만 아니라 저희를...",
+    "url": "http://www.osen.co.kr/article/G1112924971",
+    "originalUrl": "http://www.osen.co.kr/article/G1112924971",
+    "publisher": "osen.co.kr",
+    "publishedAt": "2026-12-18T02:50:00.000Z",
+    "collectedAt": "2026-12-20T07:06:21.351Z",
+    "matchedKeywords": [
+      "대한 축구협회",
+      "감사"
+    ],
+    "discoveryQueries": [
+      "축구협회 감사"
+    ],
+    "issueTags": [
+      "mcst-audit"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 12,
+    "relevanceTier": "secondary",
+    "labels": [
+      "감사 키워드 포함"
+    ]
   },
   {
     "id": "item_4b00c0d56c1d3ca2",
@@ -2244,8 +2322,8 @@
       ],
       "earliestPublishedAt": 1797561000000,
       "latestPublishedAt": 1797561000000,
-      "representativeCollectedAt": 1797730017588,
-      "latestCollectedAt": 1797730017588
+      "representativeCollectedAt": 1797750381351,
+      "latestCollectedAt": 1797750381351
     }
   },
   {
