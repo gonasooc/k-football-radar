@@ -73,8 +73,8 @@
       ],
       "earliestPublishedAt": 1797636600000,
       "latestPublishedAt": 1797636600000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -126,8 +126,8 @@
       ],
       "earliestPublishedAt": 1797635040000,
       "latestPublishedAt": 1797635040000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -175,8 +175,8 @@
       ],
       "earliestPublishedAt": 1797634920000,
       "latestPublishedAt": 1797634920000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -225,8 +225,8 @@
       ],
       "earliestPublishedAt": 1797630900000,
       "latestPublishedAt": 1797630900000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -273,8 +273,8 @@
       ],
       "earliestPublishedAt": 1797625800000,
       "latestPublishedAt": 1797625800000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -305,7 +305,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.interfootball.co.kr/news/articleView.html?idxno=701003"
+      ],
+      "stories": [
+        "news|news|[in press] \"아시안컵 우승? 약속 의미 없어\" 모레노 감독의 다짐…\"목표...|interfootball.co.kr|2026-12-18T16:04:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[in press] \"아시안컵 우승? 약속 의미 없어\" 모레노 감독의 다짐…\"목표...|interfootball.co.kr"
+      ],
+      "earliestPublishedAt": 1797609840000,
+      "latestPublishedAt": 1797609840000,
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
+    }
   },
   {
     "id": "item_e041e6c2112dd950",
@@ -354,6 +370,34 @@
     }
   },
   {
+    "id": "item_dbd6069bab11241b",
+    "type": "news",
+    "title": "모레노 감독 \"손흥민은 계속 주장\"…아시안컵 정상 향한 '압도하는 축구...",
+    "summary": "대한 축구협회 스페인 출신의 로베르트 모레노 감독(49)이 18일 오전 천안의 코리아풋볼파크에서 정식 감독... 협회 는 전력강화위원회 검토와 이사회 를 거쳐 지난 2일 그와 재계약했으며, 계약은 2027년 말...",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=852985",
+    "originalUrl": "https://www.jemin.com/news/articleView.html?idxno=852985",
+    "publisher": "jemin.com",
+    "publishedAt": "2026-12-18T14:20:00.000Z",
+    "collectedAt": "2026-12-20T13:47:57.627Z",
+    "matchedKeywords": [
+      "대한 축구협회",
+      "이사회"
+    ],
+    "discoveryQueries": [
+      "축구협회 이사회",
+      "KFA"
+    ],
+    "issueTags": [
+      "kfa-executives"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 10,
+    "relevanceTier": "secondary",
+    "labels": []
+  },
+  {
     "id": "item_491d73d75cf69f7e",
     "type": "news",
     "title": "[IN PRESS] \"세대교체?\" 韓 정식 사령탑 모레노의 생각은…\"급진적으로 ...",
@@ -398,8 +442,8 @@
       ],
       "earliestPublishedAt": 1797596400000,
       "latestPublishedAt": 1797596400000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -442,8 +486,8 @@
       ],
       "earliestPublishedAt": 1797590880000,
       "latestPublishedAt": 1797590880000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -615,8 +659,8 @@
       ],
       "earliestPublishedAt": 1797581880000,
       "latestPublishedAt": 1797581880000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -753,8 +797,8 @@
       ],
       "earliestPublishedAt": 1797578160000,
       "latestPublishedAt": 1797578160000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -800,8 +844,8 @@
       ],
       "earliestPublishedAt": 1797576900000,
       "latestPublishedAt": 1797576900000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -854,7 +898,7 @@
   {
     "id": "item_82d8b13bd8b396f6",
     "type": "news",
-    "title": "'승률 50%' 모레노의 자신감 \"아무도 한국 만나고 싶지 않을 것, 우리보...",
+    "title": "고작 '승률 50%'로 재계약 성공...\"아시안컵 우승 가능하나\" 모레노는 답...",
     "summary": "대한 축구협회 는 이달 초 이사회 를 열고 모레노 감독과 외국인 코칭스태프 6명의 재계약을 승인했다. 계약 기간은 2027 아시아 축구 연맹(AFC) 사우디아라비아 아시안컵 종료 시까지다. 숨길 것 없이 아시안컵 우승 여부가...",
     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025755",
     "originalUrl": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025755",
@@ -885,15 +929,17 @@
         "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025755"
       ],
       "stories": [
-        "news|news|'승률 50%' 모레노의 자신감 \"아무도 한국 만나고 싶지 않을 것, 우리보...|spotvnews.co.kr|2026-12-18T06:21:00.000Z"
+        "news|news|'승률 50%' 모레노의 자신감 \"아무도 한국 만나고 싶지 않을 것, 우리보...|spotvnews.co.kr|2026-12-18T06:21:00.000Z",
+        "news|news|고작 '승률 50%'로 재계약 성공...\"아시안컵 우승 가능하나\" 모레노는 답...|spotvnews.co.kr|2026-12-18T06:21:00.000Z"
       ],
       "nearKeys": [
-        "news|news|'승률 50%' 모레노의 자신감 \"아무도 한국 만나고 싶지 않을 것, 우리보...|spotvnews.co.kr"
+        "news|news|'승률 50%' 모레노의 자신감 \"아무도 한국 만나고 싶지 않을 것, 우리보...|spotvnews.co.kr",
+        "news|news|고작 '승률 50%'로 재계약 성공...\"아시안컵 우승 가능하나\" 모레노는 답...|spotvnews.co.kr"
       ],
       "earliestPublishedAt": 1797574860000,
       "latestPublishedAt": 1797574860000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -1037,8 +1083,8 @@
       ],
       "earliestPublishedAt": 1797572460000,
       "latestPublishedAt": 1797572460000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -1087,8 +1133,8 @@
       ],
       "earliestPublishedAt": 1797572280000,
       "latestPublishedAt": 1797572280000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -1137,8 +1183,8 @@
       ],
       "earliestPublishedAt": 1797572160000,
       "latestPublishedAt": 1797572160000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -1255,8 +1301,8 @@
       ],
       "earliestPublishedAt": 1797569520000,
       "latestPublishedAt": 1797569520000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -1323,8 +1369,8 @@
       ],
       "earliestPublishedAt": 1797568740000,
       "latestPublishedAt": 1797568740000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -1409,8 +1455,8 @@
       ],
       "earliestPublishedAt": 1797567720000,
       "latestPublishedAt": 1797567720000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -1453,8 +1499,8 @@
       ],
       "earliestPublishedAt": 1797567480000,
       "latestPublishedAt": 1797567480000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -1547,8 +1593,8 @@
       ],
       "earliestPublishedAt": 1797566880000,
       "latestPublishedAt": 1797566880000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -1812,8 +1858,8 @@
       ],
       "earliestPublishedAt": 1797566100000,
       "latestPublishedAt": 1797566100000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -2145,8 +2191,8 @@
       ],
       "earliestPublishedAt": 1797563880000,
       "latestPublishedAt": 1797563880000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -2245,8 +2291,8 @@
       ],
       "earliestPublishedAt": 1797563400000,
       "latestPublishedAt": 1797563400000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
@@ -2276,7 +2322,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "감사 키워드 포함"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.osen.co.kr/article/G1112924971"
+      ],
+      "stories": [
+        "news|news|\"韓 대표팀 기회 영광\" 한국에 집 알아보는 모레노 '정식 감독'...\"모두가...|osen.co.kr|2026-12-18T02:50:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|\"韓 대표팀 기회 영광\" 한국에 집 알아보는 모레노 '정식 감독'...\"모두가...|osen.co.kr"
+      ],
+      "earliestPublishedAt": 1797562200000,
+      "latestPublishedAt": 1797562200000,
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
+    }
   },
   {
     "id": "item_4b00c0d56c1d3ca2",
@@ -2322,8 +2384,8 @@
       ],
       "earliestPublishedAt": 1797561000000,
       "latestPublishedAt": 1797561000000,
-      "representativeCollectedAt": 1797750381351,
-      "latestCollectedAt": 1797750381351
+      "representativeCollectedAt": 1797774477627,
+      "latestCollectedAt": 1797774477627
     }
   },
   {
