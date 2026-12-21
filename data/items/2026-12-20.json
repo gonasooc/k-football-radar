@@ -99,8 +99,8 @@
       ],
       "earliestPublishedAt": 1797800520000,
       "latestPublishedAt": 1797800520000,
-      "representativeCollectedAt": 1797820872847,
-      "latestCollectedAt": 1797820872847
+      "representativeCollectedAt": 1797846118787,
+      "latestCollectedAt": 1797846118787
     }
   },
   {
@@ -138,7 +138,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.xportsnews.com/article/2230625"
+      ],
+      "stories": [
+        "news|news|\"北 김정은 너무 두려워\" 클린스만, 이걸로 한국 상주 거부했는데…모레...|xportsnews.com|2026-12-20T17:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|\"北 김정은 너무 두려워\" 클린스만, 이걸로 한국 상주 거부했는데…모레...|xportsnews.com"
+      ],
+      "earliestPublishedAt": 1797786000000,
+      "latestPublishedAt": 1797786000000,
+      "representativeCollectedAt": 1797846118787,
+      "latestCollectedAt": 1797846118787
+    }
   },
   {
     "id": "item_2d3e04ef5bfded0a",
@@ -188,14 +204,14 @@
     "id": "item_28c08b9a2307956a",
     "type": "news",
     "title": "'이런 외국인 사령탑 있었나' 모레노 감독, 한국에 너무 진심이다! 전쟁...",
-    "summary": "결국 대한축구협회( KFA )는 지난 2일 이사회를 통해 모레노 감독과 외국인 코칭스태프 5명의 재계약을... KFA 에 따르면 모레노 감독은 \"이제 한국이 새로운 보금자리가 될 것이다. 한국에 거주하면서 경기장을 직접...",
+    "summary": "결국 대한 축구협회 (KFA)는 지난 2일 이사회 를 통해 모레노 감독과 외국인 코칭스태프 5명의 재계약을 승인했다. 계약 기간은 2027 아시아 축구 연맹(AFC) 아시안컵 종료까지다. 이후 지난 16일 코칭스태프와 함께 다시 한국...",
     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800193",
     "originalUrl": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800193",
     "publisher": "sportalkorea.com",
     "publishedAt": "2026-12-20T15:07:00.000Z",
     "collectedAt": "2026-12-20T18:51:17.300Z",
     "matchedKeywords": [
-      "대한축구협회",
+      "대한 축구협회",
       "KFA",
       "이사회"
     ],
@@ -228,8 +244,8 @@
       ],
       "earliestPublishedAt": 1797779220000,
       "latestPublishedAt": 1797779220000,
-      "representativeCollectedAt": 1797820872847,
-      "latestCollectedAt": 1797820872847
+      "representativeCollectedAt": 1797846118787,
+      "latestCollectedAt": 1797846118787
     }
   },
   {
@@ -279,8 +295,8 @@
       ],
       "earliestPublishedAt": 1797778980000,
       "latestPublishedAt": 1797778980000,
-      "representativeCollectedAt": 1797820872847,
-      "latestCollectedAt": 1797820872847
+      "representativeCollectedAt": 1797846118787,
+      "latestCollectedAt": 1797846118787
     }
   },
   {
@@ -461,23 +477,25 @@
       ],
       "earliestPublishedAt": 1797765180000,
       "latestPublishedAt": 1797807060000,
-      "representativeCollectedAt": 1797820872847,
-      "latestCollectedAt": 1797820872847
+      "representativeCollectedAt": 1797846118787,
+      "latestCollectedAt": 1797846118787
     }
   },
   {
     "id": "item_10e5431bae927dd1",
     "type": "news",
     "title": "'안정' 택한 한국 축구... 다시 시험대 오른 모레노·손흥민 리더십",
-    "summary": "대한축구협회 제공 | 서울=한스경제 박종민 기자 | 대대적인 변화보다 '안정'을 택한 한국 축구가 약 1년 후 아시아 정상에 설 수 있을지 관심이 쏠린다. 대한축구협회 (KFA)는 지난 2일 로베르트 모레노(49)를 정식...",
+    "summary": "대한 축구협회 (KFA)는 지난 2일 로베르트 모레노(49)를 정식 감독 으로 선임 하고 내년 12월 개막해 2028년 1월 막을 내리는 아시아 축구 연맹(AFC) 아시안컵까지 대표팀 운영을 맡겼다. 임시 꼬리표를 떼고 A대표팀 정식...",
     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896339",
     "originalUrl": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896339",
     "publisher": "hansbiz.co.kr",
     "publishedAt": "2026-12-20T06:10:00.000Z",
     "collectedAt": "2026-12-20T18:51:17.300Z",
     "matchedKeywords": [
-      "대한축구협회",
-      "KFA"
+      "대한 축구협회",
+      "KFA",
+      "감독",
+      "선임"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -485,11 +503,13 @@
       "축구협회 감독 선임",
       "KFA"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -505,8 +525,8 @@
       ],
       "earliestPublishedAt": 1797747000000,
       "latestPublishedAt": 1797747000000,
-      "representativeCollectedAt": 1797820872847,
-      "latestCollectedAt": 1797820872847
+      "representativeCollectedAt": 1797846118787,
+      "latestCollectedAt": 1797846118787
     }
   },
   {
@@ -536,7 +556,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "감사 키워드 포함"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.namdonews.com/news/articleView.html?idxno=932757"
+      ],
+      "stories": [
+        "news|news|전남광주 국회의원들, 민주당 국정감사 우수의원…11명 3년 연속(종합2)|namdonews.com|2026-12-20T03:42:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|전남광주 국회의원들, 민주당 국정감사 우수의원…11명 3년 연속(종합2)|namdonews.com"
+      ],
+      "earliestPublishedAt": 1797738120000,
+      "latestPublishedAt": 1797738120000,
+      "representativeCollectedAt": 1797846118787,
+      "latestCollectedAt": 1797846118787
+    }
   },
   {
     "id": "item_549893c2490d590b",
