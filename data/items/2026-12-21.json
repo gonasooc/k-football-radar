@@ -61,7 +61,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008903872&plink=ORI"
+      ],
+      "stories": [
+        "news|news|체육기자 선정 올해 톱뉴스는 한국 축구 월드컵 조별리그 탈락|news.sbs.co.kr|2026-12-21T23:22:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|체육기자 선정 올해 톱뉴스는 한국 축구 월드컵 조별리그 탈락|news.sbs.co.kr"
+      ],
+      "earliestPublishedAt": 1797895320000,
+      "latestPublishedAt": 1797895320000,
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
+    }
   },
   {
     "id": "item_77318e0ccc2b4b1f",
@@ -99,7 +115,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.topstarnews.net/news/articleView.html?idxno=16306577"
+      ],
+      "stories": [
+        "news|news|체육기자들이 뽑은 2026년 1위 톱뉴스, 한국 축구 월드컵 조별리그 탈락|topstarnews.net|2026-12-21T23:12:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|체육기자들이 뽑은 2026년 1위 톱뉴스, 한국 축구 월드컵 조별리그 탈락|topstarnews.net"
+      ],
+      "earliestPublishedAt": 1797894720000,
+      "latestPublishedAt": 1797894720000,
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
+    }
   },
   {
     "id": "item_74e5663c856c7e8f",
@@ -134,7 +166,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.starnewskorea.com/sports/2026/12/22/2026122207004074368"
+      ],
+      "stories": [
+        "news|news|韓 축구 대표팀 감독 '깜짝' 전쟁기념관 방문... 모레노 소신발언 \"국대...|starnewskorea.com|2026-12-21T23:04:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|韓 축구 대표팀 감독 '깜짝' 전쟁기념관 방문... 모레노 소신발언 \"국대...|starnewskorea.com"
+      ],
+      "earliestPublishedAt": 1797894240000,
+      "latestPublishedAt": 1797894240000,
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
+    }
   },
   {
     "id": "item_9c678c18f09df766",
@@ -169,24 +217,39 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.yna.co.kr/view/AKR20261221087800007?input=1195m"
+      ],
+      "stories": [
+        "news|news|체육기자 선정 올해 톱뉴스는 한국 축구 월드컵 조별리그 탈락|yna.co.kr|2026-12-21T23:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|체육기자 선정 올해 톱뉴스는 한국 축구 월드컵 조별리그 탈락|yna.co.kr"
+      ],
+      "earliestPublishedAt": 1797894000000,
+      "latestPublishedAt": 1797894000000,
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
+    }
   },
   {
     "id": "item_a50c492d8fc963eb",
     "type": "news",
     "title": "[스포츠10대뉴스] ①한국축구 '48개국 월드컵' 충격의 조별리그 탈락…...",
-    "summary": "홍명보 감독 이 지휘한 한국 축구 대표팀 은 2026 국제축구연맹(FIFA) 북중미 월드컵 조별리그 첫 경기에서... 2년간 지지부진하던 감독 선임 의혹 수사에도 속도가 붙어, 경찰은 9월 정몽규 전 축구협회장 등 3명을 위계에...",
+    "summary": "홍명보 감독이 지휘한 한국 축구 대표팀은 2026 국제축구연맹(FIFA) 북중미 월드컵 조별리그 첫 경기에서... 국민적 공분을 등에 업은 정부는 K-축구혁신위원회라는 조직을 구성해 축구협회 선거 제도 개혁을 주도하고...",
     "url": "https://www.yna.co.kr/view/AKR20261220039900007?input=1195m",
     "originalUrl": "https://www.yna.co.kr/view/AKR20261220039900007?input=1195m",
     "publisher": "yna.co.kr",
     "publishedAt": "2026-12-21T23:00:00.000Z",
     "collectedAt": "2026-12-22T01:52:47.850Z",
     "matchedKeywords": [
-      "축구협회장",
-      "감독 선임",
-      "감독",
-      "선임",
-      "정몽규",
+      "K-축구혁신위원회",
+      "축구협회",
+      "축구혁신위",
+      "혁신위원회",
       "홍명보"
     ],
     "discoveryQueries": [
@@ -202,20 +265,34 @@
       "K-축구혁신위원회"
     ],
     "issueTags": [
-      "election",
-      "coach-appointment"
+      "innovation-committee"
     ],
     "personTags": [
-      "person_chung_mong_gyu",
       "person_hong_myung_bo"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 17,
+    "relevanceScore": 13,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.yna.co.kr/view/AKR20261220039900007?input=1195m"
+      ],
+      "stories": [
+        "news|news|[스포츠10대뉴스] ①한국축구 '48개국 월드컵' 충격의 조별리그 탈락…...|yna.co.kr|2026-12-21T23:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[스포츠10대뉴스] ①한국축구 '48개국 월드컵' 충격의 조별리그 탈락…...|yna.co.kr"
+      ],
+      "earliestPublishedAt": 1797894000000,
+      "latestPublishedAt": 1797894000000,
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
+    }
   },
   {
     "id": "item_be7b032a0d8d8044",
@@ -272,7 +349,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553802575"
+      ],
+      "stories": [
+        "news|news|\"먼저 그 나라를 이해해야\" 韓 역사상 이런 감독 있었나...모레노 감독,...|sportalkorea.com|2026-12-21T20:26:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|\"먼저 그 나라를 이해해야\" 韓 역사상 이런 감독 있었나...모레노 감독,...|sportalkorea.com"
+      ],
+      "earliestPublishedAt": 1797884760000,
+      "latestPublishedAt": 1797884760000,
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
+    }
   },
   {
     "id": "item_a584b0d1c60c182a",
@@ -315,13 +408,29 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.seoul.co.kr/news/editOpinion/column/politics-story/2026/12/22/20261222025001?wlog_tag3=naver"
+      ],
+      "stories": [
+        "news|news|[세종로의 아침] 대통령의 sns와 ‘혁신’이 축구를 만났을 때|seoul.co.kr|2026-12-21T20:05:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[세종로의 아침] 대통령의 sns와 ‘혁신’이 축구를 만났을 때|seoul.co.kr"
+      ],
+      "earliestPublishedAt": 1797883500000,
+      "latestPublishedAt": 1797883500000,
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
+    }
   },
   {
     "id": "item_9fd04c2fa88212cb",
     "type": "news",
     "title": "'FC 온라인'·'FC 모바일' 넥슨, 대한축구협회와 2030년까지 동행 \"다양한...",
-    "summary": "21일 넥슨은 대한축구협회( KFA )와 공식 파트너십 계약을 2030년까지 연장했다고 밝혔다. 양측은 지난 2018년 대한민국 축구 국가대표팀 지식재산(IP) 활용에 관한 공식 파트너십을 처음 체결했다. 이후 2023년 계약을...",
+    "summary": "대한 축구협회 김승희 전무 이사는 \"오랜 기간 한국 축구 와 함께해 온 넥슨과 협력을 지속해 기쁘다\"라며, \" 축구 와 게임을 아우르는 다양한 협력을 통해 더 많은 팬이 축구 를 즐길 수 있기를 기대한다\"라고 말했다....",
     "url": "https://www.xportsnews.com/article/2230818",
     "originalUrl": "https://www.xportsnews.com/article/2230818",
     "publisher": "xportsnews.com",
@@ -329,7 +438,9 @@
     "collectedAt": "2026-12-22T01:52:47.850Z",
     "matchedKeywords": [
       "대한축구협회",
-      "KFA"
+      "대한 축구협회",
+      "전무",
+      "김승희 전무"
     ],
     "discoveryQueries": [
       "\"김승희\" 대한축구협회",
@@ -338,13 +449,35 @@
       "축구협회 전무",
       "KFA"
     ],
-    "issueTags": [],
-    "personTags": [],
+    "issueTags": [
+      "kfa-executives"
+    ],
+    "personTags": [
+      "person_kim_seung_hee"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 26,
+    "relevanceScore": 33,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [
+      "인물 언급"
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.xportsnews.com/article/2230818"
+      ],
+      "stories": [
+        "news|news|'fc 온라인'·'fc 모바일' 넥슨, 대한축구협회와 2030년까지 동행 \"다양한...|xportsnews.com|2026-12-21T20:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'fc 온라인'·'fc 모바일' 넥슨, 대한축구협회와 2030년까지 동행 \"다양한...|xportsnews.com"
+      ],
+      "earliestPublishedAt": 1797883200000,
+      "latestPublishedAt": 1797883200000,
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
+    }
   },
   {
     "id": "item_994777278f4ffaee",
@@ -405,8 +538,8 @@
       ],
       "earliestPublishedAt": 1797858720000,
       "latestPublishedAt": 1797858720000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -500,7 +633,7 @@
     "id": "item_783c904e580f0dd2",
     "type": "news",
     "title": "넥슨-대한축구협회, 2030년까지 공식 파트너십 연장",
-    "summary": "▲ 대한축구협회 ·넥슨(사진: 넥슨) 넥슨과 대한축구협회 (KFA)가 공식 파트너십 기간을 연장했다. 넥슨은 축구협회와 공식 파트너십 계약을 2030년까지 연장했다고 21일 밝혔다. 2018년부터 대한민국 축구 국가대표팀...",
+    "summary": "대한축구협회 김승희 전무이사는 \"오랜 기간 한국 축구 와 함께해 온 넥슨과의 협력을 지속해 기쁘다\"며 \" 축구 와 게임을 아우르는 다양한 협력을 통해 더 많은 팬들이 축구 를 즐길 수 있기를 기 대한 다\"고 화했다.",
     "url": "https://swtvnews.com/news/newsview.php?ncode=1065610249676129",
     "originalUrl": "https://swtvnews.com/news/newsview.php?ncode=1065610249676129",
     "publisher": "swtvnews.com",
@@ -508,7 +641,10 @@
     "collectedAt": "2026-12-21T19:28:20.263Z",
     "matchedKeywords": [
       "대한축구협회",
-      "KFA"
+      "전무",
+      "김승희 전무",
+      "김승희 전무이사",
+      "대한축구협회 김승희"
     ],
     "discoveryQueries": [
       "\"김승희\" 대한축구협회",
@@ -517,13 +653,19 @@
       "축구협회 전무",
       "KFA"
     ],
-    "issueTags": [],
-    "personTags": [],
+    "issueTags": [
+      "kfa-executives"
+    ],
+    "personTags": [
+      "person_kim_seung_hee"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 26,
+    "relevanceScore": 33,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -537,8 +679,8 @@
       ],
       "earliestPublishedAt": 1797850560000,
       "latestPublishedAt": 1797850560000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -765,7 +907,7 @@
     "id": "item_cb1f16ea05b6603a",
     "type": "news",
     "title": "넥슨, 대한축구협회와 2030년까지 동행…국가대표팀 IP 활용 이어간다",
-    "summary": "넥슨이 대한축구협회( KFA )와 공식 파트너십을 2030년까지 연장하며 한국 축구와의 동행을 이어간다. 2018년 첫 협약 이후 이번 재계약까지 성사되면서 양측의 협력 관계는 12년으로 늘어나게 됐다. 넥슨은 21일...",
+    "summary": "대한 축구협회 김승희 전무 이사는 \"오랜 기간 한국 축구 와 함께해 온 넥슨과의 협력을 지속하게 돼 기쁘다\"며 \" 축구 와 게임을 아우르는 다양한 협력을 통해 더 많은 팬들이 축구 를 즐길 수 있기를 기대한다\"고 밝혔다.",
     "url": "https://www.sportschosun.com/entertainment/2026-12-21/202612210100124410009395",
     "originalUrl": "https://www.sportschosun.com/entertainment/2026-12-21/202612210100124410009395",
     "publisher": "sportschosun.com",
@@ -773,7 +915,9 @@
     "collectedAt": "2026-12-21T09:41:58.787Z",
     "matchedKeywords": [
       "대한축구협회",
-      "KFA"
+      "대한 축구협회",
+      "전무",
+      "김승희 전무"
     ],
     "discoveryQueries": [
       "\"김승희\" 대한축구협회",
@@ -782,13 +926,19 @@
       "축구협회 전무",
       "KFA"
     ],
-    "issueTags": [],
-    "personTags": [],
+    "issueTags": [
+      "kfa-executives"
+    ],
+    "personTags": [
+      "person_kim_seung_hee"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 26,
+    "relevanceScore": 33,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -802,8 +952,8 @@
       ],
       "earliestPublishedAt": 1797843840000,
       "latestPublishedAt": 1797843840000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -1028,7 +1178,7 @@
     "id": "item_5055a6e4f99be331",
     "type": "news",
     "title": "넥슨, 대한축구협회 공식 파트너십 계약... \"2030년까지 연장\"",
-    "summary": "넥슨(공동 대표 강대현∙김정욱)은 21일 대한축구협회( KFA )와 공식 파트너십 계약을 2030년까지 연장했다고 밝혔다. 넥슨은 지난 2018년 대한축구협회와 대한민국 축구 국가대표팀 지식재산(IP) 활용에 관한 공식...",
+    "summary": "대한축구협회 김승희 전무이사는 “오랜 기간 한국 축구 와 함께해 온 넥슨과의 협력을 지속해 기쁘다”며 “ 축구 와 게임을 아우르는 다양한 협력을 통해 더 많은 팬들이 축구 를 즐길 수 있기를 기 대한 다”고...",
     "url": "https://game.donga.com/125703",
     "originalUrl": "https://game.donga.com/125703",
     "publisher": "game.donga.com",
@@ -1036,7 +1186,10 @@
     "collectedAt": "2026-12-21T09:41:58.787Z",
     "matchedKeywords": [
       "대한축구협회",
-      "KFA"
+      "전무",
+      "김승희 전무",
+      "김승희 전무이사",
+      "대한축구협회 김승희"
     ],
     "discoveryQueries": [
       "\"김승희\" 대한축구협회",
@@ -1045,13 +1198,19 @@
       "축구협회 전무",
       "KFA"
     ],
-    "issueTags": [],
-    "personTags": [],
+    "issueTags": [
+      "kfa-executives"
+    ],
+    "personTags": [
+      "person_kim_seung_hee"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 26,
+    "relevanceScore": 33,
     "relevanceTier": "secondary",
-    "labels": [],
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -1065,8 +1224,8 @@
       ],
       "earliestPublishedAt": 1797840600000,
       "latestPublishedAt": 1797840600000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -1425,8 +1584,8 @@
       ],
       "earliestPublishedAt": 1797838140000,
       "latestPublishedAt": 1797838140000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -1522,8 +1681,8 @@
       ],
       "earliestPublishedAt": 1797837840000,
       "latestPublishedAt": 1797837840000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -1617,8 +1776,8 @@
       ],
       "earliestPublishedAt": 1797837600000,
       "latestPublishedAt": 1797837600000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -1670,8 +1829,8 @@
       ],
       "earliestPublishedAt": 1797837480000,
       "latestPublishedAt": 1797837480000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -1774,8 +1933,8 @@
       ],
       "earliestPublishedAt": 1797828720000,
       "latestPublishedAt": 1797828720000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -1871,8 +2030,8 @@
       ],
       "earliestPublishedAt": 1797822360000,
       "latestPublishedAt": 1797822360000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -1916,8 +2075,8 @@
       ],
       "earliestPublishedAt": 1797821820000,
       "latestPublishedAt": 1797821820000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {
@@ -2005,8 +2164,8 @@
       ],
       "earliestPublishedAt": 1797818760000,
       "latestPublishedAt": 1797818760000,
-      "representativeCollectedAt": 1797904367850,
-      "latestCollectedAt": 1797904367850
+      "representativeCollectedAt": 1797932050243,
+      "latestCollectedAt": 1797932050243
     }
   },
   {

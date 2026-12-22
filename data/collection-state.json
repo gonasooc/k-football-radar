@@ -1,24 +1,24 @@
 {
-  "lastCollectedAt": "2026-12-22T06:46:26.945Z",
+  "lastCollectedAt": "2026-12-22T09:34:09.989Z",
   "lastRunStatus": "success",
-  "lastRunNewItems": 1,
-  "totalItems": 3400,
+  "lastRunNewItems": 45,
+  "totalItems": 3434,
   "collectors": {
     "naver": {
-      "lastCollectedAt": "2026-12-22T01:52:47.590Z",
+      "lastCollectedAt": "2026-12-22T09:34:09.989Z",
       "lastRunStatus": "success",
-      "lastRunNewItems": 17,
-      "totalItems": 2854
+      "lastRunNewItems": 45,
+      "totalItems": 2888
     },
     "official": {
-      "lastCollectedAt": "2026-12-22T01:52:47.590Z",
+      "lastCollectedAt": "2026-12-22T09:34:09.989Z",
       "lastRunStatus": "success",
       "lastRunNewItems": 0,
       "totalItems": 1
     },
     "youtube": {
-      "collectionCursor": "2026-12-22T06:44:55.539Z",
       "lastCollectedAt": "2026-12-22T06:46:26.945Z",
+      "collectionCursor": "2026-12-22T06:44:55.539Z",
       "lastRunStatus": "success",
       "lastRunNewItems": 1,
       "totalItems": 545
