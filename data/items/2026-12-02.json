@@ -129,8 +129,8 @@
       ],
       "earliestPublishedAt": 1796255280000,
       "latestPublishedAt": 1796255280000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -216,8 +216,8 @@
       ],
       "earliestPublishedAt": 1796254320000,
       "latestPublishedAt": 1796254320000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -1073,8 +1073,8 @@
       ],
       "earliestPublishedAt": 1796227500000,
       "latestPublishedAt": 1796227500000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -1123,8 +1123,8 @@
       ],
       "earliestPublishedAt": 1796225580000,
       "latestPublishedAt": 1796225580000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -1182,8 +1182,8 @@
       ],
       "earliestPublishedAt": 1796223660000,
       "latestPublishedAt": 1796223660000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -1697,8 +1697,8 @@
       ],
       "earliestPublishedAt": 1796213640000,
       "latestPublishedAt": 1796213640000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -1824,8 +1824,8 @@
       ],
       "earliestPublishedAt": 1796212920000,
       "latestPublishedAt": 1796212920000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -2350,7 +2350,7 @@
     "id": "item_3cc3da3fc85bd1aa",
     "type": "news",
     "title": "'내용은 불합격, 대안은 부재' 모레노 재계약에 담긴 의미",
-    "summary": "ⓒ 연합뉴스 대한축구 협회가 로베르트 모레노 축구 대표팀 감독과 정식 사령탑 계약을 체결했다. 계약... 혁신위가 추진하던 축구협회장 선거제도 개편에 대해 FIFA(국제 축구 연맹)에서 ' 축구 의 정치개입 가능성 우려'를...",
+    "summary": "혁신위가 추진하던 축구협회장 선거 제도 개편에 대해 FIFA(국제축구연맹)에서 '축구의 정치개입 가능성 우려... 클린스만과 홍명보 전 감독 선임 과정에서의 불공정 논란 이후 대표팀 사령탑 선임은 공개 채용 방식으로...",
     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CMPT_CD=P0010&CNTN_CD=A0003290690",
     "originalUrl": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CMPT_CD=P0010&CNTN_CD=A0003290690",
     "publisher": "ohmynews.com",
@@ -2358,7 +2358,12 @@
     "collectedAt": "2026-12-02T22:04:24.182Z",
     "matchedKeywords": [
       "회장 선거",
-      "제도 개편"
+      "제도 개편",
+      "감독 선임",
+      "감독",
+      "사령탑",
+      "선임",
+      "홍명보"
     ],
     "discoveryQueries": [
       "\"홍명보\" 대한축구협회",
@@ -2378,14 +2383,35 @@
     ],
     "issueTags": [
       "election",
-      "statute-revision"
+      "statute-revision",
+      "coach-appointment"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_hong_myung_bo"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 8,
+    "relevanceScore": 15,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [
+      "인물 언급"
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CMPT_CD=P0010&CNTN_CD=A0003290690"
+      ],
+      "stories": [
+        "news|news|'내용은 불합격, 대안은 부재' 모레노 재계약에 담긴 의미|ohmynews.com|2026-12-02T10:01:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'내용은 불합격, 대안은 부재' 모레노 재계약에 담긴 의미|ohmynews.com"
+      ],
+      "earliestPublishedAt": 1796205660000,
+      "latestPublishedAt": 1796205660000,
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
+    }
   },
   {
     "id": "youtube_-QttkTMMuaw",
@@ -2733,8 +2759,8 @@
       ],
       "earliestPublishedAt": 1796203320000,
       "latestPublishedAt": 1796203320000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -2962,8 +2988,8 @@
       ],
       "earliestPublishedAt": 1796202060000,
       "latestPublishedAt": 1796202060000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -3030,8 +3056,8 @@
       ],
       "earliestPublishedAt": 1796202060000,
       "latestPublishedAt": 1796202060000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -3732,8 +3758,8 @@
       ],
       "earliestPublishedAt": 1796197680000,
       "latestPublishedAt": 1796197680000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -3784,8 +3810,8 @@
       ],
       "earliestPublishedAt": 1796197440000,
       "latestPublishedAt": 1796197440000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -4183,8 +4209,8 @@
       ],
       "earliestPublishedAt": 1796196480000,
       "latestPublishedAt": 1796196480000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -4350,8 +4376,8 @@
       ],
       "earliestPublishedAt": 1796196240000,
       "latestPublishedAt": 1796196240000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -4464,8 +4490,8 @@
       ],
       "earliestPublishedAt": 1796196000000,
       "latestPublishedAt": 1796196000000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -4605,8 +4631,8 @@
       ],
       "earliestPublishedAt": 1796195400000,
       "latestPublishedAt": 1796195400000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -4842,8 +4868,8 @@
       ],
       "earliestPublishedAt": 1796193960000,
       "latestPublishedAt": 1796193960000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -4927,8 +4953,8 @@
       ],
       "earliestPublishedAt": 1796193720000,
       "latestPublishedAt": 1796193720000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -5793,8 +5819,8 @@
       ],
       "earliestPublishedAt": 1796190540000,
       "latestPublishedAt": 1796190540000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -6148,8 +6174,8 @@
       ],
       "earliestPublishedAt": 1796188320000,
       "latestPublishedAt": 1796188320000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -6631,8 +6657,8 @@
       ],
       "earliestPublishedAt": 1796185200000,
       "latestPublishedAt": 1796185200000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -6730,8 +6756,8 @@
       ],
       "earliestPublishedAt": 1796184600000,
       "latestPublishedAt": 1796184600000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -6844,8 +6870,8 @@
       ],
       "earliestPublishedAt": 1796183880000,
       "latestPublishedAt": 1796183880000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -6974,8 +7000,8 @@
       ],
       "earliestPublishedAt": 1796182080000,
       "latestPublishedAt": 1796182080000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
@@ -7030,8 +7056,8 @@
       ],
       "earliestPublishedAt": 1796181900000,
       "latestPublishedAt": 1796181900000,
-      "representativeCollectedAt": 1797959719342,
-      "latestCollectedAt": 1797959719342
+      "representativeCollectedAt": 1797978497953,
+      "latestCollectedAt": 1797978497953
     }
   },
   {
