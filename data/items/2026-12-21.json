@@ -1801,6 +1801,22 @@
     "relevanceScore": 26,
     "relevanceTier": "secondary",
     "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.youtube.com/watch?v=73IfKBK-dT0"
+      ],
+      "stories": [
+        "youtube|youtube|\"모레노 감독님, 손흥민을 시험하지 마십시오. 제가 다시 지휘하겠습니다\" 클린스만, 대한축구협회에 대표팀 복귀 선언 ㄷㄷ|골라인속보|2026-12-21T04:30:01Z"
+      ],
+      "nearKeys": [
+        "youtube|youtube|\"모레노 감독님, 손흥민을 시험하지 마십시오. 제가 다시 지휘하겠습니다\" 클린스만, 대한축구협회에 대표팀 복귀 선언 ㄷㄷ|골라인속보"
+      ],
+      "earliestPublishedAt": 1797827401000,
+      "latestPublishedAt": 1797827401000,
+      "representativeCollectedAt": 1797921895539,
+      "latestCollectedAt": 1797921895539
+    },
     "youtube": {
       "videoId": "73IfKBK-dT0",
       "channelId": "UCd66iFS2AYeGXq7UgWL33iQ",
