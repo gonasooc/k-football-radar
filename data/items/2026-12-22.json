@@ -560,17 +560,34 @@
     "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.youtube.com/watch?v=BF-wuqBGzA8"
+      ],
+      "stories": [
+        "youtube|youtube|[갑자기red] 이강인 kfa '올해의 선수' 2연패 #건강이최고|레드재민tv|2026-12-22T12:29:52Z",
+        "youtube|youtube|[갑자기red] 이강인 kfa '올해의 선수' 2연패 #건강이최고|레드재민tv|2026-12-23T02:37:21Z"
+      ],
+      "nearKeys": [
+        "youtube|youtube|[갑자기red] 이강인 kfa '올해의 선수' 2연패 #건강이최고|레드재민tv"
+      ],
+      "earliestPublishedAt": 1797942592000,
+      "latestPublishedAt": 1797993441000,
+      "representativeCollectedAt": 1798005753949,
+      "latestCollectedAt": 1798005753949
+    },
     "youtube": {
       "videoId": "BF-wuqBGzA8",
       "channelId": "UCPmkExKnCxDMTNSHe-Z2UpA",
       "channelStatus": "unlisted",
       "contentRelevanceTier": "secondary",
       "thumbnail": {
-        "url": "https://i.ytimg.com/vi/BF-wuqBGzA8/maxresdefault.jpg?v=6b2a7160",
+        "url": "https://i.ytimg.com/vi/BF-wuqBGzA8/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       },
-      "durationSeconds": 5158
+      "durationSeconds": 5167
     }
   },
   {
@@ -1004,6 +1021,22 @@
     "relevanceScore": 6,
     "relevanceTier": "secondary",
     "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.youtube.com/watch?v=9xhGoUe_83k"
+      ],
+      "stories": [
+        "youtube|youtube|손흥민 제치고 2연패…이강인 kfa 올해의 선수 | 이슈픽|이슈픽|2026-12-22T09:43:38Z"
+      ],
+      "nearKeys": [
+        "youtube|youtube|손흥민 제치고 2연패…이강인 kfa 올해의 선수 | 이슈픽|이슈픽"
+      ],
+      "earliestPublishedAt": 1797932618000,
+      "latestPublishedAt": 1797932618000,
+      "representativeCollectedAt": 1798005753949,
+      "latestCollectedAt": 1798005753949
+    },
     "youtube": {
       "videoId": "9xhGoUe_83k",
       "channelId": "UC0BOzifNKIkpkfImkvtHHcg",
