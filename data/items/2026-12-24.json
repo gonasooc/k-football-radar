@@ -25,7 +25,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.ypsori.com/news/articleView.html?idxno=40350"
+      ],
+      "stories": [
+        "news|news|양평fc, 신임 감독 부정 청탁 전과 기록 드러나...쇄신 맞나 비판 거세?...|ypsori.com|2026-12-24T03:10:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|양평fc, 신임 감독 부정 청탁 전과 기록 드러나...쇄신 맞나 비판 거세?...|ypsori.com"
+      ],
+      "earliestPublishedAt": 1798081800000,
+      "latestPublishedAt": 1798081800000,
+      "representativeCollectedAt": 1798109792999,
+      "latestCollectedAt": 1798109792999
+    }
   },
   {
     "id": "item_c6907a62167b600a",
@@ -54,7 +70,23 @@
     "isOfficial": false,
     "relevanceScore": 26,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.osen.co.kr/article/G1112927098"
+      ],
+      "stories": [
+        "news|news|넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라...|osen.co.kr|2026-12-24T02:37:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라...|osen.co.kr"
+      ],
+      "earliestPublishedAt": 1798079820000,
+      "latestPublishedAt": 1798079820000,
+      "representativeCollectedAt": 1798109792999,
+      "latestCollectedAt": 1798109792999
+    }
   },
   {
     "id": "item_436537b4840d9d2a",
@@ -83,6 +115,22 @@
     "isOfficial": false,
     "relevanceScore": 9,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "http://www.osen.co.kr/article/G1112927010"
+      ],
+      "stories": [
+        "news|news|'우리와 함께 떠나자' 일본, 한국 손잡고 축구판 뒤엎나.. '카타르 특혜...|osen.co.kr|2026-12-24T00:31:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'우리와 함께 떠나자' 일본, 한국 손잡고 축구판 뒤엎나.. '카타르 특혜...|osen.co.kr"
+      ],
+      "earliestPublishedAt": 1798072260000,
+      "latestPublishedAt": 1798072260000,
+      "representativeCollectedAt": 1798109792999,
+      "latestCollectedAt": 1798109792999
+    }
   }
 ]
