@@ -35,7 +35,23 @@
     "sourceType": "news",
     "isOfficial": false,
     "relevanceScore": 7,
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.ntoday.co.kr/news/articleView.html?idxno=131985"
+      ],
+      "stories": [
+        "news|news|김재원 의원 \"한국 축구 개혁, fifa와의 정치적 거래 수단으로 전락해선...|ntoday.co.kr|2026-12-25T03:16:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|김재원 의원 \"한국 축구 개혁, fifa와의 정치적 거래 수단으로 전락해선...|ntoday.co.kr"
+      ],
+      "earliestPublishedAt": 1798168560000,
+      "latestPublishedAt": 1798168560000,
+      "representativeCollectedAt": 1798196816591,
+      "latestCollectedAt": 1798196816591
+    }
   },
   {
     "id": "item_3ee4064942330143",
@@ -71,6 +87,22 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.newspost.kr/news/articleView.html?idxno=228793"
+      ],
+      "stories": [
+        "news|news|[2026 정치·사회 결산②] 인공지능, '경쟁의 공정성'을 흔들다|newspost.kr|2026-12-25T00:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|[2026 정치·사회 결산②] 인공지능, '경쟁의 공정성'을 흔들다|newspost.kr"
+      ],
+      "earliestPublishedAt": 1798156800000,
+      "latestPublishedAt": 1798156800000,
+      "representativeCollectedAt": 1798196816591,
+      "latestCollectedAt": 1798196816591
+    }
   }
 ]
