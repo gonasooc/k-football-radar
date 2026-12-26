@@ -25,6 +25,22 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.news1.kr/sports/soccer/6399013"
+      ],
+      "stories": [
+        "news|news|2026년 한국 a대표팀, 6승 1무 6패로 승률 46.2%…최다 득점자 손흥민|news1.kr|2026-12-26T03:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|2026년 한국 a대표팀, 6승 1무 6패로 승률 46.2%…최다 득점자 손흥민|news1.kr"
+      ],
+      "earliestPublishedAt": 1798254000000,
+      "latestPublishedAt": 1798254000000,
+      "representativeCollectedAt": 1798281485844,
+      "latestCollectedAt": 1798281485844
+    }
   }
 ]
