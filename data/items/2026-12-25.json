@@ -30,7 +30,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.mk.co.kr/article/12243077"
+      ],
+      "stories": [
+        "news|news|‘지방 이전 반발’ 대한체육회, ioc 뒤에 숨지마라 [mk초점]|mk.co.kr|2026-12-25T21:01:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|‘지방 이전 반발’ 대한체육회, ioc 뒤에 숨지마라 [mk초점]|mk.co.kr"
+      ],
+      "earliestPublishedAt": 1798232460000,
+      "latestPublishedAt": 1798232460000,
+      "representativeCollectedAt": 1798255364155,
+      "latestCollectedAt": 1798255364155
+    }
   },
   {
     "id": "youtube_IOy9YVKVkj0",
@@ -118,8 +134,8 @@
       ],
       "earliestPublishedAt": 1798168560000,
       "latestPublishedAt": 1798168560000,
-      "representativeCollectedAt": 1798240351754,
-      "latestCollectedAt": 1798240351754
+      "representativeCollectedAt": 1798255364155,
+      "latestCollectedAt": 1798255364155
     }
   },
   {
@@ -170,8 +186,8 @@
       ],
       "earliestPublishedAt": 1798156800000,
       "latestPublishedAt": 1798156800000,
-      "representativeCollectedAt": 1798240351754,
-      "latestCollectedAt": 1798240351754
+      "representativeCollectedAt": 1798255364155,
+      "latestCollectedAt": 1798255364155
     }
   }
 ]
