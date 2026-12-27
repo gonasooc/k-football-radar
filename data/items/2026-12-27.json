@@ -1,5 +1,71 @@
 [
   {
+    "id": "item_3644be7d87fed434",
+    "type": "news",
+    "title": "천재보더 최가온이 쓴 ‘설원 기적’… 축구는 ‘월드컵 참사’ [2026 한...",
+    "summary": "2014 브라질 월드컵(1무2패) 대실패 이후 선임 과정의 공정성 논란을 일으키면서까지 10년 만에 다시 대표팀 지휘봉을 잡은 홍명보 감독 은 한국 축구 사령탑 중 유일하게 두 번째 월드컵 도전에 나서며 명예회복을...",
+    "url": "https://www.segye.com/newsView/20261227507518?OutUrl=naver",
+    "originalUrl": "https://www.segye.com/newsView/20261227507518?OutUrl=naver",
+    "publisher": "segye.com",
+    "publishedAt": "2026-12-27T10:34:00.000Z",
+    "collectedAt": "2026-12-27T13:59:47.078Z",
+    "matchedKeywords": [
+      "감독",
+      "사령탑",
+      "선임",
+      "도전",
+      "홍명보"
+    ],
+    "discoveryQueries": [
+      "대표팀 감독",
+      "대표팀 감독 선임"
+    ],
+    "issueTags": [
+      "coach-appointment"
+    ],
+    "personTags": [
+      "person_hong_myung_bo"
+    ],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 7,
+    "relevanceTier": "secondary",
+    "labels": [
+      "인물 언급"
+    ]
+  },
+  {
+    "id": "item_3d9da7a0d8ac316e",
+    "type": "news",
+    "title": "김병지·김호곤·이광용 광명 5만 석 돔구장 유치 응원 이어져",
+    "summary": "김병지 강원FC 대표이사,김호곤 대한 축구협회 ,이광용 스포츠 전문 캐스터 광명시 공식 유튜브 채널에 올라온 ' 축구 인들의 광명 5만 석 돔구장 유치 응원 영상' 캡처본. 광명시 제공 광명시가 추진하는 5만 석 규모 스포츠...",
+    "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088652",
+    "originalUrl": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088652",
+    "publisher": "newsclaim.co.kr",
+    "publishedAt": "2026-12-27T08:16:00.000Z",
+    "collectedAt": "2026-12-27T13:59:47.078Z",
+    "matchedKeywords": [
+      "김병지",
+      "대한 축구협회"
+    ],
+    "discoveryQueries": [
+      "\"김병지\" 대한축구협회",
+      "\"김병지\" 축구협회",
+      "대한축구협회"
+    ],
+    "issueTags": [],
+    "personTags": [
+      "person_kim_byung_ji"
+    ],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 17,
+    "relevanceTier": "secondary",
+    "labels": [
+      "인물 언급"
+    ]
+  },
+  {
     "id": "item_6daf5d7272030fc9",
     "type": "news",
     "title": "광명, 돔구장 유치에 축구인 응원…김병지·김호곤·이광용 영상 공개",
@@ -30,7 +96,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.gukjenews.com/news/articleView.html?idxno=3793600"
+      ],
+      "stories": [
+        "news|news|광명, 돔구장 유치에 축구인 응원…김병지·김호곤·이광용 영상 공개|gukjenews.com|2026-12-27T04:02:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|광명, 돔구장 유치에 축구인 응원…김병지·김호곤·이광용 영상 공개|gukjenews.com"
+      ],
+      "earliestPublishedAt": 1798344120000,
+      "latestPublishedAt": 1798344120000,
+      "representativeCollectedAt": 1798379987078,
+      "latestCollectedAt": 1798379987078
+    }
   },
   {
     "id": "item_64c95bda317dc2cd",
@@ -61,6 +143,22 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.livesnews.com/news/article.html?no=67498"
+      ],
+      "stories": [
+        "news|news|김병지·김호곤 등 축구계 인사, 광명 5만 석 돔구장 유치 지지|livesnews.com|2026-12-27T02:10:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|김병지·김호곤 등 축구계 인사, 광명 5만 석 돔구장 유치 지지|livesnews.com"
+      ],
+      "earliestPublishedAt": 1798337400000,
+      "latestPublishedAt": 1798337400000,
+      "representativeCollectedAt": 1798379987078,
+      "latestCollectedAt": 1798379987078
+    }
   }
 ]

@@ -117,7 +117,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.joongang.co.kr/article/25490702"
+      ],
+      "stories": [
+        "news|news|u-17 축구대표팀 감독 “선수 기를 땐 길게 봐야”|joongang.co.kr|2026-12-24T15:01:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|u-17 축구대표팀 감독 “선수 기를 땐 길게 봐야”|joongang.co.kr"
+      ],
+      "earliestPublishedAt": 1798124460000,
+      "latestPublishedAt": 1798124460000,
+      "representativeCollectedAt": 1798379987078,
+      "latestCollectedAt": 1798379987078
+    }
   },
   {
     "id": "item_25ce2358bb9186ea",
@@ -161,8 +177,8 @@
       ],
       "earliestPublishedAt": 1798122360000,
       "latestPublishedAt": 1798122360000,
-      "representativeCollectedAt": 1798353367796,
-      "latestCollectedAt": 1798353367796
+      "representativeCollectedAt": 1798379987078,
+      "latestCollectedAt": 1798379987078
     }
   },
   {
@@ -406,8 +422,8 @@
       ],
       "earliestPublishedAt": 1798081800000,
       "latestPublishedAt": 1798081800000,
-      "representativeCollectedAt": 1798353367796,
-      "latestCollectedAt": 1798353367796
+      "representativeCollectedAt": 1798379987078,
+      "latestCollectedAt": 1798379987078
     }
   },
   {
@@ -451,8 +467,8 @@
       ],
       "earliestPublishedAt": 1798079820000,
       "latestPublishedAt": 1798079820000,
-      "representativeCollectedAt": 1798353367796,
-      "latestCollectedAt": 1798353367796
+      "representativeCollectedAt": 1798379987078,
+      "latestCollectedAt": 1798379987078
     }
   },
   {
@@ -548,8 +564,8 @@
       ],
       "earliestPublishedAt": 1798072260000,
       "latestPublishedAt": 1798072260000,
-      "representativeCollectedAt": 1798353367796,
-      "latestCollectedAt": 1798353367796
+      "representativeCollectedAt": 1798379987078,
+      "latestCollectedAt": 1798379987078
     }
   }
 ]
