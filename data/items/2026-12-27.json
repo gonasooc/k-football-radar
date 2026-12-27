@@ -1,5 +1,71 @@
 [
   {
+    "id": "item_9887bd69504a055a",
+    "type": "news",
+    "title": "[오늘의 정치일정] 12월 28일(월)",
+    "summary": "(개혁신당 대회의실, 국회 본청 170호) 10:00 대한축구협회 개혁을 위한 국민토론회(국회 의원회관 제2소회의실) 14:00 제5회 2026년 법학전문대학원 입법정책학회 연합 학술 세미나(국회 의원회관 제1소회의실)",
+    "url": "https://www.newspim.com/news/view/20261227000214",
+    "originalUrl": "https://www.newspim.com/news/view/20261227000214",
+    "publisher": "newspim.com",
+    "publishedAt": "2026-12-27T19:00:00.000Z",
+    "collectedAt": "2026-12-27T19:10:04.528Z",
+    "matchedKeywords": [
+      "대한축구협회"
+    ],
+    "discoveryQueries": [
+      "대한축구협회"
+    ],
+    "issueTags": [],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 6,
+    "relevanceTier": "secondary",
+    "labels": []
+  },
+  {
+    "id": "item_50ce0fc16f68daa5",
+    "type": "news",
+    "title": "[심찬구의 스포츠 르네상스] 축구는 전반전이 끝나면 진영을 바꾼다",
+    "summary": "대한 축구협회 장을 어떻게 뽑을 것인가에 대한 논쟁이었다. 정부 주도로 꾸려진 K- 축구 혁신위원회 는 200명도 안 되던 선거인단을 2만명으로 늘릴 것을 권고했다. 그러나 FIFA와 AFC가 “선거 방식은 협회 스스로 결정해야...",
+    "url": "https://www.chosun.com/opinion/specialist_column/2026/12/27/XB7HZX3WBZBPZBZRZUEJL6LRX4",
+    "originalUrl": "https://www.chosun.com/opinion/specialist_column/2026/12/27/XB7HZX3WBZBPZBZRZUEJL6LRX4",
+    "publisher": "chosun.com",
+    "publishedAt": "2026-12-27T14:45:00.000Z",
+    "collectedAt": "2026-12-27T19:10:04.528Z",
+    "matchedKeywords": [
+      "대한 축구협회",
+      "선거인단",
+      "선거인",
+      "혁신위원회",
+      "축구 혁신"
+    ],
+    "discoveryQueries": [
+      "대한축구협회",
+      "대한축구협회장",
+      "축구 혁신",
+      "축구협회 선거인",
+      "축구협회 선거인단",
+      "축구협회 이사회",
+      "축구협회 혁신위원회",
+      "축구협회 회장 선거",
+      "축구협회장",
+      "K-축구혁신위원회"
+    ],
+    "issueTags": [
+      "electoral-college",
+      "innovation-committee"
+    ],
+    "personTags": [],
+    "sourceType": "news",
+    "isOfficial": false,
+    "relevanceScore": 16,
+    "relevanceTier": "secondary",
+    "labels": [
+      "선거 키워드 포함"
+    ]
+  },
+  {
     "id": "youtube_xFahpAR6kXI",
     "type": "youtube",
     "title": "정몽규 후임은 누구? 차기 대한축구협회 회장 후보 총정리",
@@ -73,7 +139,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.segye.com/newsView/20261227507518?OutUrl=naver"
+      ],
+      "stories": [
+        "news|news|천재보더 최가온이 쓴 ‘설원 기적’… 축구는 ‘월드컵 참사’ [2026 한...|segye.com|2026-12-27T10:34:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|천재보더 최가온이 쓴 ‘설원 기적’… 축구는 ‘월드컵 참사’ [2026 한...|segye.com"
+      ],
+      "earliestPublishedAt": 1798367640000,
+      "latestPublishedAt": 1798367640000,
+      "representativeCollectedAt": 1798398604528,
+      "latestCollectedAt": 1798398604528
+    }
   },
   {
     "id": "item_3d9da7a0d8ac316e",
@@ -104,7 +186,23 @@
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088652"
+      ],
+      "stories": [
+        "news|news|김병지·김호곤·이광용 광명 5만 석 돔구장 유치 응원 이어져|newsclaim.co.kr|2026-12-27T08:16:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|김병지·김호곤·이광용 광명 5만 석 돔구장 유치 응원 이어져|newsclaim.co.kr"
+      ],
+      "earliestPublishedAt": 1798359360000,
+      "latestPublishedAt": 1798359360000,
+      "representativeCollectedAt": 1798398604528,
+      "latestCollectedAt": 1798398604528
+    }
   },
   {
     "id": "youtube_-dWra66n_A4",
@@ -222,8 +320,8 @@
       ],
       "earliestPublishedAt": 1798344120000,
       "latestPublishedAt": 1798344120000,
-      "representativeCollectedAt": 1798379987078,
-      "latestCollectedAt": 1798379987078
+      "representativeCollectedAt": 1798398604528,
+      "latestCollectedAt": 1798398604528
     }
   },
   {
@@ -269,8 +367,8 @@
       ],
       "earliestPublishedAt": 1798337400000,
       "latestPublishedAt": 1798337400000,
-      "representativeCollectedAt": 1798379987078,
-      "latestCollectedAt": 1798379987078
+      "representativeCollectedAt": 1798398604528,
+      "latestCollectedAt": 1798398604528
     }
   }
 ]
