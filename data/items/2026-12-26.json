@@ -50,7 +50,23 @@
     "isOfficial": false,
     "relevanceScore": 14,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://weekly.chosun.com/news/articleView.html?idxno=61091"
+      ],
+      "stories": [
+        "news|news|남아공에 져서 이 지경이라고? 포르투갈 이기고 4년간 뭘 했나|weekly.chosun.com|2026-12-26T19:00:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|남아공에 져서 이 지경이라고? 포르투갈 이기고 4년간 뭘 했나|weekly.chosun.com"
+      ],
+      "earliestPublishedAt": 1798311600000,
+      "latestPublishedAt": 1798311600000,
+      "representativeCollectedAt": 1798329926417,
+      "latestCollectedAt": 1798329926417
+    }
   },
   {
     "id": "item_efd6a21880792f1f",
@@ -98,8 +114,8 @@
       ],
       "earliestPublishedAt": 1798281660000,
       "latestPublishedAt": 1798281660000,
-      "representativeCollectedAt": 1798316914600,
-      "latestCollectedAt": 1798316914600
+      "representativeCollectedAt": 1798329926417,
+      "latestCollectedAt": 1798329926417
     }
   },
   {
