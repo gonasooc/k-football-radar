@@ -131,8 +131,8 @@
       ],
       "earliestPublishedAt": 1798124460000,
       "latestPublishedAt": 1798124460000,
-      "representativeCollectedAt": 1798461003134,
-      "latestCollectedAt": 1798461003134
+      "representativeCollectedAt": 1798498794642,
+      "latestCollectedAt": 1798498794642
     }
   },
   {
@@ -177,8 +177,8 @@
       ],
       "earliestPublishedAt": 1798122360000,
       "latestPublishedAt": 1798122360000,
-      "representativeCollectedAt": 1798461003134,
-      "latestCollectedAt": 1798461003134
+      "representativeCollectedAt": 1798498794642,
+      "latestCollectedAt": 1798498794642
     }
   },
   {
@@ -412,7 +412,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.joongang.co.kr/article/25490565"
+      ],
+      "stories": [
+        "news|news|\"일본은 17세도 a대표팀 축구를 한다\"… 무명 선수 출신 u-17 사령탑의 '...|joongang.co.kr|2026-12-24T04:18:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|\"일본은 17세도 a대표팀 축구를 한다\"… 무명 선수 출신 u-17 사령탑의 '...|joongang.co.kr"
+      ],
+      "earliestPublishedAt": 1798085880000,
+      "latestPublishedAt": 1798085880000,
+      "representativeCollectedAt": 1798498794642,
+      "latestCollectedAt": 1798498794642
+    }
   },
   {
     "id": "item_7d3561efd36ba865",
@@ -454,8 +470,8 @@
       ],
       "earliestPublishedAt": 1798081800000,
       "latestPublishedAt": 1798081800000,
-      "representativeCollectedAt": 1798461003134,
-      "latestCollectedAt": 1798461003134
+      "representativeCollectedAt": 1798498794642,
+      "latestCollectedAt": 1798498794642
     }
   },
   {
@@ -597,8 +613,8 @@
       ],
       "earliestPublishedAt": 1798072260000,
       "latestPublishedAt": 1798072260000,
-      "representativeCollectedAt": 1798461003134,
-      "latestCollectedAt": 1798461003134
+      "representativeCollectedAt": 1798498794642,
+      "latestCollectedAt": 1798498794642
     }
   }
 ]
