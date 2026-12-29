@@ -248,66 +248,6 @@
     }
   },
   {
-    "id": "youtube_IJ1JFsQ-bjo",
-    "type": "youtube",
-    "title": "전도연, 한국 최초 '오스카 주연상 후보' 오르나 / 연합뉴스TV (YonhapnewsTV)",
-    "summary": "[앵커] 이창동 감독의 '가능한 사랑'에서 열연을 펼친 배우 전도연 씨가 미국 현지에서 아카데미 여우주연상 유력 후보로 거론되고 있습니다. 작품과 연기에 대한 찬사가 잇따르고 있는 가운데 한국 배우 최초로 주연상 후보에 오를 지 관심이 쏠립니다. 김태욱 기자입니다. [기자] 영화 '가능한 사랑'에서 호기심이 가득하면서도 내면 한켠에 슬픔과 욕망을 지닌 '미옥'을 연기한 배우 전도연. 미국 현지에서 아카데미 여우주연상 후보 가능성이 거론되고 있습니다. 미국 매체 할리우드 리포터는 전도연을 한국 영화의 한 시대를 정의한 인물로 평가하며, 영화 '가능한 사랑'으로 오스카 유력 후보로 떠올랐다고 보도했습니다. [전도연 / ‘가능한 사랑’ 미옥 역] \"자기한테 가능한 사랑, 남편, 가족을 지키기 위한 불안이어서 그...",
-    "url": "https://www.youtube.com/watch?v=IJ1JFsQ-bjo",
-    "originalUrl": "https://www.youtube.com/watch?v=IJ1JFsQ-bjo",
-    "publisher": "연합뉴스TV",
-    "publishedAt": "2026-10-26T11:21:18Z",
-    "collectedAt": "2026-10-26T18:41:13.505Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "channel:UCTHCOPwqNfZ0uiKOvFyhGwg"
-    ],
-    "issueTags": [],
-    "personTags": [],
-    "sourceType": "youtube",
-    "isOfficial": false,
-    "relevanceScore": 0,
-    "relevanceTier": "secondary",
-    "labels": [],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.youtube.com/watch?v=IJ1JFsQ-bjo"
-      ],
-      "stories": [
-        "youtube|youtube|전도연, 한국 최초 '오스카 주연상 후보' 오르나 / 연합뉴스tv (yonhapnewstv)|연합뉴스tv|2026-10-26T11:21:18Z"
-      ],
-      "nearKeys": [
-        "youtube|youtube|전도연, 한국 최초 '오스카 주연상 후보' 오르나 / 연합뉴스tv (yonhapnewstv)|연합뉴스tv"
-      ],
-      "earliestPublishedAt": 1793013678000,
-      "latestPublishedAt": 1793013678000,
-      "representativeCollectedAt": 1793077663386,
-      "latestCollectedAt": 1793077663386
-    },
-    "youtube": {
-      "videoId": "IJ1JFsQ-bjo",
-      "channelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-      "channelStatus": "preferred",
-      "contentRelevanceTier": "secondary",
-      "tags": [
-        "LIVE",
-        "NEWS",
-        "뉴스",
-        "라이브",
-        "생방송",
-        "생중계",
-        "연합뉴스TV",
-        "주요뉴스"
-      ],
-      "thumbnail": {
-        "url": "https://i.ytimg.com/vi/IJ1JFsQ-bjo/maxresdefault.jpg",
-        "width": 1280,
-        "height": 720
-      },
-      "durationSeconds": 119
-    }
-  },
-  {
     "id": "item_d176afe941c24b05",
     "type": "news",
     "title": "[경기도내 체육회장 선거 누가 뛰나] 경기도체육회, 이원성·이내응·이...",
@@ -372,6 +312,7 @@
       "회장 선거",
       "선거인단",
       "선거인",
+      "국정감사",
       "정몽규",
       "감사"
     ],
@@ -380,14 +321,15 @@
     ],
     "issueTags": [
       "election",
-      "electoral-college"
+      "electoral-college",
+      "public-oversight"
     ],
     "personTags": [
       "person_chung_mong_gyu"
     ],
     "sourceType": "youtube",
     "isOfficial": false,
-    "relevanceScore": 21,
+    "relevanceScore": 25,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급",
@@ -713,14 +655,16 @@
     "collectedAt": "2026-10-26T04:49:23.424Z",
     "matchedKeywords": [
       "대한축구협회",
-      "감사",
-      "해명"
+      "국정감사",
+      "국감",
+      "해명",
+      "감사"
     ],
     "discoveryQueries": [
       "\"대한축구협회\"|\"축구협회\"|\"KFA\""
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [],
     "sourceType": "youtube",
@@ -848,13 +792,14 @@
     "matchedKeywords": [
       "홍명보",
       "대한축구협회",
+      "국정감사",
       "감사"
     ],
     "discoveryQueries": [
       "\"대한축구협회\"|\"축구협회\"|\"KFA\""
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_hong_myung_bo"
@@ -988,120 +933,6 @@
       "latestPublishedAt": 1792979760000,
       "representativeCollectedAt": 1793779286983,
       "latestCollectedAt": 1793779286983
-    }
-  },
-  {
-    "id": "youtube_d-vhuzzYdqY",
-    "type": "youtube",
-    "title": "\"한국 첫 오스카 주연상 후보 유력\"…외신, 전도연 점찍었다｜지금 이 장면",
-    "summary": "배우 전도연이 한국 배우 최초로 미국 아카데미(오스카) 시상식 여우주연상 후보에 오를 가능성이 크다는 외신 보도가 나왔습니다. 25일(현지시간) 미국 연예매체인 할리우드 리포터는 이창동 감독의 넷플릭스 영화 '가능한 사랑'에 출연한 배우 전도연을 오스카 여우주연상 유력 후보로 꼽으며 \"영화에서 보여준 그녀의 뛰어난 행보를 볼 때 적절한 일\"이라고 보도했습니다. 앞서 배우 윤여정이 한국 배우 최초로 오스카 여우조연상을 받은 바 있는데, 이번엔 여우주연상이 탄생할 수 있다는 전망이 나온 겁니다. 이 매체는 전도연이 해외 작품에서 눈에 띄게 활동한 배우가 아님에도 불구하고 오스카 주요 부문인 여우주연상 후보로 떠올랐다며 \"그녀가 그만큼 잘하기 때문\"이라고 말했습니다. 전도연은 '가능한 사랑'에서 해고노동자의 아...",
-    "url": "https://www.youtube.com/watch?v=d-vhuzzYdqY",
-    "originalUrl": "https://www.youtube.com/watch?v=d-vhuzzYdqY",
-    "publisher": "JTBC News",
-    "publishedAt": "2026-10-26T01:50:24Z",
-    "collectedAt": "2026-10-26T04:49:23.424Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "channel:UCsU-I-vHLiaMfV_ceaYz5rQ"
-    ],
-    "issueTags": [],
-    "personTags": [],
-    "sourceType": "youtube",
-    "isOfficial": false,
-    "relevanceScore": 0,
-    "relevanceTier": "secondary",
-    "labels": [],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.youtube.com/watch?v=d-vhuzzYdqY"
-      ],
-      "stories": [
-        "youtube|youtube|\"한국 첫 오스카 주연상 후보 유력\"…외신, 전도연 점찍었다｜지금 이 장면|jtbc news|2026-10-26T01:50:24Z"
-      ],
-      "nearKeys": [
-        "youtube|youtube|\"한국 첫 오스카 주연상 후보 유력\"…외신, 전도연 점찍었다｜지금 이 장면|jtbc news"
-      ],
-      "earliestPublishedAt": 1792979424000,
-      "latestPublishedAt": 1792979424000,
-      "representativeCollectedAt": 1793040073505,
-      "latestCollectedAt": 1793040073505
-    },
-    "youtube": {
-      "videoId": "d-vhuzzYdqY",
-      "channelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
-      "channelStatus": "preferred",
-      "contentRelevanceTier": "secondary",
-      "thumbnail": {
-        "url": "https://i.ytimg.com/vi/d-vhuzzYdqY/maxresdefault.jpg",
-        "width": 1280,
-        "height": 720
-      },
-      "durationSeconds": 53
-    }
-  },
-  {
-    "id": "youtube_t97aAONOvYM",
-    "type": "youtube",
-    "title": "\"전도연 아닌 배우 상상하기 어려워\"…한국 최초 오스카 주연상 후보 되나 [지금이뉴스] / YTN",
-    "summary": "이창동 감독의 넷플릭스 영화 `가능한 사랑`에 출연한 배우 전도연이 미국 현지 매체에서 오스카(아카데미) 시상식 유력 후보로 꼽혔습니다. 25일(현지시간) 미국 연예매체인 할리우드 리포터는 \"명망 높은 배우인 전도연이 한국인 최초로 아카데미 여우주연상 후보에 오를 수 있다\"며 \"이는 영화에서 보여준 그녀의 뛰어난 행보를 볼 때 적절한 일\"이라고 보도했습니다. 이 매체는 20대 때 광고 모델로 데뷔한 것을 시작으로 영화 `접속`, `내 마음의 풍금`, `너는 내 운명`, `밀양`, `하녀`, 드라마 `일타스캔들`, 연극 `벚꽃동산`까지 수십년에 걸친 전도연의 연기 이력을 찬찬히 훑었습니다. 최근 이병헌·윤여정 등 여러 한국 배우가 할리우드의 주목을 받았지만, 전도연은 상대적으로 해외 작품에서 눈에 띄게 활동...",
-    "url": "https://www.youtube.com/watch?v=t97aAONOvYM",
-    "originalUrl": "https://www.youtube.com/watch?v=t97aAONOvYM",
-    "publisher": "YTN",
-    "publishedAt": "2026-10-26T00:58:02Z",
-    "collectedAt": "2026-10-26T04:49:23.424Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "channel:UChlgI3UHCOnwUGzWzbJ3H5w"
-    ],
-    "issueTags": [],
-    "personTags": [],
-    "sourceType": "youtube",
-    "isOfficial": false,
-    "relevanceScore": 0,
-    "relevanceTier": "secondary",
-    "labels": [],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.youtube.com/watch?v=t97aAONOvYM"
-      ],
-      "stories": [
-        "youtube|youtube|\"전도연 아닌 배우 상상하기 어려워\"…한국 최초 오스카 주연상 후보 되나 [지금이뉴스] / ytn|ytn|2026-10-26T00:58:02Z"
-      ],
-      "nearKeys": [
-        "youtube|youtube|\"전도연 아닌 배우 상상하기 어려워\"…한국 최초 오스카 주연상 후보 되나 [지금이뉴스] / ytn|ytn"
-      ],
-      "earliestPublishedAt": 1792976282000,
-      "latestPublishedAt": 1792976282000,
-      "representativeCollectedAt": 1793040073505,
-      "latestCollectedAt": 1793040073505
-    },
-    "youtube": {
-      "videoId": "t97aAONOvYM",
-      "channelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-      "channelStatus": "preferred",
-      "contentRelevanceTier": "secondary",
-      "tags": [
-        "source:영상",
-        "type:방송",
-        "genre:기타",
-        "format:기타",
-        "전도연",
-        "오스카상",
-        "아카데미상",
-        "가능한사랑",
-        "기립박수",
-        "설경구",
-        "조인",
-        "이창동"
-      ],
-      "thumbnail": {
-        "url": "https://i.ytimg.com/vi/t97aAONOvYM/maxresdefault.jpg",
-        "width": 1280,
-        "height": 720
-      },
-      "durationSeconds": 152
     }
   },
   {

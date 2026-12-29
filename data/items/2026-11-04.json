@@ -803,8 +803,11 @@
       "축구협회장",
       "대한축구협회장",
       "집행부",
+      "전력강화위원회",
       "감독",
-      "선임"
+      "전력강화위원",
+      "선임",
+      "계약"
     ],
     "discoveryQueries": [
       "channel:UCTHCOPwqNfZ0uiKOvFyhGwg"
@@ -1143,18 +1146,21 @@
     "matchedKeywords": [
       "축구협회",
       "대한축구협회",
-      "집행부"
+      "집행부",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "\"대한축구협회\"|\"축구협회\"|\"KFA\""
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "youtube",
     "isOfficial": false,
-    "relevanceScore": 20,
+    "relevanceScore": 24,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {

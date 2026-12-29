@@ -958,16 +958,19 @@
     "publishedAt": "2026-11-23T12:13:28Z",
     "collectedAt": "2026-11-23T23:54:50.776Z",
     "matchedKeywords": [
+      "감사원",
       "감사"
     ],
     "discoveryQueries": [
       "\"대한축구협회\"|\"축구협회\"|\"KFA\""
     ],
-    "issueTags": [],
+    "issueTags": [
+      "public-oversight"
+    ],
     "personTags": [],
     "sourceType": "youtube",
     "isOfficial": false,
-    "relevanceScore": 5,
+    "relevanceScore": 15,
     "relevanceTier": "secondary",
     "labels": [
       "감사 키워드 포함"
@@ -2336,7 +2339,8 @@
       "감독 선임",
       "감독",
       "선임",
-      "부임"
+      "부임",
+      "계약"
     ],
     "discoveryQueries": [
       "\"대한축구협회\"|\"축구협회\"|\"KFA\""
@@ -2968,16 +2972,20 @@
     "publishedAt": "2026-11-23T02:58:44Z",
     "collectedAt": "2026-11-23T07:41:12.728Z",
     "matchedKeywords": [
-      "대한축구협회"
+      "대한축구협회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "\"대한축구협회\"|\"축구협회\"|\"KFA\""
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "youtube",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -3452,14 +3460,15 @@
     "collectedAt": "2026-11-23T07:41:12.728Z",
     "matchedKeywords": [
       "감사",
-      "대한축구협회"
+      "대한축구협회",
+      "감사원"
     ],
     "discoveryQueries": [
       "\"대한축구협회\"|\"축구협회\"|\"KFA\"",
       "channel:UCTHCOPwqNfZ0uiKOvFyhGwg"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [],
     "sourceType": "youtube",

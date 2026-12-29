@@ -160,7 +160,8 @@
     ],
     "discoveryQueries": [
       "\"대한축구협회\"|\"축구협회\"|\"KFA\"",
-      "\"문체부 감사\"|\"축구협회 감사\"|\"축구협회 해명\"|\"축구협회 청문회\""
+      "\"문체부 감사\"|\"축구협회 감사\"|\"축구협회 해명\"|\"축구협회 청문회\"",
+      "\"문체부 감사\"|\"축구협회 감사\"|\"축구협회 해명\"|\"축구협회 청문회\"|\"축구협회 국정감사\"|\"감사원 축구협회\""
     ],
     "issueTags": [
       "election"
@@ -176,6 +177,22 @@
     "labels": [
       "인물 언급"
     ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.youtube.com/watch?v=9tp6pNpzDp8"
+      ],
+      "stories": [
+        "youtube|youtube|홍명보 선임과 연봉, 정몽규 사퇴까지 | 7.30 축구협회 청문회 핵심 문답 5가지|청문회 1열|2026-12-28T11:00:30Z"
+      ],
+      "nearKeys": [
+        "youtube|youtube|홍명보 선임과 연봉, 정몽규 사퇴까지 | 7.30 축구협회 청문회 핵심 문답 5가지|청문회 1열"
+      ],
+      "earliestPublishedAt": 1798455630000,
+      "latestPublishedAt": 1798455630000,
+      "representativeCollectedAt": 1798526807575,
+      "latestCollectedAt": 1798526807575
+    },
     "youtube": {
       "videoId": "9tp6pNpzDp8",
       "channelId": "UCecz5isPpRPbqh5hwb90Jxg",
@@ -295,6 +312,22 @@
     "labels": [
       "인물 언급"
     ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.youtube.com/watch?v=apo2UZeAgXE"
+      ],
+      "stories": [
+        "youtube|youtube|[연말결산] “월드컵부터 메날두까지” 2026 올해의 축구이슈 top 20|서형욱의 뽈리tv|2026-12-28T08:00:34Z"
+      ],
+      "nearKeys": [
+        "youtube|youtube|[연말결산] “월드컵부터 메날두까지” 2026 올해의 축구이슈 top 20|서형욱의 뽈리tv"
+      ],
+      "earliestPublishedAt": 1798444834000,
+      "latestPublishedAt": 1798444834000,
+      "representativeCollectedAt": 1798526807575,
+      "latestCollectedAt": 1798526807575
+    },
     "youtube": {
       "videoId": "apo2UZeAgXE",
       "channelId": "UCmKTwXS5wC4Ww4X6PyXjMYg",

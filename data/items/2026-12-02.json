@@ -2065,10 +2065,11 @@
     "collectedAt": "2026-12-03T15:04:25.398Z",
     "matchedKeywords": [
       "대한축구협회",
+      "감독",
+      "계약",
       "회장 선거",
       "이사회",
       "대표팀 감독",
-      "감독",
       "사령탑",
       "선임",
       "정몽규",
@@ -2078,9 +2079,9 @@
       "\"대한축구협회\"|\"축구협회\"|\"KFA\""
     ],
     "issueTags": [
+      "coach-appointment",
       "election",
-      "kfa-executives",
-      "coach-appointment"
+      "kfa-executives"
     ],
     "personTags": [
       "person_chung_mong_gyu",
@@ -2088,7 +2089,7 @@
     ],
     "sourceType": "youtube",
     "isOfficial": false,
-    "relevanceScore": 44,
+    "relevanceScore": 54,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -2097,7 +2098,7 @@
       "videoId": "HsyqTEVnuuU",
       "channelId": "UCycc1xkob7ZPZznuOGK19Eg",
       "channelStatus": "unlisted",
-      "contentRelevanceTier": "secondary",
+      "contentRelevanceTier": "primary",
       "tags": [
         "모레노",
         "로베르트모레노",
@@ -2149,19 +2150,22 @@
     "matchedKeywords": [
       "대한축구협회",
       "회장 선거",
-      "이사회"
+      "이사회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "\"대한축구협회\"|\"축구협회\"|\"KFA\""
     ],
     "issueTags": [
       "election",
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "youtube",
     "isOfficial": false,
-    "relevanceScore": 34,
+    "relevanceScore": 38,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -2618,16 +2622,21 @@
     "publishedAt": "2026-12-02T09:36:33Z",
     "collectedAt": "2026-12-02T10:55:00.042Z",
     "matchedKeywords": [
-      "대한축구협회"
+      "대한축구협회",
+      "전력강화위원회",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "channel:UChlgI3UHCOnwUGzWzbJ3H5w"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "youtube",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "youtube": {
@@ -3407,7 +3416,8 @@
       "대한축구협회",
       "이사회",
       "감독",
-      "선임"
+      "선임",
+      "계약"
     ],
     "discoveryQueries": [
       "channel:UCTHCOPwqNfZ0uiKOvFyhGwg"
@@ -5360,18 +5370,21 @@
     "collectedAt": "2026-12-02T10:55:00.042Z",
     "matchedKeywords": [
       "대한축구협회",
-      "이사회"
+      "이사회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "channel:UCsU-I-vHLiaMfV_ceaYz5rQ"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "youtube",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "youtube": {
@@ -5671,7 +5684,8 @@
       "대한축구협회",
       "이사회",
       "감독",
-      "선임"
+      "선임",
+      "계약"
     ],
     "discoveryQueries": [
       "channel:UCF4Wxdo3inmxP-Y59wXDsFw"
