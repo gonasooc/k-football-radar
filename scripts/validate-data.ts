@@ -12,6 +12,7 @@ import {
   readYouTubeSearchQueries
 } from "./data-io";
 import { validateDataBundle } from "../lib/validation";
+import { validateOfficialBoards } from "./official-board";
 import {
   buildStoryClusters,
   getStoryClusterStats
@@ -40,6 +41,7 @@ async function validateData(): Promise<void> {
       readYouTubeFormatCache()
     ]);
 
+  validateOfficialBoards(sources);
   validateDataBundle({
     items,
     people,

@@ -1,13 +1,29 @@
 import crypto from "node:crypto";
 import { pathToFileURL } from "node:url";
-import * as cheerio from "cheerio";
 
-import { classifyItemText } from "../lib/classify";
+import { hasGratitudeContext, EXPLICIT_AUDIT_CONTEXT_PATTERN } from "../lib/audit-context";
+import { classifyItemText, hasExplicitNonKoreanNationalBody } from "../lib/classify";
 import { dedupeItems } from "../lib/dedupe";
-import { normalizePublisher, stripHtml, truncateSummary } from "../lib/normalize";
+import { hasLocalFootballAssociationContext } from "../lib/korean-localities";
+import { normalizePublisher, truncateSummary } from "../lib/normalize";
 import type { Issue, Person, RadarItem, Source } from "../lib/schema";
 import { persistCollectionRun, type CollectorRunResult } from "./collection-run";
 import { readIssues, readItems, readPeople, readSources } from "./data-io";
+import {
+  extractOfficialCandidates,
+  hasOfficialBoard,
+  isAllowedOfficialResponseUrl
+} from "./official-board";
+
+export {
+  extractOfficialCandidates,
+  isAllowedOfficialCandidateUrl,
+  isAllowedOfficialResponseUrl,
+  parseOfficialDate,
+  resolveKfaMediaUrl,
+  resolveSourceUrl,
+  resolveSportsCouncilUrl
+} from "./official-board";
 
 type OfficialCandidateClassification = {
   issueTags: string[];
@@ -15,12 +31,6 @@ type OfficialCandidateClassification = {
   matchedKeywords: string[];
   relevanceScore: number;
   labels: string[];
-};
-
-type OfficialLinkCandidate = {
-  title: string;
-  url: string;
-  publishedAt?: string;
 };
 
 const MAX_OFFICIAL_ITEMS_PER_SOURCE = 20;
@@ -59,15 +69,6 @@ const FOOTBALL_CONTEXT_KEYWORDS = [
   "한국 축구",
   "한국축구"
 ];
-
-const KFA_VIEW_CONTENTS_PATTERN =
-  /view_contents\(\s*['"]([^'"]+)['"]\s*,\s*['"]([^'"]+)['"]\s*\)/u;
-const SPORTS_BBS_VIEW_PATTERN = /bbsView\(\s*['"]?(\d+)['"]?\s*\)/u;
-const OFFICIAL_CANDIDATE_PATHS: Readonly<Record<string, readonly string[]>> = {
-  kfa_media: ["/bbs/bbs.php"],
-  mcst_press: ["/site/s_notice/press/pressView.jsp"],
-  sports_council: ["/sports/bbs/BMSR00001/view.do"]
-};
 
 function stableItemId(url: string): string {
   return `item_${crypto.createHash("sha1").update(url).digest("hex").slice(0, 16)}`;
@@ -114,248 +115,65 @@ function getOfficialRetryDelayMs({
   return exponentialDelay + jitter;
 }
 
-export function resolveSourceUrl(href: string, baseUrl: string): string | null {
-  try {
-    const sourceUrl = new URL(baseUrl);
-    const url = new URL(href, sourceUrl);
-    if (
-      sourceUrl.protocol !== "https:" ||
-      url.protocol !== "https:" ||
-      url.origin !== sourceUrl.origin
-    ) {
-      return null;
-    }
-    url.hash = "";
-    return url.toString();
-  } catch {
-    return null;
-  }
-}
+const FOOTBALL_BOARDS = new Set(["kfa_media", "kfa_notice", "kleague_notice"]);
+const NATIONAL_FOOTBALL_TARGET =
+  /(?:대한\s*축구\s*협회|\bKFA\b|K\s*리그|(?:한국\s*)?프로\s*축구\s*연맹|(?:한국|대한민국|K-?|케이-?)\s*축구|축구\s*(?:혁신|국가대표|대표팀)|(?<![가-힣])축구협회)/iu;
+const NON_POLICY_NOTICE = [
+  /(?:야구|농구|배구|배드민턴|탁구|빙상|태권도|미식\s*축구|플래그\s*풋볼)/u,
+  /(?:입찰|용역|사업자\s*선정|구인|직원\s*모집)/u,
+  /(?:후원(?:사)?\s*(?:행사|협약|계약|초청)|스폰서|시상|수상|공로상|올해의\s*(?:선수|감독)|감사\s*(?:패|장|인사|행사|드립니다|합니다|의\s*(?:뜻|밤|마음)))/u,
+  /(?:대회\s*(?:결과|개최|참가|우승)|경기\s*결과|우승|전승|득점왕|경품|이벤트|팬\s*미팅)/u
+];
+const OFFICIAL_POLICY = [
+  /(?:회장\s*(?:선거|선출|선임|사임|사퇴|퇴임|후보|직무)|보궐\s*선거|선거\s*(?:인단|관리|운영|공고|규정)|후보자?\s*등록|직선제)/u,
+  /(?:정관|대의원|이사회|임시\s*총회|정기\s*총회|집행부|임원\s*(?:선임|선출|사퇴|구성)|예산(?:안)?|결산안|재무제표|재정\s*(?:공시|계획|보고))/u,
+  /(?:감사|조사\s*결과|징계|청문회|시정\s*(?:명령|요구|조치)|정정|해명|혁신|개혁|쇄신|거버넌스|공동\s*(?:TF|태스크포스))/iu,
+  /(?:전력강화위|감독\s*(?:선임|모집|공모|공채|재?계약|공개\s*(?:채용|모집))|심판\s*(?:정책|제도|운영\s*개선))/u,
+  /(?:(?:유소년|지도자|육성).{0,24}?(?:제도|정책|규정|자격|시스템|체계)|(?:제도|규정|규약|시스템)\s*(?:개선|개정|개편|변경))/u
+];
 
-export function isAllowedOfficialResponseUrl(
-  responseUrl: string,
-  sourceUrl: string
-): boolean {
-  try {
-    const source = new URL(sourceUrl);
-    const response = new URL(responseUrl || sourceUrl);
-    return (
-      source.protocol === "https:" &&
-      response.protocol === "https:" &&
-      response.origin === source.origin
-    );
-  } catch {
-    return false;
-  }
-}
-
-export function isAllowedOfficialCandidateUrl(
-  candidateUrl: string,
-  source: Source
-): boolean {
-  const allowedPaths = OFFICIAL_CANDIDATE_PATHS[source.id];
-  if (!allowedPaths) {
-    return resolveSourceUrl(candidateUrl, source.url) !== null;
-  }
-
-  try {
-    const candidate = new URL(candidateUrl);
-    return (
-      resolveSourceUrl(candidateUrl, source.url) !== null &&
-      allowedPaths.includes(candidate.pathname)
-    );
-  } catch {
-    return false;
-  }
-}
-
-export function parseOfficialDate(value: string, fallback = new Date().toISOString()): string {
-  const match = value
-    .replace(/\([^)]*\)/g, " ")
-    .match(/(\d{4})[.-](\d{1,2})[.-](\d{1,2})\.?(?:\s+(\d{1,2}):(\d{2}))?/u);
-
-  if (!match) {
-    return fallback;
-  }
-
-  const [, year, rawMonth, rawDay, rawHour = "0", rawMinute = "0"] = match;
-  const month = rawMonth.padStart(2, "0");
-  const day = rawDay.padStart(2, "0");
-  const hour = rawHour.padStart(2, "0");
-  const minute = rawMinute.padStart(2, "0");
-  const date = new Date(`${year}-${month}-${day}T${hour}:${minute}:00+09:00`);
-
-  return Number.isNaN(date.getTime()) ? fallback : date.toISOString();
-}
-
-export function resolveKfaMediaUrl(onclick: string, baseUrl: string): string | null {
-  const match = onclick.match(KFA_VIEW_CONTENTS_PATTERN);
-  if (!match) {
-    return null;
-  }
-
-  const [, idx, con] = match;
-  return resolveSourceUrl(`/bbs/bbs.php?act=bbs_view&idx=${idx}&con=${con}`, baseUrl);
-}
-
-export function resolveSportsCouncilUrl(href: string, baseUrl: string): string | null {
-  const match = href.match(SPORTS_BBS_VIEW_PATTERN);
-  if (!match) {
-    return resolveSourceUrl(href, baseUrl);
-  }
-
-  return resolveSourceUrl(`/sports/bbs/BMSR00001/view.do?boardId=${match[1]}&menuNo=200024`, baseUrl);
-}
-
-export function shouldKeepOfficialCandidate({
-  classification,
-  sourceId
-}: {
+type OfficialDecisionInput = {
   classification: OfficialCandidateClassification;
   sourceId: string;
-}): boolean {
-  const hasTag = classification.issueTags.length > 0 || classification.personTags.length > 0;
-  if (!hasTag) {
-    return false;
-  }
+  title?: string;
+  auditSubject?: string;
+};
 
-  if (sourceId === "kfa_media") {
-    return true;
-  }
-
-  return classification.matchedKeywords.some((keyword) =>
-    FOOTBALL_CONTEXT_KEYWORDS.includes(keyword)
-  );
-}
-
-function extractKfaMediaCandidates(
-  $: cheerio.CheerioAPI,
-  source: Source,
-  fallbackPublishedAt: string
-): OfficialLinkCandidate[] {
-  return $("a[onclick*='view_contents']")
-    .toArray()
-    .flatMap((element) => {
-      const url = resolveKfaMediaUrl($(element).attr("onclick") ?? "", source.url);
-      const title =
-        stripHtml($(element).find(".caption p").first().text()) ||
-        stripHtml($(element).text());
-      if (!url || title.length < 8) {
-        return [];
-      }
-
-      const dateText = stripHtml($(element).find(".caption .date").first().text());
-      return [
-        {
-          title,
-          url,
-          publishedAt: dateText ? parseOfficialDate(dateText, fallbackPublishedAt) : undefined
-        }
-      ];
-    });
-}
-
-function extractMcstPressCandidates(
-  $: cheerio.CheerioAPI,
-  source: Source,
-  fallbackPublishedAt: string
-): OfficialLinkCandidate[] {
-  return $("td.tit_wrap a[href]")
-    .toArray()
-    .flatMap((element) => {
-      const href = $(element).attr("href");
-      const url = href ? resolveSourceUrl(href, source.url) : null;
-      const titleSource = ($(element).attr("title") ?? $(element).find(".tit").text()) ||
-        $(element).text();
-      const title = stripHtml(titleSource);
-      if (!url || title.length < 8) {
-        return [];
-      }
-
-      const dateText = stripHtml(
-        $(element).closest("tr").find("td[aria-label='게시일']").first().text()
-      );
-      return [
-        {
-          title,
-          url,
-          publishedAt: dateText ? parseOfficialDate(dateText, fallbackPublishedAt) : undefined
-        }
-      ];
-    });
-}
-
-function extractSportsCouncilCandidates(
-  $: cheerio.CheerioAPI,
-  source: Source,
-  fallbackPublishedAt: string
-): OfficialLinkCandidate[] {
-  return $("td.tit a[href]")
-    .toArray()
-    .flatMap((element) => {
-      const href = $(element).attr("href");
-      const url = href ? resolveSportsCouncilUrl(href, source.url) : null;
-      const title = stripHtml($(element).text());
-      if (!url || title.length < 8) {
-        return [];
-      }
-
-      const row = $(element).closest("tr");
-      const mobileDateText = row
-        .find("li")
-        .toArray()
-        .map((item) => stripHtml($(item).text()))
-        .find((text) => text.includes("등록일"));
-      const dateText =
-        mobileDateText?.replace("등록일", "") || stripHtml(row.find("td.pc").last().text());
-
-      return [
-        {
-          title,
-          url,
-          publishedAt: dateText ? parseOfficialDate(dateText, fallbackPublishedAt) : undefined
-        }
-      ];
-    });
-}
-
-function extractGenericCandidates(
-  $: cheerio.CheerioAPI,
-  source: Source
-): OfficialLinkCandidate[] {
-  return $("a[href]")
-    .toArray()
-    .flatMap((element) => {
-      const href = $(element).attr("href");
-      const title = stripHtml($(element).text());
-      const url = href ? resolveSourceUrl(href, source.url) : null;
-      return url && title.length >= 8 ? [{ title, url }] : [];
-    });
-}
-
-export function extractOfficialCandidates(
-  html: string,
-  source: Source,
-  fallbackPublishedAt = new Date().toISOString()
-): OfficialLinkCandidate[] {
-  const $ = cheerio.load(html);
-  const candidates =
-    source.id === "kfa_media"
-      ? extractKfaMediaCandidates($, source, fallbackPublishedAt)
-      : source.id === "mcst_press"
-        ? extractMcstPressCandidates($, source, fallbackPublishedAt)
-        : source.id === "sports_council"
-          ? extractSportsCouncilCandidates($, source, fallbackPublishedAt)
-          : extractGenericCandidates($, source);
-
-  const seen = new Set<string>();
-  return candidates.filter((candidate) => {
-    if (!isAllowedOfficialCandidateUrl(candidate.url, source) || seen.has(candidate.url)) {
-      return false;
+function getOfficialDecision({
+  classification,
+  sourceId,
+  title,
+  auditSubject = ""
+}: OfficialDecisionInput): { keep: boolean; keyword?: string } {
+  if (title !== undefined && hasOfficialBoard(sourceId)) {
+    // An inspection table may identify the subject in a separate cell.
+    const subject = auditSubject || title;
+    if (
+      NON_POLICY_NOTICE.some((pattern) => pattern.test(title)) ||
+      (title.includes("채용") && !/대표팀.{0,14}감독\s*공개\s*채용/u.test(title)) ||
+      (hasGratitudeContext(title) && !EXPLICIT_AUDIT_CONTEXT_PATTERN.test(title)) ||
+      (!FOOTBALL_BOARDS.has(sourceId) &&
+        (!NATIONAL_FOOTBALL_TARGET.test(subject) ||
+          hasLocalFootballAssociationContext(subject) ||
+          hasExplicitNonKoreanNationalBody(subject)))
+    ) {
+      return { keep: false };
     }
-    seen.add(candidate.url);
-    return true;
-  });
+    const policy = OFFICIAL_POLICY.find((pattern) => pattern.test(title));
+    const keyword = policy?.exec(title)?.[0] ??
+      (sourceId === "mcst_explain" ? title.match(/설명|사실관계|바로잡/u)?.[0] : undefined);
+    return { keep: Boolean(keyword), keyword };
+  }
+
+  // Preserve the classification-only interface for existing callers.
+  const hasTag = classification.issueTags.length > 0 || classification.personTags.length > 0;
+  const hasFootballContext = FOOTBALL_BOARDS.has(sourceId) ||
+    classification.matchedKeywords.some((keyword) => FOOTBALL_CONTEXT_KEYWORDS.includes(keyword));
+  return { keep: hasTag && hasFootballContext };
+}
+
+export function shouldKeepOfficialCandidate(input: OfficialDecisionInput): boolean {
+  return getOfficialDecision(input).keep;
 }
 
 async function fetchOfficialSourceHtml(source: Source): Promise<string> {
@@ -363,7 +181,9 @@ async function fetchOfficialSourceHtml(source: Source): Promise<string> {
   try {
     response = await fetch(source.url, {
       headers: {
-        "User-Agent": "KoreaFootballRadar/0.1 metadata monitor"
+        "User-Agent": "KoreaFootballRadar/0.1 metadata monitor",
+        // The league serves a different archive for the fetch default (*).
+        "Accept-Language": "ko-KR,ko;q=0.9"
       },
       signal: AbortSignal.timeout(getOfficialSourceTimeoutMs())
     });
@@ -461,33 +281,54 @@ async function collectOfficialSource({
   const collectedAt = new Date().toISOString();
   const items: RadarItem[] = [];
 
-  for (const candidate of extractOfficialCandidates(html, source, collectedAt)) {
+  const candidates = extractOfficialCandidates(html, source, collectedAt);
+  // No governance news is normal. No recognizable dated rows on a known
+  // board indicates a response/markup problem and must surface as a failure.
+  if (hasOfficialBoard(source.id) && candidates.length === 0) {
+    throw new Error(`${source.name} returned no valid dated board rows`);
+  }
+  if (source.id === "kleague_notice" &&
+      !candidates.some(({ title }) => /[가-힣]/u.test(title))) {
+    throw new Error(`${source.name} returned no Korean board titles`);
+  }
+
+  for (const candidate of candidates) {
     if (items.length >= MAX_OFFICIAL_ITEMS_PER_SOURCE) {
       break;
     }
     const classification = classifyItemText({
-      title: candidate.title,
-      summary: "",
+      title: candidate.auditSubject && !candidate.title.includes(candidate.auditSubject)
+        ? `${candidate.auditSubject} ${candidate.title}`
+        : candidate.title,
       issues,
       people,
       isOfficial: true
     });
 
-    if (!shouldKeepOfficialCandidate({ classification, sourceId: source.id })) {
-      continue;
-    }
+    const { keep, keyword } = getOfficialDecision({
+      sourceId: source.id,
+      title: candidate.title,
+      auditSubject: candidate.auditSubject,
+      classification
+    });
+    if (!keep) continue;
+    const summary = candidate.auditSubject
+      ? `수감기관은 ${candidate.auditSubject}입니다.`
+      : `${source.name}에서 감지된 공식자료 링크입니다.`;
 
     items.push({
       id: stableItemId(candidate.url),
       type: "official",
       title: candidate.title,
-      summary: truncateSummary(`${source.name}에서 감지된 공식자료 링크입니다.`),
+      summary: truncateSummary(summary),
       url: candidate.url,
       originalUrl: candidate.url,
       publisher: source.name || normalizePublisher(candidate.url),
-      publishedAt: candidate.publishedAt ?? collectedAt,
+      publishedAt: candidate.publishedAt,
       collectedAt,
-      matchedKeywords: classification.matchedKeywords,
+      matchedKeywords: keyword
+        ? [...new Set([...classification.matchedKeywords, keyword])]
+        : classification.matchedKeywords,
       issueTags: classification.issueTags,
       personTags: classification.personTags,
       sourceType: "official",

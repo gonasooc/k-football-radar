@@ -1,7 +1,17 @@
 import crypto from "node:crypto";
 import { pathToFileURL } from "node:url";
 
-import { classifyItemText, getSearchQueries } from "../lib/classify";
+import { EXPLICIT_AUDIT_CONTEXT_PATTERN, hasGratitudeContext } from "../lib/audit-context";
+import { hasOtherAssociationSubject } from "../lib/association-subject";
+import { classifyItemText, getSearchQueries, hasFifaWorkingGroup } from "../lib/classify";
+import {
+  hasAssociationAppointment,
+  hasCoachProcess,
+  hasKoreanCoachApplication,
+  hasKoreanTeamAppointment,
+  hasNationalCoachTransition,
+  hasOtherCandidacy
+} from "../lib/coach-appointment";
 import { canonicalizeUrl, dedupeItems } from "../lib/dedupe";
 import {
   getItemRetentionDays,
@@ -261,13 +271,6 @@ const BUNDLED_NEWS_TITLE_PATTERNS = [
   /(?:주요\s*뉴스|오늘의\s*뉴스|헤드라인|이슈\s*종합|뉴스\s*Top\s*10|세상의\s*지식)/iu
 ];
 
-const GRATITUDE_CONTEXT_PATTERNS = [
-  /(?:감사한\s*(?:마음|뜻|인사)|진심으로\s*감사|감사의\s*(?:말|뜻|마음|인사)|감사\s*(?:합니다|드립니다|드려요|해요)|감사\s*(?:인사|패|를?\s*전|의\s*뜻|인사를|마음)|(?:고맙|감사)의\s*마음)/u,
-  /(?:기회|응원|지원|성원)을?\s*주신.{0,30}(?:감사|고맙)/u
-];
-
-const EXPLICIT_AUDIT_CONTEXT_PATTERN =
-  /(?:문체부|문화체육관광부)\s*(?:의\s*)?(?:특별\s*|특정\s*)?감사|(?:특별|특정)\s*감사|감사\s*(?:착수|결과|발표|보고서|처분|요구|지적|조사|후속\s*조치|재심의|수감)|감사를?\s*(?:받|벌이|실시|진행|요구|청구)/u;
 const KFA_ABBREVIATION_CONTEXT_PATTERN =
   /(?:\bKFA\b.{0,55}(?:축구|대표팀|국가대표|전력강화위원|전강위|감독\s*선임|회장\s*선거|선거인단|정관|청문회|개혁|쇄신|후원|출연금|재정|참관단|출장비|감사\s*(?:착수|결과|발표|보고서|처분|지적|후속)|National\s+Assembly|parliamentary|hearing|presidential\s+election|election\s+deadline|football\s+reform)|(?:축구|대표팀|국가대표|전력강화위원|전강위|감독\s*선임|회장\s*선거|선거인단|정관|청문회|개혁|쇄신|후원|출연금|재정|참관단|출장비|감사\s*(?:착수|결과|발표|보고서|처분|지적|후속)|National\s+Assembly|parliamentary|hearing|presidential\s+election|election\s+deadline|football\s+reform).{0,55}\bKFA\b)/iu;
 const KFA_ADDITIONAL_GOVERNANCE_CONTEXT_PATTERN =
@@ -303,8 +306,8 @@ const SUMMARY_KFA_IMPACT_PATTERN =
   /(?:대한\s*축구협회(?:장)?|축구협회장|\bKFA\b).{0,100}(?:영향|적용|개선|개혁|혁신|선거|선출|투표|정관|규정|직선제|개편|발판|불쏘시개|수순)/iu;
 const EXPLICIT_KOREAN_NATIONAL_BODY_PATTERN =
   /(?:대한\s*축구협회|대한민국\s*(?:축구|대표팀|국가대표)|한국\s*(?:축구|대표팀|국가대표)|K-?\s*축구\s*혁신)/iu;
-const KOREAN_COACH_APPOINTMENT_CONTEXT_PATTERN =
-  /(?:(?:한국|대한민국|韓).{0,30}(?:부임|감독|사령탑|후임|후보|러브콜|한국행)|(?:부임|감독|사령탑|후임|후보|러브콜|한국행).{0,30}(?:한국|대한민국|韓))/iu;
+const FOREIGN_OR_REGIONAL_ASSOCIATION =
+  /(?:국제|유럽|아시아|남미|북중미|아프리카|오세아니아|해외|외국|현지|지역|시군구|시도)\s*축구협회/u;
 const KOREAN_COACH_REPLACEMENT_CONTEXT_PATTERN =
   /(?:홍명보\s*(?:감독)?\s*후임|후임.{0,24}홍명보)/u;
 const COMPARISON_CUE_PATTERN = /(?:비교|사례|참고|검토|벤치마킹)/u;
@@ -314,8 +317,6 @@ const COACH_PROCESS_CUE_PATTERN =
   /(?:감독\s*선임(?:\s*(?:과정|전말))?|선임\s*과정|차기\s*(?:감독|사령탑)|(?:감독|사령탑)\s*(?:후보|후임)|홍명보.{0,30}(?:자진\s*사퇴|사퇴))/u;
 const EXPLICIT_NON_FOOTBALL_BODY_PATTERN =
   /(?:(?:야구|농구|아이스하키|필드하키|하키|배구|핸드볼|럭비|풋살|탁구|배드민턴|테니스|수구|크리켓|소프트볼|e\s*스포츠|이스포츠|골프|사격|양궁|태권도|유도|레슬링|수영|육상|빙상|스키).{0,24}(?:협회|연맹|국가대표팀?|대표팀|감독|사령탑)|(?:협회|연맹|국가대표팀?|대표팀|감독|사령탑).{0,24}(?:야구|농구|아이스하키|필드하키|하키|배구|핸드볼|럭비|풋살|탁구|배드민턴|테니스|수구|크리켓|소프트볼|e\s*스포츠|이스포츠|골프|사격|양궁|태권도|유도|레슬링|수영|육상|빙상|스키)|\b(?:KBO|KBL|WKBL|KOVO|KHL|MLB)\b)/iu;
-const DOMESTIC_COACH_SUMMARY_PATTERN =
-  /(?:한국|대한민국)\s*축구.{0,90}(?:(?:국가\s*)?대표팀.{0,45}(?:감독|사령탑).{0,60}(?:선임|후보|차기|지원|거론)|차기\s*(?:대표팀\s*)?(?:감독|사령탑)|(?:감독|사령탑).{0,35}(?:선임|후보|지원))/u;
 const DIRECT_NATIONAL_GOVERNANCE_CUE_PATTERN =
   /(?:청문회|회장\s*(?:후보|선거|출마)|후보\s*등록|보궐\s*선거|선출|직선제|간선제|체육관\s*선거|정관|혁신위|개혁|혁신|쇄신|숨은\s*(?:실세|권력)|핵심\s*실무자|카르텔|참관단|출장비|후원|출연금|재정|감독\s*(?:공개\s*)?(?:채용|모집|선임)|임시\s*감독\s*체제)/u;
 const AGRICULTURAL_COOPERATIVE_TITLE_PATTERN =
@@ -339,8 +340,9 @@ function toIsoDate(value: string): string | null {
 
 function isHttpUrl(value: string): boolean {
   try {
-    const protocol = new URL(value).protocol;
-    return protocol === "http:" || protocol === "https:";
+    const url = new URL(value);
+    return (url.protocol === "http:" || url.protocol === "https:") &&
+      !url.username && !url.password;
   } catch {
     return false;
   }
@@ -567,7 +569,8 @@ function hasKfaAbbreviationContext(text: string): boolean {
   return (
     (!hasNonFootballCue || STRONG_DOMESTIC_KFA_OVERRIDE_PATTERN.test(text)) &&
     (KFA_ABBREVIATION_CONTEXT_PATTERN.test(text) ||
-      KFA_ADDITIONAL_GOVERNANCE_CONTEXT_PATTERN.test(text))
+      KFA_ADDITIONAL_GOVERNANCE_CONTEXT_PATTERN.test(text) ||
+      hasFifaWorkingGroup(text))
   );
 }
 
@@ -670,6 +673,29 @@ function hasUnrelatedNonFootballTitleBranch(title: string): boolean {
   );
 }
 
+function hasDomesticTeamAppointmentTitle(title: string): boolean {
+  return splitEvidenceSegments(normalizeHeadlineEllipses(title)).some(
+    hasKoreanTeamAppointment
+  );
+}
+
+function hasCoachApplicationInterview(title: string, summary: string): boolean {
+  if (!title.includes("지원") && !summary.includes("지원")) return false;
+  // A question followed by a direct quotation can be the same interview.
+  const clauses = splitEvidenceSegments(
+    normalizeHeadlineEllipses(title).replace(/\?\s*(?=["'“”‘’])/gu, " ")
+  );
+  if (clauses.some((clause) => hasKoreanCoachApplication(clause))) return true;
+
+  return splitEvidenceSegments(summary).some((segment, index) => {
+    if (hasKoreanCoachApplication(segment)) return true;
+    // In a later sentence, use only an explicit interview or coaching
+    // context to disambiguate a clipped headline.
+    return (index === 0 || /(?:인터뷰|구단|클럽|지휘봉|사령탑)/u.test(segment)) &&
+      clauses.some((clause) => hasKoreanCoachApplication(clause, segment));
+  });
+}
+
 function hasStrongDomesticCoachSummaryEvidence(
   title: string,
   summary: string
@@ -681,13 +707,41 @@ function hasStrongDomesticCoachSummaryEvidence(
     /(?:중동행|해외행|이적|결국.{0,25}(?:선택|부임|떠나))/u.test(
       `${title} ${summaryLead}`
     );
+  if (isHistoricalForeignDestination) return false;
+  const headline = normalizeHeadlineEllipses(title);
+  if (hasKoreanTeamAppointment(summaryLead) || hasNationalCoachTransition(headline, summaryLead)) {
+    return true;
+  }
+  // A clipped interview can put the decision after a short quote. Require
+  // the association and the appointment to be linked in the same sentence.
+  if (/(?:감독\s*탈락|공개\s*채용|거취|지원하)/u.test(headline)) {
+    if (splitEvidenceSegments(summary).some((segment) =>
+      hasAssociationAppointment(segment) || hasKoreanTeamAppointment(segment)
+    )) return true;
+  }
+  if (/대한\s*축구협회.{0,40}계약/u.test(headline) &&
+      /(?:감독\s*선임|임시\s*감독|정식\s*감독)/u.test(summary)) {
+    return true;
+  }
+  // International intervention in the election can determine who has
+  // the authority to sign a national coach. Keep such evidence secondary.
+  if (/(?:한국|대한민국|韓)/u.test(headline) && /감독|사령탑/u.test(headline)) {
+    if (splitEvidenceSegments(summary).some((segment) =>
+      /(?:FIFA|국제\s*축구\s*연맹)/iu.test(segment) &&
+      /(?:축구\s*협회|혁신위원회)/u.test(segment) &&
+      /(?:회장\s*선거|선거\s*제도)/u.test(segment)
+    )) return true;
+  }
+
+  // A short headline can omit the team. Its lead must disambiguate the
+  // subject, not merely mention a second candidate or an unrelated country.
   return (
-    (!isHistoricalForeignDestination &&
-      DOMESTIC_COACH_SUMMARY_PATTERN.test(summaryLead)) ||
-    (KOREAN_COACH_APPOINTMENT_CONTEXT_PATTERN.test(
-      normalizeHeadlineEllipses(title)
-    ) &&
-      /(?:러브콜|지원|후보|후임|차기|새\s*사령탑|고심)/u.test(title))
+    /(?:대한\s*축구협회|한국\s*축구|(?:축구|한국)\s*(?:국가)?대표팀|전력강화위원|전강위|태극전사)/u.test(summaryLead) &&
+    splitEvidenceSegments(headline).some(
+      (segment) =>
+        /(?:한국|대한민국|韓|국대|대표팀|국가대표|임시.{0,28}정식)/u.test(segment) &&
+        hasCoachProcess(segment)
+    )
   );
 }
 
@@ -790,6 +844,20 @@ function hasDirectNationalGovernanceHeadline(title: string): boolean {
   );
 }
 
+function hasInstitutionalDecision(title: string): boolean {
+  return splitEvidenceSegments(normalizeHeadlineEllipses(title)).some((segment) => {
+    if (hasLocalFootballAssociationContext(segment) || hasLivestockCooperativeContext(segment)) {
+      return false;
+    }
+    return (
+      (/(?:대한\s*축구협회|프로\s*축구\s*연맹)/u.test(segment) &&
+        /(?:이사회|대의원총회|예산|결산|재정건전화|클럽\s*라이선스|심판\s*정책)/u.test(segment) &&
+        /(?:의결|결과|확정|승인|개정|삭감|편성|개편|집행|심의|공시)/u.test(segment)) ||
+      /(?:축구협회장|축협회장).{0,14}(?:공석|직무대행)/u.test(segment)
+    );
+  });
+}
+
 function hasLocalActorNationalGovernanceEvidence(
   title: string,
   summary: string,
@@ -848,7 +916,7 @@ function hasKoreanFootballContext(text: string): boolean {
         hasKfaAbbreviationContext(segment) ||
         hasAbbreviatedAssociationContext(segment) ||
         hasNationalAssociationGovernanceContext(segment) ||
-        KOREAN_COACH_APPOINTMENT_CONTEXT_PATTERN.test(segment) ||
+        hasKoreanTeamAppointment(segment) ||
         KOREAN_COACH_REPLACEMENT_CONTEXT_PATTERN.test(segment)
       );
     }
@@ -893,7 +961,7 @@ function hasKfaAccountabilityContext(text: string): boolean {
       return false;
     }
     if (
-      GRATITUDE_CONTEXT_PATTERNS.some((pattern) => pattern.test(segment)) &&
+      hasGratitudeContext(segment) &&
       !EXPLICIT_AUDIT_CONTEXT_PATTERN.test(segment)
     ) {
       return false;
@@ -950,7 +1018,7 @@ function hasPersonGovernanceContext(text: string): boolean {
     return (
       nonAuditPatterns.some((pattern) => pattern.test(segment)) ||
       (EXPLICIT_AUDIT_CONTEXT_PATTERN.test(segment) &&
-        !GRATITUDE_CONTEXT_PATTERNS.some((pattern) => pattern.test(segment)))
+        !hasGratitudeContext(segment))
     );
   });
 }
@@ -1010,7 +1078,7 @@ function looksLikePersonKeyword(keyword: string): boolean {
   const compact = keyword.replace(/\s+/g, "");
   return (
     /^[가-힣]{2,8}$/u.test(compact) &&
-    !/(?:축구|협회|감독|사령탑|선임|후보|후임|차기|위원|선거|선출|출마|지원|도전|복귀|감사|해명|사퇴|정관|지도자|유소년|거버넌스|육성|시스템|제도|규정|조사|결과|혁신|개혁|책임|논란|비판|반발|발언|청문회)/u.test(
+    !/(?:축구|협회|감독|사령탑|선임|후보|후임|차기|위원|선거|선출|출마|지원|도전|복귀|감사|국감|예산|결산|공적재원|보조금|재정|해명|사퇴|정관|지도자|유소년|거버넌스|육성|시스템|제도|규정|조사|결과|혁신|개혁|책임|논란|비판|반발|발언|청문회)/u.test(
       compact
     )
   );
@@ -1057,7 +1125,7 @@ function hasStrongTitleSubject(
 ): boolean {
   return (
     STRONG_TITLE_SUBJECT_PATTERNS.some((pattern) => pattern.test(title)) ||
-    KOREAN_COACH_APPOINTMENT_CONTEXT_PATTERN.test(title) ||
+    hasDomesticTeamAppointmentTitle(title) ||
     KOREAN_COACH_REPLACEMENT_CONTEXT_PATTERN.test(title) ||
     hasKfaAbbreviationContext(title) ||
     hasAbbreviatedAssociationContext(title) ||
@@ -1159,10 +1227,6 @@ function hasRelatedPersonEvidenceInTitle(
 
 function hasBundledNewsTitle(title: string): boolean {
   return BUNDLED_NEWS_TITLE_PATTERNS.some((pattern) => pattern.test(title));
-}
-
-function hasGratitudeContext(text: string): boolean {
-  return GRATITUDE_CONTEXT_PATTERNS.some((pattern) => pattern.test(text));
 }
 
 function hasOnlyBroadAuditAndGenericAssociationKeywords(
@@ -1410,6 +1474,7 @@ export function getNewsCandidateRelevanceTier({
     hasTrackedGovernanceContext(text) ||
     hasKfaAccountabilityContext(text) ||
     hasPersonGovernanceContext(text);
+  const hasDecision = hasInstitutionalDecision(titleText);
 
   const summaryLead = getSummaryLead(summary ?? "");
   const titleLead = splitEvidenceSegments(titleText)[0] ?? "";
@@ -1424,6 +1489,17 @@ export function getNewsCandidateRelevanceTier({
     titleText,
     summaryText
   );
+  const hasTeamAppointment =
+    hasDomesticTeamAppointmentTitle(titleText) ||
+    hasCoachApplicationInterview(titleText, summaryText) ||
+    (/(?:한국|대한민국|韓)\s*축구\s*대표팀\s*(?:감독|사령탑)/u.test(titleText) &&
+      hasKoreanTeamAppointment(summaryLead)) ||
+    (/정식\s*(?:감독|사령탑).{0,20}(?:한국|대한민국)/u.test(titleText) &&
+      /대표팀\s*을?\s*맡/u.test(summaryLead) && /전력강화위원/u.test(summaryText)) ||
+    (/(?:한국|대한민국|韓).{0,16}(?:감독|사령탑)\s*거취/u.test(titleText) &&
+      /대한\s*축구협회/u.test(summaryText)) ||
+    (/(?:한국행|韓행|(?:한국|韓)\s*(?:러브콜|부임))/u.test(titleText) &&
+      (hasKoreanTeamAppointment(summaryLead) || hasAssociationAppointment(summaryLead)));
   const hasStrongDomesticCoachSummary =
     hasStrongDomesticCoachSummaryEvidence(titleText, summaryText);
   const hasStrongDomesticStructuralSummary =
@@ -1457,6 +1533,16 @@ export function getNewsCandidateRelevanceTier({
   if (
     EXPLICIT_NON_FOOTBALL_KFA_IDENTITY_PATTERN.test(text) &&
     !hasExplicitDomesticKfaIdentity(text)
+  ) {
+    return "reject";
+  }
+  // A local or overseas body can still comment on a national issue. Keep
+  // that connection when a visible segment actually identifies the issue.
+  if (
+    hasOtherAssociationSubject(titleText, summaryText) &&
+    !LOCAL_ACTOR_NATIONAL_GOVERNANCE_PATTERN.test(titleText) &&
+    !hasKfaAbbreviationContext(titleText) &&
+    !hasFifaWorkingGroup(titleText)
   ) {
     return "reject";
   }
@@ -1507,13 +1593,21 @@ export function getNewsCandidateRelevanceTier({
     return "reject";
   }
 
-  if (hasGratitudeContext(text) && !hasGovernanceContext) {
+  if (
+    hasGratitudeContext(text) &&
+    !hasGovernanceContext &&
+    !hasStrongDomesticCoachSummary &&
+    !hasDecision &&
+    !hasKfaAccountabilityHeadlineContext(titleText.replaceAll("감사", ""))
+  ) {
     return "reject";
   }
 
   if (
-    hasExplicitNonKoreanNationalBody(titleText) &&
-    !KOREAN_COACH_APPOINTMENT_CONTEXT_PATTERN.test(titleText) &&
+    (hasExplicitNonKoreanNationalBody(titleText) ||
+      (FOREIGN_OR_REGIONAL_ASSOCIATION.test(titleText) &&
+        !hasExplicitKoreanNationalAssociationGovernanceContext(titleText))) &&
+    !hasTeamAppointment &&
     !KOREAN_COACH_REPLACEMENT_CONTEXT_PATTERN.test(titleText) &&
     !hasDomesticCoachProcess &&
     !hasDomesticForeignComparison
@@ -1523,7 +1617,7 @@ export function getNewsCandidateRelevanceTier({
 
   if (
     hasExplicitNonKoreanNationalBody(summaryText) &&
-    !KOREAN_COACH_APPOINTMENT_CONTEXT_PATTERN.test(titleText) &&
+    !hasTeamAppointment &&
     !KOREAN_COACH_REPLACEMENT_CONTEXT_PATTERN.test(titleText) &&
     !hasDomesticCoachProcess &&
     !hasStrongDomesticCoachSummary &&
@@ -1534,7 +1628,7 @@ export function getNewsCandidateRelevanceTier({
 
   if (
     FOREIGN_CLUB_COACH_CONTEXT_PATTERN.test(titleText) &&
-    !KOREAN_COACH_APPOINTMENT_CONTEXT_PATTERN.test(titleText) &&
+    !hasTeamAppointment &&
     !hasDomesticCoachProcess
   ) {
     return "reject";
@@ -1580,7 +1674,9 @@ export function getNewsCandidateRelevanceTier({
   if (
     hasPoliticalAnalogyContext(text) &&
     !hasExplicitAssociationGovernanceContext(text) &&
-    !hasStrongDomesticAuditSummary
+    !hasStrongDomesticAuditSummary &&
+    !(classification.issueTags.includes("public-oversight") &&
+      /(?:대한\s*축구협회|축구혁신위|한국\s*축구|프로축구연맹)/u.test(titleText))
   ) {
     return "reject";
   }
@@ -1613,13 +1709,37 @@ export function getNewsCandidateRelevanceTier({
     return "reject";
   }
 
-  if (hasDirectNationalGovernanceHeadline(titleText)) {
+  const hasDirectGovernance = hasDecision || hasDirectNationalGovernanceHeadline(titleText);
+  if (
+    /(?:후보|러브콜)/u.test(titleText) &&
+    hasOtherCandidacy(titleText) &&
+    !hasDirectGovernance &&
+    !hasExplicitAssociationGovernanceContext(text) &&
+    !hasStrongDomesticCoachSummary &&
+    !hasDomesticCoachProcess
+  ) {
+    return "reject";
+  }
+
+  if (FOREIGN_OR_REGIONAL_ASSOCIATION.test(titleText) &&
+      hasExplicitKoreanNationalAssociationGovernanceContext(titleText)) {
+    return "secondary";
+  }
+  if (hasDirectGovernance) {
     return "primary";
   }
 
+  const hasInstitutionalEvidence = hasTeamAppointment ||
+    splitEvidenceSegments(summaryText).some((segment) => hasFifaWorkingGroup(segment)) ||
+    splitEvidenceSegments(titleText).some((segment) =>
+      (hasAssociationAppointment(segment) && !NON_FOOTBALL_KFA_CONTEXT_PATTERN.test(segment)) ||
+      hasFifaWorkingGroup(segment, summaryLead) ||
+      /(?:한국\s*프로축구연맹|K리그)\s*(?:\d+년도?\s*)?(?:제?\d+차\s*)?이사회/u.test(segment)
+    );
   const hasTitleSubject = hasStrongTitleSubject(titleText, titleClassification);
   if (!hasTitleSubject) {
-    return hasDomesticStructuralComparison ||
+    return hasInstitutionalEvidence ||
+      hasDomesticStructuralComparison ||
       hasFootballHearing ||
       hasStrongDomesticCoachSummary ||
       hasStrongDomesticStructuralSummary ||
@@ -1684,6 +1804,7 @@ export function getNewsCandidateRelevanceTier({
       text,
       classification
     }) ||
+    hasInstitutionalEvidence ||
     hasDomesticStructuralComparison ||
     hasFootballHearing ||
     hasStrongDomesticCoachSummary ||
@@ -1886,7 +2007,7 @@ export async function collectNaverNewsRun({
       for (const newsItem of newsItems) {
         const originalUrl = newsItem.originallink || newsItem.link;
         const publishedAt = toIsoDate(newsItem.pubDate);
-        if (!publishedAt) {
+        if (!publishedAt || Date.parse(publishedAt) > Date.now()) {
           continue;
         }
         if (
@@ -1900,7 +2021,10 @@ export async function collectNaverNewsRun({
         }
 
         const title = stripInlineHtml(newsItem.title);
-        const summary = truncateSummary(newsItem.description);
+        if (!title) continue;
+        // Search highlights can bisect a name, e.g. 대한<b>축구</b>협회.
+        // Keep word boundaries for other (block) markup.
+        const summary = truncateSummary(newsItem.description.replace(/<\/?b>/giu, ""));
         observations.push({
           title,
           summary,

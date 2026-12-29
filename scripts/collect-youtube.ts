@@ -2,6 +2,7 @@ import { pathToFileURL } from "node:url";
 
 import { z } from "zod";
 
+import { hasOtherAssociationSubject } from "../lib/association-subject";
 import { classifyItemText, joinSummaryAndTags } from "../lib/classify";
 import { dedupeItems } from "../lib/dedupe";
 import { getItemRetentionDays, isPublishedAtWithinRetention } from "../lib/item-retention";
@@ -473,6 +474,7 @@ function classifyYouTubeItem({
   const canTagsRescueRejectedText =
     hasExactKfaTag &&
     hasNewIssueFromTags &&
+    !hasOtherAssociationSubject(title, summary) &&
     !YOUTUBE_TAG_RESCUE_EXCLUSION_PATTERN.test(`${title} ${summary}`) &&
     (YOUTUBE_TAG_RESCUE_CONTEXT_PATTERN.test(`${title} ${summary}`) ||
       (!hasLocalFootballAssociationContext(`${title} ${summary}`) &&

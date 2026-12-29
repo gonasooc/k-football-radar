@@ -1,4 +1,11 @@
+import {
+  AUDIT_BOARD_PATTERN,
+  EXPLICIT_AUDIT_CONTEXT_PATTERN,
+  hasGratitudeContext,
+  hasOtherAuditAuthority
+} from "./audit-context";
 import type { Issue, Person } from "./schema";
+import { hasCoachProcess } from "./coach-appointment";
 import {
   hasLocalFootballAssociationContext,
   hasNamedLocalLivestockCooperativeContext
@@ -147,10 +154,6 @@ const LIVESTOCK_COOPERATIVE_CONTEXT_PATTERN =
   /(?:축협\s*조합장|조합장.{0,20}축협|지역\s*축협\s*회장|축산업?\s*협동조합|농[·ㆍ]?축협|농협.{0,20}축협|농가.{0,20}축협|축협.{0,20}농가|축산\s*(?:농가|조합|업계)|한우\s*(?:농가|조합))/u;
 const LIVESTOCK_COOPERATIVE_CUE_PATTERN =
   /(?:조합장|조합원|조합\s*관계자|지역\s*조합|협동조합|농협|농가|축산|한우|젖소|낙농|가축|가축시장|사료|상호금융|축산물|경영난|경제사업|금융사업)/u;
-const GRATITUDE_CONTEXT_PATTERN =
-  /(?:감사한\s*(?:마음|뜻|인사)|진심으로\s*감사|감사의\s*(?:말|뜻|마음|인사)|감사\s*(?:합니다|드립니다|드려요|해요)|감사\s*(?:인사|패|의\s*뜻|를?\s*전|마음)|(?:고맙|감사)의\s*마음)/u;
-const EXPLICIT_AUDIT_CONTEXT_PATTERN =
-  /(?:문체부|문화체육관광부)\s*(?:의\s*)?(?:특별\s*|특정\s*)?감사|(?:특별|특정)\s*감사|감사\s*(?:착수|결과|발표|보고서|처분|요구|지적|조사|후속\s*조치|재심의|수감)|감사를?\s*(?:받|벌이|실시|진행|요구|청구)/u;
 const FOREIGN_NATIONAL_TEAM_CONTEXT_PATTERN =
   /(?:(?<![\p{Script=Hangul}\p{Script=Han}])(?:독일|이탈리아|일본|이집트|예멘|가나|포르투갈|스페인|프랑스|잉글랜드|영국|스코틀랜드|웨일스|아일랜드|브라질|아르헨티나|우루과이|파라과이|칠레|콜롬비아|에콰도르|페루|볼리비아|베네수엘라|네덜란드|벨기에|크로아티아|세르비아|슬로베니아|슬로바키아|체코|폴란드|루마니아|불가리아|헝가리|오스트리아|스위스|덴마크|스웨덴|노르웨이|핀란드|아이슬란드|그리스|우크라이나|러시아|튀르키예|터키|미국|멕시코|캐나다|호주|뉴질랜드|중국|대만|홍콩|베트남|태국|캄보디아|인도네시아|말레이시아|싱가포르|필리핀|미얀마|인도|파키스탄|방글라데시|네팔|사우디|사우디아라비아|카타르|이라크|이란|요르단|오만|아랍에미리트|UAE|쿠웨이트|바레인|시리아|레바논|이스라엘|팔레스타인|우즈베키스탄|카자흐스탄|키르기스스탄|타지키스탄|투르크메니스탄|북한|남아공|남아프리카공화국|모로코|알제리|튀니지|나이지리아|카메룬|세네갈|코트디부아르|말리|기니|콩고|우간다|케냐|탄자니아|잠비아|짐바브웨|日|中|美|獨|佛|英|伊)\s*(?:(?:의|도|은|는|이|가|에서|현지(?:의)?|측(?:의|도|은|는|이|가|에서)?)\s*|(?:[,·:：/()[\]{}'‘’"“”\-–—]\s*))*(?:(?:(?:남자|여자)\s*)?축구협회|(?:(?:남자|여자)\s*축구\s*)?(?:대표팀|국가대표|사령탑|감독|KFA\b))|\b(?:DFB|JFA|FIGC|EFA|FAI|UAEFA)\b)/iu;
 const ADDITIONAL_FOREIGN_NATIONAL_TEAM_CONTEXT_PATTERN =
@@ -266,7 +269,7 @@ function splitIndependentCommaClauses(segment: string): string[] {
   }, []);
 }
 
-function hasExplicitNonKoreanNationalBody(text: string): boolean {
+export function hasExplicitNonKoreanNationalBody(text: string): boolean {
   return (
     FOREIGN_NATIONAL_TEAM_CONTEXT_PATTERN.test(text) ||
     ADDITIONAL_FOREIGN_NATIONAL_TEAM_CONTEXT_PATTERN.test(text)
@@ -285,6 +288,19 @@ function hasForeignCountryQualifiedKfa(text: string): boolean {
   });
 }
 
+export function hasFifaWorkingGroup(segment: string, lead = ""): boolean {
+  const domestic = /(?:대한\s*축구협회|\bKFA\b|한국\s*축구|한국프로축구연맹)/iu;
+  return (
+    /(?:\bFIFA\b|국제축구연맹)/iu.test(segment) &&
+    /(?:공동\s*(?:TF|태스크\s*포스|협의체|실무단)|합동\s*TF)/iu.test(segment) &&
+    !hasExplicitNonKoreanNationalBody(segment) &&
+    !hasLivestockCooperativeContext(segment) &&
+    !hasLocalFootballAssociationContext(segment) &&
+    (domestic.test(segment) || /(?<![가-힣])(?:축구협회|축협)/u.test(segment) ||
+      /대한\s*축구협회/u.test(lead))
+  );
+}
+
 function hasKfaAbbreviationContext(text: string): boolean {
   if (
     EXPLICIT_NON_FOOTBALL_KFA_IDENTITY_PATTERN.test(text) ||
@@ -297,7 +313,8 @@ function hasKfaAbbreviationContext(text: string): boolean {
   return (
     (!hasNonFootballCue || STRONG_DOMESTIC_KFA_OVERRIDE_PATTERN.test(text)) &&
     (KFA_ABBREVIATION_CONTEXT_PATTERN.test(text) ||
-      KFA_ADDITIONAL_GOVERNANCE_CONTEXT_PATTERN.test(text))
+      KFA_ADDITIONAL_GOVERNANCE_CONTEXT_PATTERN.test(text) ||
+      hasFifaWorkingGroup(text))
   );
 }
 
@@ -321,10 +338,6 @@ function hasAbbreviatedAssociationContext(text: string): boolean {
     !hasLivestockCooperativeContext(text) &&
     ABBREVIATED_ASSOCIATION_CONTEXT_PATTERN.test(text)
   );
-}
-
-function hasGratitudeContext(text: string): boolean {
-  return GRATITUDE_CONTEXT_PATTERN.test(text);
 }
 
 function hasSemanticAuditMention(text: string): boolean {
@@ -440,6 +453,12 @@ function shouldAssignKfaExecutiveIssue(text: string, people: Person[]): boolean 
 }
 
 function includesKfaExecutiveIssueKeyword(text: string, keyword: string): boolean {
+  if (keyword === "이사회") {
+    const otherBoard = /(?:프로축구연맹|K리그|대한체육회|국민체육진흥공단)\s*(?:\d+년도?\s*)?(?:제?\d+차\s*)?이사회/iu;
+    return includesKeyword(text, keyword) &&
+      (!otherBoard.test(text) || /(?:대한\s*축구협회|\bKFA\b)\s*이사회/iu.test(text));
+  }
+
   if (keyword === "임원") {
     return /(?:대한\s*축구협회|KFA|축구협회)\s*임원|임원\s*(회의|인선|진|명단|구성|사퇴|선임|개편|동향)/u.test(
       text
@@ -546,7 +565,8 @@ function getIssueEvidenceSegments(
 
     if (
       issue.id === COACH_APPOINTMENT_ISSUE_ID &&
-      NON_FOOTBALL_NATIONAL_TEAM_COACH_PATTERN.test(segment)
+      (NON_FOOTBALL_NATIONAL_TEAM_COACH_PATTERN.test(segment) ||
+        (issue.requiredKeywordGroups && !hasCoachProcess(segment)))
     ) {
       return false;
     }
@@ -582,7 +602,7 @@ function getIssueEvidenceSegments(
         people.some(
           (person) =>
             person.published &&
-            person.keywords.some((keyword) => includesKeyword(segment, keyword))
+            getPersonKeywordMatches(person, segment).length > 0
         )
       )
     ) {
@@ -631,6 +651,7 @@ function getIssueMatches({
     return [];
   }
 
+  const otherAuditAuthority = isMcstAuditIssue(issue) && hasOtherAuditAuthority(fullText);
   return getIssueEvidenceKeywords(issue).filter((keyword) => {
     return evidenceSegments.some((segment) => {
       if (issue.id === KFA_EXECUTIVES_ISSUE_ID) {
@@ -638,12 +659,32 @@ function getIssueMatches({
       }
 
       if (isMcstAuditIssue(issue)) {
+        if (otherAuditAuthority &&
+          !/(?:문체부|문화체육관광부)(?:의|가|는)?\s*(?:.{0,24}?(?:특정|특별)\s*)?감사/u.test(segment)) {
+          return false;
+        }
         return includesMcstAuditIssueKeyword(segment, segment, keyword);
+      }
+
+      if (keyword === "국감") {
+        return /(?<![가-힣])국감(?!독|정)/u.test(segment);
+      }
+
+      if (keyword === "감사원" || keyword === "감사 원") {
+        return includesKeyword(segment, keyword) && AUDIT_BOARD_PATTERN.test(segment);
+      }
+
+      if (keyword === "투표권") {
+        // 체육진흥투표권 is a source of funding, not an electoral right.
+        return /(?<!체육진흥)투표권(?!\(?기금|발행|판매|사업)/u.test(
+          segment.replace(/\s/gu, "")
+        );
       }
 
       if (
         (keyword === "축구협회장" || keyword === "대한축구협회장") &&
-        !shouldCountGenericAssociation(segment, people)
+        (!shouldCountGenericAssociation(segment, people) ||
+          !/축구협회장(?![배기])/u.test(segment))
       ) {
         return false;
       }

@@ -13,7 +13,7 @@
 | Cloudflare R2 | 운영 앱이 읽는 데이터 제공 경로. `snapshots/<SHA-256>.json`과 `current.json`을 보관한다 | [docs/r2-data-deployment.md](r2-data-deployment.md) |
 | 웹 애플리케이션 | R2 snapshot을 읽어 화면과 공개 API를 만든다. 외부 수집 API를 런타임에 호출하지 않는다 | `app/`, `components/`, `lib/` |
 | 홈서버 배포 | 불변 Docker 이미지를 만들고 선택한 릴리스만 공유 ingress network와 Cloudflare Tunnel 뒤에서 실행한다 | `Dockerfile`, `deploy/macos/` |
-| 외부 연동 | Naver News Search API, YouTube Data API, KFA·문체부·대한체육회 공식 페이지 | `data/sources.json` |
+| 외부 연동 | Naver News Search API, YouTube Data API, 대한축구협회·한국프로축구연맹·문체부·대한체육회 공식 게시판 | [data/sources.json](../data/sources.json), [scripts/official-board.ts](../scripts/official-board.ts) |
 
 관계형 데이터베이스는 없다. 저장소의 JSON이 수집의 입력과 이력을, R2의 JSON snapshot이 운영 서비스의 데이터 제공을 담당한다.
 

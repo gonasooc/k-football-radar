@@ -33,5 +33,33 @@
     "type": "official",
     "url": "https://www.sports.or.kr/sports/bbs/BMSR00001/list.do?menuNo=200024",
     "enabled": true
+  },
+  {
+    "id": "kfa_notice",
+    "name": "대한축구협회 공지사항",
+    "type": "official",
+    "url": "https://www.kfa.or.kr/live/live.php?act=notice",
+    "enabled": true
+  },
+  {
+    "id": "kleague_notice",
+    "name": "한국프로축구연맹 공지사항",
+    "type": "official",
+    "url": "https://www.kleague.com/news_list.do?category=notice",
+    "enabled": true
+  },
+  {
+    "id": "mcst_audit",
+    "name": "문화체육관광부 감사결과",
+    "type": "official",
+    "url": "https://www.mcst.go.kr/site/s_open/inspection/inspectionList.jsp",
+    "enabled": true
+  },
+  {
+    "id": "mcst_explain",
+    "name": "문화체육관광부 설명자료",
+    "type": "official",
+    "url": "https://www.mcst.go.kr/site/s_notice/expPress/expPressList.jsp",
+    "enabled": true
   }
 ]
