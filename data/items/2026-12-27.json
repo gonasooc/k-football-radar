@@ -39,8 +39,8 @@
       ],
       "earliestPublishedAt": 1798414920000,
       "latestPublishedAt": 1798414920000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -119,8 +119,8 @@
       ],
       "earliestPublishedAt": 1798409760000,
       "latestPublishedAt": 1798409760000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -177,8 +177,8 @@
       ],
       "earliestPublishedAt": 1798408920000,
       "latestPublishedAt": 1798408920000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -220,8 +220,8 @@
       ],
       "earliestPublishedAt": 1798408860000,
       "latestPublishedAt": 1798408860000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -276,8 +276,8 @@
       ],
       "earliestPublishedAt": 1798404660000,
       "latestPublishedAt": 1798404660000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -319,8 +319,8 @@
       ],
       "earliestPublishedAt": 1798401600000,
       "latestPublishedAt": 1798401600000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -505,7 +505,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102902"
+      ],
+      "stories": [
+        "news|news|한국 축구 청천벽력 같았던 소식인데…시메오네는 안도의 한숨, 스페인...|fourfourtwo.co.kr|2026-12-27T13:37:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|한국 축구 청천벽력 같았던 소식인데…시메오네는 안도의 한숨, 스페인...|fourfourtwo.co.kr"
+      ],
+      "earliestPublishedAt": 1798378620000,
+      "latestPublishedAt": 1798378620000,
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
+    }
   },
   {
     "id": "item_3644be7d87fed434",
@@ -644,8 +660,8 @@
       ],
       "earliestPublishedAt": 1798359360000,
       "latestPublishedAt": 1798359360000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -780,8 +796,8 @@
       ],
       "earliestPublishedAt": 1798344120000,
       "latestPublishedAt": 1798344120000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -810,7 +826,23 @@
     "isOfficial": false,
     "relevanceScore": 4,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CMPT_CD=P0010&CNTN_CD=A0003297641"
+      ],
+      "stories": [
+        "news|news|라이벌은 새 감독과 출발하는데... 울산은 아직도 빈자리|ohmynews.com|2026-12-27T03:21:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|라이벌은 새 감독과 출발하는데... 울산은 아직도 빈자리|ohmynews.com"
+      ],
+      "earliestPublishedAt": 1798341660000,
+      "latestPublishedAt": 1798341660000,
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
+    }
   },
   {
     "id": "item_64c95bda317dc2cd",
@@ -855,8 +887,8 @@
       ],
       "earliestPublishedAt": 1798337400000,
       "latestPublishedAt": 1798337400000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   }
 ]

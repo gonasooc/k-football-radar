@@ -88,8 +88,8 @@
       ],
       "earliestPublishedAt": 1797353940000,
       "latestPublishedAt": 1797353940000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -113,7 +113,23 @@
     "relevanceScore": 50,
     "labels": [
       "공식 출처"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://media.kfa.or.kr/bbs/bbs.php?act=bbs_view&con=c544b41cf83546326c0459a00a969f40&idx=5203"
+      ],
+      "stories": [
+        "official|official|[보도자료] 대한축구협회, 2026 심판 컨퍼런스서 심판 정책 이행 결과 공개|kfa 미디어채널|2026-12-15T15:00:00.000Z"
+      ],
+      "nearKeys": [
+        "official|official|[보도자료] 대한축구협회, 2026 심판 컨퍼런스서 심판 정책 이행 결과 공개|kfa 미디어채널"
+      ],
+      "earliestPublishedAt": 1797346800000,
+      "latestPublishedAt": 1797346800000,
+      "representativeCollectedAt": 1798552748260,
+      "latestCollectedAt": 1798552748260
+    }
   },
   {
     "id": "item_da86c786d5872762",
@@ -273,8 +289,8 @@
       ],
       "earliestPublishedAt": 1797324600000,
       "latestPublishedAt": 1797324600000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -364,8 +380,8 @@
       ],
       "earliestPublishedAt": 1797304380000,
       "latestPublishedAt": 1797304380000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   },
   {
@@ -525,8 +541,8 @@
       ],
       "earliestPublishedAt": 1797296400000,
       "latestPublishedAt": 1797296400000,
-      "representativeCollectedAt": 1798526615944,
-      "latestCollectedAt": 1798526615944
+      "representativeCollectedAt": 1798552746748,
+      "latestCollectedAt": 1798552746748
     }
   }
 ]
