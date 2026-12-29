@@ -58,6 +58,7 @@
       "감독 선임",
       "감독",
       "선임",
+      "국회 청문회",
       "정몽규",
       "청문회"
     ],
@@ -78,14 +79,15 @@
       "축구협회장"
     ],
     "issueTags": [
-      "coach-appointment"
+      "coach-appointment",
+      "public-oversight"
     ],
     "personTags": [
       "person_chung_mong_gyu"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 15,
+    "relevanceScore": 19,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -108,32 +110,10 @@
     }
   },
   {
-    "id": "item_b0f9db75b032589c",
-    "type": "news",
-    "title": "‘가능한 사랑’, 아카데미 예비후보…韓영화 7년 만에 노미네이트 도전",
-    "summary": "이후 봉준호 감독 의 ‘기생충’이 2020년 최종 후보 에 올라 작품상과 국제장편영화상을 수상했다. 박찬욱 감독 의 ‘헤어질 결심’과 2025년 출품작도 예비 후보 에 이름을 올린 바 있다. 아카데미 최종 후보 는 2027년 1월...",
-    "url": "https://www.segye.com/newsView/20261216505573?OutUrl=naver",
-    "originalUrl": "https://www.segye.com/newsView/20261216505573?OutUrl=naver",
-    "publisher": "segye.com",
-    "publishedAt": "2026-12-16T21:02:00.000Z",
-    "collectedAt": "2026-12-16T21:56:29.559Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "감독 후보"
-    ],
-    "issueTags": [],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 0,
-    "relevanceTier": "secondary",
-    "labels": []
-  },
-  {
     "id": "item_df3e6fb92da78db6",
     "type": "news",
     "title": "[사커피플] AG 금메달에도 마냥 웃지 못했던 이민성 감독이 돌아본 다사...",
-    "summary": "이 감독은 “ 정몽규 전 대한축구협회 장이 오래 전부터 선수들이 병역특례와 관련한 발언에 신중하도록 지도할 것을 당부했다. 나 역시 선수들에게 여러 번 강조했다”며 “정당한 노력도 함께 묻힌 것 같아 더욱...",
+    "summary": "이 감독은 “정몽규 전 대한축구협회장이 오래 전부터 선수들이 병역특례와 관련한 발언에 신중하도록 지도할 것을 당부했다. 나 역시 선수들에게 여러 번 강조했다”며 “정당한 노력도 함께 묻힌 것 같아 더욱...",
     "url": "https://sports.donga.com/sports/article/all/20261216/135214226/1",
     "originalUrl": "https://sports.donga.com/sports/article/all/20261216/135214226/1",
     "publisher": "sports.donga.com",
@@ -141,6 +121,8 @@
     "collectedAt": "2026-12-17T02:49:56.274Z",
     "matchedKeywords": [
       "대한축구협회",
+      "축구협회장",
+      "대한축구협회장",
       "정몽규"
     ],
     "discoveryQueries": [
@@ -150,13 +132,15 @@
       "대한축구협회장",
       "축구협회장"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "election"
+    ],
     "personTags": [
       "person_chung_mong_gyu"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 9,
+    "relevanceScore": 13,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -174,22 +158,22 @@
       ],
       "earliestPublishedAt": 1797454860000,
       "latestPublishedAt": 1797454860000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_fb36d0e5cca36cb0",
     "type": "news",
     "title": "'임시 사령탑 꼬리표 뗀' 대표팀 모레노 감독 입국…18일 취임 기자회견...",
-    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 마침내 모레노 감독을 공식 사령탑으로...",
+    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한축구협회 전력강화위원회(위원장 현영민·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 마침내 모레노 감독을 공식 사령탑으로...",
     "url": "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378431",
     "originalUrl": "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378431",
     "publisher": "thesportstimes.co.kr",
     "publishedAt": "2026-12-16T20:45:00.000Z",
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "전력강화위원회",
       "감독",
       "전력강화위원",
@@ -226,22 +210,22 @@
       ],
       "earliestPublishedAt": 1797453900000,
       "latestPublishedAt": 1797453900000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_dbe7cdc1ee3028ac",
     "type": "news",
     "title": "'이제는 정식 감독' 모레노, 한국 돌아왔다...국내 거처 마련→김민재·...",
-    "summary": "대한 축구협회 (KFA)는 현영민 위원장이 이끄는 국가대표전력강화위원회의 평가와 이사회를 거쳐 지난 2일 모레노 감독에게 정식으로 대표팀 지휘봉을 맡겼다. 계약 기간은 오는 2027년 12월 열리는 아시아 축구 연맹(AFC)...",
+    "summary": "대한축구협회(KFA)는 현영민 위원장이 이끄는 국가대표전력강화위원회의 평가와 이사회를 거쳐 지난 2일 모레노 감독에게 정식으로 대표팀 지휘봉을 맡겼다. 계약 기간은 오는 2027년 12월 열리는 아시아축구연맹(AFC)...",
     "url": "http://www.osen.co.kr/article/G1112924142",
     "originalUrl": "http://www.osen.co.kr/article/G1112924142",
     "publisher": "osen.co.kr",
     "publishedAt": "2026-12-16T19:55:00.000Z",
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "KFA",
       "이사회",
       "현영민",
@@ -280,8 +264,8 @@
       ],
       "earliestPublishedAt": 1797450900000,
       "latestPublishedAt": 1797450900000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -315,7 +299,7 @@
     "id": "item_1817b81d791f2f24",
     "type": "news",
     "title": "\"내 아이에게 심판을 권하겠습니까?\"...한국 축구 심판의 자화상 [이영규...",
-    "summary": "특히 문진희 전 심판위원장을 둘러싼 축구협회장 부정 선거 운동 의혹과 심판 배정의 공정성 논란, 국회... 이날 대한축구협회 이용수 회장직무대행과 최수진 심판위원회 부위원장도 인사말을 통해 2026년이 심판들에게...",
+    "summary": "특히 문진희 전 심판위원장을 둘러싼 축구협회장 부정 선거운동 의혹과 심판 배정의 공정성 논란, 국회... 이날 대한축구협회 이용수 회장직무대행과 최수진 심판위원회 부위원장도 인사말을 통해 2026년이 심판들에게...",
     "url": "https://news.tf.co.kr/read/soccer/2402069.htm",
     "originalUrl": "https://news.tf.co.kr/read/soccer/2402069.htm",
     "publisher": "news.tf.co.kr",
@@ -355,8 +339,8 @@
       ],
       "earliestPublishedAt": 1797433260000,
       "latestPublishedAt": 1797433260000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -370,16 +354,22 @@
     "publishedAt": "2026-12-16T15:01:00.000Z",
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
-      "축구협회"
+      "축구협회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 이사회"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 3,
+    "relevanceScore": 7,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -403,15 +393,16 @@
     "id": "item_d455c7a253d9a1c7",
     "type": "news",
     "title": "‘야생마’ 김주성의 정년퇴직, 한국축구의 새 이정표 [박순규의 창]",
-    "summary": "15일 천안 코리아풋볼파크에서 열린 대한축구협회 정년퇴직 기념식에서 그가 마지막으로 고마움을 전한... 축구 의 뿌리를 기준으로 보면 더 깊이 들어간 길이다. 지금 협회 는 이런 사람이 절실하다. 지난 7월 정몽규 전...",
+    "summary": "박지성은 K-축구 혁신위원회 공동위원장으로, 이영표는 강원FC 대표이사와 협회 부회장을 거쳐 혁신위원으로 한국축구의 개혁에 힘을 보탰다. 반가운 일이다. 하지만 위원회는 방향을 정하고 흩어지고, 그 방향을 매일의...",
     "url": "https://news.tf.co.kr/read/soccer/2401858.htm",
     "originalUrl": "https://news.tf.co.kr/read/soccer/2401858.htm",
     "publisher": "news.tf.co.kr",
     "publishedAt": "2026-12-16T15:01:00.000Z",
     "collectedAt": "2026-12-16T21:56:29.559Z",
     "matchedKeywords": [
-      "대한축구협회",
-      "정몽규"
+      "혁신위원회",
+      "축구 혁신",
+      "박지성"
     ],
     "discoveryQueries": [
       "\"박지성\" 대한축구협회",
@@ -429,13 +420,15 @@
       "축구협회 회장 선거",
       "K-축구혁신위원회"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "innovation-committee"
+    ],
     "personTags": [
-      "person_chung_mong_gyu"
+      "person_park_ji_sung"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 9,
+    "relevanceScore": 7,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -453,8 +446,8 @@
       ],
       "earliestPublishedAt": 1797433260000,
       "latestPublishedAt": 1797433260000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -632,16 +625,22 @@
     "publishedAt": "2026-12-16T13:15:00.000Z",
     "collectedAt": "2026-12-17T02:49:56.274Z",
     "matchedKeywords": [
-      "축구협회"
+      "축구협회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 이사회"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 3,
+    "relevanceScore": 7,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -665,7 +664,7 @@
     "id": "item_880ca369b0d7847c",
     "type": "news",
     "title": "K리그 오심 줄었지만, 심판 신뢰도는 바닥…前 심판부위원장은 부정 청...",
-    "summary": "[A 전 심판 부위원장/음성변조 : \"회장 선거 에서 또 ( 정몽규 ) 회장이 다시 당선되고 하면 우리 체제가 그대로 유지될 수 있지 않을까 하는 그런 마음에서 제 자의적으로 한 얘기죠.\"] 설상가상으로 협회 등록 심판 수도...",
+    "summary": "[A 전 심판 부위원장/음성변조 : \"회장 선거에서 또 (정몽규) 회장이 다시 당선되고 하면 우리 체제가 그대로 유지될 수 있지 않을까 하는 그런 마음에서 제 자의적으로 한 얘기죠.\"] 설상가상으로 협회 등록 심판 수도...",
     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741516&ref=A",
     "originalUrl": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741516&ref=A",
     "publisher": "news.kbs.co.kr",
@@ -713,15 +712,15 @@
       ],
       "earliestPublishedAt": 1797425460000,
       "latestPublishedAt": 1797479640000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_7b4f9bbca473df93",
     "type": "news",
     "title": "'정식 감독'된 모레노 감독 입국, 축구 대표팀 사령탑 행보 시작",
-    "summary": "대한축구협회 제공 | 서울=한스경제 김근현 기자 | 임시 사령탑 꼬리표를 떼고 정식 지휘봉을 잡은... 앞서 2026 북중미 월드컵 32강 탈락 이후 홍명보 전 감독의 후임으로 지난 9월 임시 사령탑에 오른 모레노 감독은 약...",
+    "summary": "대한축구협회 제공 | 서울=한스경제 김근현 기자 | 임시 사령탑 꼬리표를 떼고 정식 지휘봉을 잡은... 출범할 협회 집행부가 판단할 전망이다. 정식 출범한 모레노호는 내년 3월(2경기), 6월(2경기), 9~10월(4경기), 11월...",
     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895139",
     "originalUrl": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895139",
     "publisher": "hansbiz.co.kr",
@@ -729,10 +728,7 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "대한축구협회",
-      "감독",
-      "사령탑",
-      "후임",
-      "홍명보"
+      "집행부"
     ],
     "discoveryQueries": [
       "\"홍명보\" 대한축구협회",
@@ -744,18 +740,14 @@
       "축구협회장"
     ],
     "issueTags": [
-      "coach-appointment"
+      "kfa-executives"
     ],
-    "personTags": [
-      "person_hong_myung_bo"
-    ],
+    "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 13,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": [
-      "인물 언급"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -769,22 +761,22 @@
       ],
       "earliestPublishedAt": 1797425160000,
       "latestPublishedAt": 1797425160000,
-      "representativeCollectedAt": 1798221391218,
-      "latestCollectedAt": 1798221391218
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_48c4ef979431032c",
     "type": "news",
     "title": "‘정식 사령탑’ 모레노 감독 입국…18일 대표팀 운영 구상 공개",
-    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 마침내 모레노 감독을 공식 사령탑으로...",
+    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한축구협회 전력강화위원회(위원장 현영민·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 마침내 모레노 감독을 공식 사령탑으로...",
     "url": "https://biz.heraldcorp.com/article/10971900?ref=naver",
     "originalUrl": "https://biz.heraldcorp.com/article/10971900?ref=naver",
     "publisher": "biz.heraldcorp.com",
     "publishedAt": "2026-12-16T12:30:00.000Z",
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "전력강화위원회",
       "감독",
       "전력강화위원",
@@ -821,8 +813,8 @@
       ],
       "earliestPublishedAt": 1797424200000,
       "latestPublishedAt": 1797424200000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -878,19 +870,20 @@
     "id": "item_246c138078f5a8fa",
     "type": "news",
     "title": "'정식 사령탑' 모레노 감독 입국...18일 기자회견서 '아시안컵 우승' 청...",
-    "summary": "카타르전 이후 스페인으로 복귀했던 모레노 감독은 대한 축구협회 국가대표전력강화위원회(위원장 현영민 )의 평가와 이사회를 거쳐 지난 2일 정식 계약을 체결했다. 계약 기간은 내년 12월 열리는 아시아 축구 연맹(AFC)...",
+    "summary": "카타르전 이후 스페인으로 복귀했던 모레노 감독은 대한축구협회 국가대표전력강화위원회(위원장 현영민)의 평가와 이사회를 거쳐 지난 2일 정식 계약을 체결했다. 계약 기간은 내년 12월 열리는 아시아축구연맹(AFC)...",
     "url": "https://www.g-enews.com/view.php?ud=20261216202509815031a5c2dd38_1",
     "originalUrl": "https://www.g-enews.com/view.php?ud=20261216202509815031a5c2dd38_1",
     "publisher": "g-enews.com",
     "publishedAt": "2026-12-16T11:32:00.000Z",
     "collectedAt": "2026-12-16T21:56:29.559Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "이사회",
       "전력강화위원회",
       "감독",
       "전력강화위원",
       "복귀",
+      "계약",
       "현영민"
     ],
     "discoveryQueries": [
@@ -930,8 +923,8 @@
       ],
       "earliestPublishedAt": 1797420720000,
       "latestPublishedAt": 1797420720000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1001,14 +994,14 @@
     "id": "item_69dabb6c20043906",
     "type": "news",
     "title": "임시 꼬리표 뗀 모레노 감독 입국, 18일 취임 기자회견",
-    "summary": "당초 내년 1월로 예정된 아시안컵이 연기되면서 모레노 감독의 거취는 불투명했지만 대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 평가작업 끝에 지난 2일 모레노 감독에게 대표팀 지휘봉을 2027년...",
+    "summary": "당초 내년 1월로 예정된 아시안컵이 연기되면서 모레노 감독의 거취는 불투명했지만 대한축구협회 전력강화위원회(위원장 현영민·이하 전강위)는 평가작업 끝에 지난 2일 모레노 감독에게 대표팀 지휘봉을 2027년...",
     "url": "https://www.dailian.co.kr/news/view/1728301/?sc=Naver",
     "originalUrl": "https://www.dailian.co.kr/news/view/1728301/?sc=Naver",
     "publisher": "dailian.co.kr",
     "publishedAt": "2026-12-16T10:33:00.000Z",
     "collectedAt": "2026-12-17T16:56:54.504Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "현영민"
     ],
     "discoveryQueries": [
@@ -1039,22 +1032,22 @@
       ],
       "earliestPublishedAt": 1797417180000,
       "latestPublishedAt": 1797417180000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_4c9ac4a974e41753",
     "type": "news",
     "title": "[축구] 모레노 한국 대표팀 사령탑 입국… 18일 취임 기자회견 준비",
-    "summary": "모레노 감독은 카타르전을 마치고 스페인으로 돌아갔고, 대한 축구협회 전력강화위원회(위원장 현영민 )는 곧바로 평가 작업에 들어갔다. 전강위의 결정에 따라 축구협회 는 지난 2일 2027년 아시안컵까지 대표팀...",
+    "summary": "모레노 감독은 카타르전을 마치고 스페인으로 돌아갔고, 대한축구협회 전력강화위원회(위원장 현영민)는 곧바로 평가 작업에 들어갔다. 전강위의 결정에 따라 축구협회는 지난 2일 2027년 아시안컵까지 대표팀...",
     "url": "https://www.newscj.com/news/articleView.html?idxno=3458151",
     "originalUrl": "https://www.newscj.com/news/articleView.html?idxno=3458151",
     "publisher": "newscj.com",
     "publishedAt": "2026-12-16T10:06:00.000Z",
     "collectedAt": "2026-12-17T16:56:54.504Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "현영민"
     ],
     "discoveryQueries": [
@@ -1085,22 +1078,25 @@
       ],
       "earliestPublishedAt": 1797415560000,
       "latestPublishedAt": 1797415560000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_4a8b93b1116fbcb5",
     "type": "news",
     "title": "[if.column] '임시' 꼬리표 뗀 모레노 감독, 이제는 4-4-2 '고집'도 끝낼...",
-    "summary": "최근 차기 대한 축구협회 장 선거와 새 집행부 구성이 지연되는 등 혼란스러운 상황에서 또다시 새로운 감독을 구하는 것은 쉽지 않은 일이다. 또한 모레노 감독이 임시 감독으로 치른 6경기의 성적(3승 1무 2패)도 마냥...",
+    "summary": "최근 차기 대한축구협회장 선거와 새 집행부 구성이 지연되는 등 혼란스러운 상황에서 또다시 새로운 감독을 구하는 것은 쉽지 않은 일이다. 또한 모레노 감독이 임시 감독으로 치른 6경기의 성적(3승 1무 2패)도 마냥...",
     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102380",
     "originalUrl": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102380",
     "publisher": "fourfourtwo.co.kr",
     "publishedAt": "2026-12-16T09:36:00.000Z",
     "collectedAt": "2026-12-16T12:53:39.900Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
+      "축구협회장",
+      "회장 선거",
+      "대한축구협회장",
       "집행부",
       "감독",
       "차기"
@@ -1116,13 +1112,14 @@
       "축구협회장"
     ],
     "issueTags": [
+      "election",
       "kfa-executives",
       "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 14,
+    "relevanceScore": 18,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1138,8 +1135,8 @@
       ],
       "earliestPublishedAt": 1797413760000,
       "latestPublishedAt": 1797413760000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1338,61 +1335,6 @@
     }
   },
   {
-    "id": "item_373bb0988f9b8e54",
-    "type": "news",
-    "title": "인천 군·구체육회장 선거 시작부터 ‘잡음’…선거인단 구성 놓고 갈등",
-    "summary": "그러나 축구협회 는 영종구체육회 승인을 받은 자체 정관 상 이사는 임원에 해당하지 않는 데다 선거인 후보자를 재추천할 기회마저 주지 않았다며 반발하고 있다. 특히 축구협회 는 행정체제 개편 이전인 중구체육회장...",
-    "url": "https://www.kyeonggi.com/article/20261216580510",
-    "originalUrl": "https://www.kyeonggi.com/article/20261216580510",
-    "publisher": "kyeonggi.com",
-    "publishedAt": "2026-12-16T08:20:00.000Z",
-    "collectedAt": "2026-12-16T12:53:39.900Z",
-    "matchedKeywords": [
-      "회장 선거",
-      "선거인단",
-      "선거인",
-      "축구협회",
-      "정관"
-    ],
-    "discoveryQueries": [
-      "축구협회 대의원",
-      "축구협회 선거인",
-      "축구협회 선거인단",
-      "축구협회 임원",
-      "축구협회 정관",
-      "축구협회 회장 선거"
-    ],
-    "issueTags": [
-      "election",
-      "electoral-college",
-      "statute-revision"
-    ],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 38,
-    "relevanceTier": "secondary",
-    "labels": [
-      "선거 키워드 포함"
-    ],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.kyeonggi.com/article/20261216580510"
-      ],
-      "stories": [
-        "news|news|인천 군·구체육회장 선거 시작부터 ‘잡음’…선거인단 구성 놓고 갈등|kyeonggi.com|2026-12-16T08:20:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|인천 군·구체육회장 선거 시작부터 ‘잡음’…선거인단 구성 놓고 갈등|kyeonggi.com"
-      ],
-      "earliestPublishedAt": 1797409200000,
-      "latestPublishedAt": 1797409200000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
-    }
-  },
-  {
     "id": "item_734c32f21806ae63",
     "type": "news",
     "title": "'정규직 전환' 모레노 감독, 韓 입국…18일 기자회견 앞으로 계획 밝혀",
@@ -1493,14 +1435,14 @@
     "id": "item_05a2ace1233130d5",
     "type": "news",
     "title": "정식 사령탑 된 모레노 감독 입국…18일 취임 기자회견",
-    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 모레노 감독을 공식 사령탑으로 영입하기로...",
+    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한축구협회 전력강화위원회(위원장 현영민·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 모레노 감독을 공식 사령탑으로 영입하기로...",
     "url": "https://www.kyeonggi.com/article/20261216580484",
     "originalUrl": "https://www.kyeonggi.com/article/20261216580484",
     "publisher": "kyeonggi.com",
     "publishedAt": "2026-12-16T07:43:00.000Z",
     "collectedAt": "2026-12-17T10:34:57.222Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "전력강화위원회",
       "감독",
       "전력강화위원",
@@ -1537,8 +1479,8 @@
       ],
       "earliestPublishedAt": 1797406980000,
       "latestPublishedAt": 1797406980000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1589,14 +1531,14 @@
     "id": "item_8ff3608a1d068483",
     "type": "news",
     "title": "‘임시 감독’ 꼬리표 뗀 모레노 입국, 한국 축구 정식 사령탑 행보 시...",
-    "summary": "카타르전 직후 스페인으로 돌아간 모레노 감독은 대한 축구협회 전력강화위원회(위원장 현영민 )의 강도 높은 검증을 거쳤다. 다각도의 평가 끝에 전강위는 모레노 감독을 정식 사령탑 적임자로 낙점했고, 협회 는 2일...",
+    "summary": "카타르전 직후 스페인으로 돌아간 모레노 감독은 대한축구협회 전력강화위원회(위원장 현영민)의 강도 높은 검증을 거쳤다. 다각도의 평가 끝에 전강위는 모레노 감독을 정식 사령탑 적임자로 낙점했고, 협회는 2일...",
     "url": "https://www.sedaily.com/article/20127504?ref=naver",
     "originalUrl": "https://www.sedaily.com/article/20127504?ref=naver",
     "publisher": "sedaily.com",
     "publishedAt": "2026-12-16T07:41:00.000Z",
     "collectedAt": "2026-12-16T12:53:39.900Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "현영민"
     ],
     "discoveryQueries": [
@@ -1629,22 +1571,22 @@
       ],
       "earliestPublishedAt": 1797406860000,
       "latestPublishedAt": 1797406860000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_ff8ab2581044c630",
     "type": "news",
     "title": "모레노 감독 입국…한국 축구대표팀 정식 사령탑 행보 시작",
-    "summary": "카타르와의 평가전을 마친 뒤 스페인으로 돌아간 모레노 감독은 대한 축구협회 전력강화위원회(위원장 현영민 )의 평가를 거쳐 정식 사령탑으로 낙점됐다. 축구협회 는 지난 2일 모레노 감독에게 대표팀 지휘봉을...",
+    "summary": "카타르와의 평가전을 마친 뒤 스페인으로 돌아간 모레노 감독은 대한축구협회 전력강화위원회(위원장 현영민)의 평가를 거쳐 정식 사령탑으로 낙점됐다. 축구협회는 지난 2일 모레노 감독에게 대표팀 지휘봉을...",
     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094301",
     "originalUrl": "https://www.jnilbo.com/news/articleView.html?idxno=90000094301",
     "publisher": "jnilbo.com",
     "publishedAt": "2026-12-16T07:20:00.000Z",
     "collectedAt": "2026-12-16T12:53:39.900Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "현영민"
     ],
     "discoveryQueries": [
@@ -1679,22 +1621,22 @@
       ],
       "earliestPublishedAt": 1797405600000,
       "latestPublishedAt": 1797405600000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_8d8dd79578b05ae6",
     "type": "news",
     "title": "'한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비",
-    "summary": "모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 평가를 거쳐 모레노 감독을 정식 감독으로 영입하기로 결정했습니다. 임기는 2027년...",
+    "summary": "모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한축구협회 전력강화위원회(위원장 현영민·이하 전강위)는 평가를 거쳐 모레노 감독을 정식 감독으로 영입하기로 결정했습니다. 임기는 2027년...",
     "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008896180&plink=ORI",
     "originalUrl": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008896180&plink=ORI",
     "publisher": "news.sbs.co.kr",
     "publishedAt": "2026-12-16T07:19:00.000Z",
     "collectedAt": "2026-12-16T12:53:39.900Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "전력강화위원회",
       "감독",
       "전력강화위원",
@@ -1733,8 +1675,8 @@
       ],
       "earliestPublishedAt": 1797405540000,
       "latestPublishedAt": 1797405540000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1833,14 +1775,14 @@
     "id": "item_f79c91ad9e2414b7",
     "type": "news",
     "title": "'정식 사령탑' 모레노 감독 입국…18일 천안서 한국 축구대표팀 취임 기...",
-    "summary": "카타르와의 평가전을 끝으로 스페인으로 돌아간 모레노 감독에 대해, 대한 축구협회 전력강화위원회(위원장 현영민 )는 곧바로 평가 작업에 들어갔다. 전력강화위원회는 논의를 거쳐 모레노 감독을 정식 사령탑으로...",
+    "summary": "카타르와의 평가전을 끝으로 스페인으로 돌아간 모레노 감독에 대해, 대한축구협회 전력강화위원회(위원장 현영민)는 곧바로 평가 작업에 들어갔다. 전력강화위원회는 논의를 거쳐 모레노 감독을 정식 사령탑으로...",
     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302262",
     "originalUrl": "https://www.topstarnews.net/news/articleView.html?idxno=16302262",
     "publisher": "topstarnews.net",
     "publishedAt": "2026-12-16T07:12:00.000Z",
     "collectedAt": "2026-12-16T12:53:39.900Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "현영민"
     ],
     "discoveryQueries": [
@@ -1875,22 +1817,22 @@
       ],
       "earliestPublishedAt": 1797405120000,
       "latestPublishedAt": 1797405120000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_679e344188b48155",
     "type": "news",
     "title": "'한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비",
-    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한 축구협회 전력강화위원회(위원장 현영민 ·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 마침내 모레노 감독을 공식 사령탑으로...",
+    "summary": "결국 모레노 감독은 카타르와 평가전을 마치고 스페인으로 복귀했고, 대한축구협회 전력강화위원회(위원장 현영민·이하 전강위)는 곧바로 평가작업에 들어갔다. 전강위는 마침내 모레노 감독을 공식 사령탑으로...",
     "url": "https://www.yna.co.kr/view/AKR20261216145100007?input=1195m",
     "originalUrl": "https://www.yna.co.kr/view/AKR20261216145100007?input=1195m",
     "publisher": "yna.co.kr",
     "publishedAt": "2026-12-16T07:02:00.000Z",
     "collectedAt": "2026-12-16T12:53:39.900Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "전력강화위원회",
       "감독",
       "전력강화위원",
@@ -1929,8 +1871,8 @@
       ],
       "earliestPublishedAt": 1797404520000,
       "latestPublishedAt": 1797404520000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1984,7 +1926,7 @@
     "id": "item_21657584ae607b51",
     "type": "news",
     "title": "'임시 꼬리표' 뗀 모레노 감독 오늘 입국…18일 기자회견",
-    "summary": "2026 북중미 월드컵 32강 진출 실패 후 홍명보 감독이 물러난 뒤 지난 9월 임시 사령탑으로 부임한 모레노... 연내 무산된 대한축구협회 차기 회장 선거 도 사실상 내년 3분기로 미뤄지면서 모레노 감독의 두 번째 계약...",
+    "summary": "2026 북중미 월드컵 32강 진출 실패 후 홍명보 감독이 물러난 뒤 지난 9월 임시 사령탑으로 부임한 모레노... 연내 무산된 대한축구협회 차기 회장 선거도 사실상 내년 3분기로 미뤄지면서 모레노 감독의 두 번째 계약...",
     "url": "https://www.newsis.com/view/NISX20261216_0003910987",
     "originalUrl": "https://www.newsis.com/view/NISX20261216_0003910987",
     "publisher": "newsis.com",
@@ -1997,6 +1939,7 @@
       "사령탑",
       "차기",
       "부임",
+      "계약",
       "홍명보"
     ],
     "discoveryQueries": [
@@ -2034,8 +1977,8 @@
       ],
       "earliestPublishedAt": 1797388020000,
       "latestPublishedAt": 1797388020000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   }
 ]

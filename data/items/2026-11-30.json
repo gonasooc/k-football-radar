@@ -130,66 +130,6 @@
     }
   },
   {
-    "id": "item_21607c6964b135ab",
-    "type": "news",
-    "title": "경기도체육회장 선거, 640명 선거인명부 관리·감독 '쟁점'",
-    "summary": "위탁선거법은 후보자가 선거인명부 사본을 신청할 수 있도록 하면서 그 기준과 방법을 해당 법령이나 정관 ... 현재 경기도체육회장 선거에는 이내응 화성특례시 전국체전 시민추진단장, 이석재 경기도 축구협회 장, 정창훈...",
-    "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904962",
-    "originalUrl": "https://www.newsworks.co.kr/news/articleView.html?idxno=904962",
-    "publisher": "newsworks.co.kr",
-    "publishedAt": "2026-11-30T09:12:00.000Z",
-    "collectedAt": "2026-11-30T14:29:07.454Z",
-    "matchedKeywords": [
-      "회장 선거",
-      "선거인",
-      "정관",
-      "이석재"
-    ],
-    "discoveryQueries": [
-      "감독 후보",
-      "대한축구협회",
-      "대한축구협회장",
-      "축구협회 감독 후보",
-      "축구협회 선거인",
-      "축구협회 선거인단",
-      "축구협회 정관",
-      "축구협회 회장 선거",
-      "축구협회 후보 등록",
-      "축구협회장"
-    ],
-    "issueTags": [
-      "election",
-      "electoral-college",
-      "statute-revision"
-    ],
-    "personTags": [
-      "person_lee_seok_jae"
-    ],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 37,
-    "relevanceTier": "secondary",
-    "labels": [
-      "인물 언급"
-    ],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.newsworks.co.kr/news/articleView.html?idxno=904962"
-      ],
-      "stories": [
-        "news|news|경기도체육회장 선거, 640명 선거인명부 관리·감독 '쟁점'|newsworks.co.kr|2026-11-30T09:12:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|경기도체육회장 선거, 640명 선거인명부 관리·감독 '쟁점'|newsworks.co.kr"
-      ],
-      "earliestPublishedAt": 1796029920000,
-      "latestPublishedAt": 1796029920000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
-    }
-  },
-  {
     "id": "youtube_pHzT4sHBC0A",
     "type": "youtube",
     "title": "정몽규 회장 말 바꾸기 차단하고 자격 정지·4연임 불가 직격한 강유정!",
@@ -472,7 +412,7 @@
     "id": "item_2613ebf5d7cd9175",
     "type": "news",
     "title": "[일문일답] 김재원 \"축구계 비위·책임 규명할 독립 특별조사기구 필요...",
-    "summary": "김재원 조국혁신당 국회의원 대한축구협회 와 전국 18개 시·도민구단에 대한 감사원 감사가 진행 중인 가운데... ▲ 2017년 FIFA U-20 월드컵을 치르고 남은 약 51억 5000만 원은 유소년 축구 발전을 목적으로 이전된 재원이다....",
+    "summary": "김재원 조국혁신당 국회의원 대한축구협회와 전국 18개 시·도민구단에 대한 감사원 감사가 진행 중인 가운데... ▲ 2017년 FIFA U-20 월드컵을 치르고 남은 약 51억 5000만 원은 유소년 축구 발전을 목적으로 이전된 재원이다....",
     "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525699",
     "originalUrl": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525699",
     "publisher": "ilyoseoul.co.kr",
@@ -480,6 +420,7 @@
     "collectedAt": "2026-11-30T02:57:34.717Z",
     "matchedKeywords": [
       "대한축구협회",
+      "감사원",
       "감사"
     ],
     "discoveryQueries": [
@@ -487,6 +428,7 @@
       "\"정몽규\" 대한축구협회",
       "\"정몽규\" 선거",
       "\"정몽규\" 축구협회",
+      "감사원 축구협회",
       "대표팀 감독",
       "대표팀 감독 선임",
       "대한축구협회",
@@ -497,6 +439,7 @@
       "축구 혁신",
       "축구협회 감독 선임",
       "축구협회 감사",
+      "축구협회 국정감사",
       "축구협회 규정 개정",
       "축구협회 문체부 감사",
       "축구협회 문화체육관광부 감사",
@@ -508,7 +451,7 @@
       "K-축구혁신위원회"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [],
     "sourceType": "news",
@@ -531,8 +474,8 @@
       ],
       "earliestPublishedAt": 1796001960000,
       "latestPublishedAt": 1796001960000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -593,7 +536,7 @@
     "id": "item_8579aef092d44bec",
     "type": "news",
     "title": "김재원 \"축구계 독립 특별조사기구 필요\"…지자체장 구단주 겸직 금지 ...",
-    "summary": "김재원 조국혁신당 국회의원 대한축구협회와 전국 18개 시·도민 프로축구단에 대한 감사 원의 감사 가 진행... 김 의원은 유소년 축구 발전을 위해 사용돼야 할 재원이 정몽규 회장의 역점사업에 동원된 것은 아닌지 의혹을...",
+    "summary": "김재원 조국혁신당 국회의원 대한축구협회와 전국 18개 시·도민 프로축구단에 대한 감사원의 감사가 진행 중인 가운데 김재원 조국혁신당 의원이 축구계 전반의 문제를 조사하고 책임 소재를 규명할 독립적인...",
     "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525694",
     "originalUrl": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525694",
     "publisher": "ilyoseoul.co.kr",
@@ -601,14 +544,15 @@
     "collectedAt": "2026-11-30T02:57:34.717Z",
     "matchedKeywords": [
       "대한축구협회",
-      "감사",
-      "정몽규"
+      "감사원",
+      "감사"
     ],
     "discoveryQueries": [
       "\"정몽규\" 감사",
       "\"정몽규\" 대한축구협회",
       "\"정몽규\" 선거",
       "\"정몽규\" 축구협회",
+      "감사원 축구협회",
       "대표팀 감독",
       "대표팀 감독 선임",
       "대한축구협회",
@@ -617,6 +561,7 @@
       "전력강화위원회",
       "축구협회 감독 선임",
       "축구협회 감사",
+      "축구협회 국정감사",
       "축구협회 문체부 감사",
       "축구협회 문화체육관광부 감사",
       "축구협회 회장 선거",
@@ -624,17 +569,14 @@
       "한국프로축구연맹 유소년 제도"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
-    "personTags": [
-      "person_chung_mong_gyu"
-    ],
+    "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 15,
+    "relevanceScore": 12,
     "relevanceTier": "secondary",
     "labels": [
-      "인물 언급",
       "감사 키워드 포함"
     ],
     "dedupeState": {
@@ -650,8 +592,8 @@
       ],
       "earliestPublishedAt": 1795998120000,
       "latestPublishedAt": 1795998120000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   }
 ]

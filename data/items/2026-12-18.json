@@ -32,7 +32,7 @@
     "id": "item_48aee482aa189725",
     "type": "news",
     "title": "\"국민들 TV 앞에서 닭살 돋게 하고 싶다\" 韓 정식 사령탑 모레노의 야심...",
-    "summary": "지난 9월 임시 감독 자격 으로 한국 대표팀 지휘봉을 잡은 모레노 감독은 9월부터 11월까지 총 6차례 A매치를 치르면서 3승 1무 2패를 기록했다. 대한축구협회 는 지난 2일 이사회를 통해 모레노 감독과 외국인 코칭스태프 6명의...",
+    "summary": "지난 9월 임시 감독 자격으로 한국 대표팀 지휘봉을 잡은 모레노 감독은 9월부터 11월까지 총 6차례 A매치를 치르면서 3승 1무 2패를 기록했다. 대한축구협회는 지난 2일 이사회를 통해 모레노 감독과 외국인 코칭스태프 6명의...",
     "url": "http://www.osen.co.kr/article/G1112925140",
     "originalUrl": "http://www.osen.co.kr/article/G1112925140",
     "publisher": "osen.co.kr",
@@ -70,8 +70,8 @@
       ],
       "earliestPublishedAt": 1797636600000,
       "latestPublishedAt": 1797636600000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -190,7 +190,8 @@
       "대한 축구협회",
       "이사회",
       "감독",
-      "선임"
+      "선임",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -378,19 +379,23 @@
     "collectedAt": "2026-12-20T13:47:57.627Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 이사회",
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -471,19 +476,22 @@
     "collectedAt": "2026-12-18T19:16:39.660Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -518,7 +526,8 @@
       "감독 선임",
       "대표팀 감독",
       "감독",
-      "선임"
+      "선임",
+      "공개채용"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -602,35 +611,6 @@
       "representativeCollectedAt": 1797750381351,
       "latestCollectedAt": 1797750381351
     }
-  },
-  {
-    "id": "item_6a95a06078798633",
-    "type": "news",
-    "title": "'손·김·이' 황금세대 韓 축구 \"우승 한 번은 했어야\"... 모레노 감독 ...",
-    "summary": "\"한 번은 우승을 경험했어야 하는 세대다.\" 로베르트 모레노(스페인) 한국 축구 대표팀 감독 이 정식 사령탑 부임 후 첫 기자회견에서 직접 한 말이다. 모레노 감독은 18일 오전 11시 충남 천안 코리아풋볼파크에서 열린...",
-    "url": "https://www.starnewskorea.com/sports/2026/12/18/2026121810211884062",
-    "originalUrl": "https://www.starnewskorea.com/sports/2026/12/18/2026121810211884062",
-    "publisher": "starnewskorea.com",
-    "publishedAt": "2026-12-18T08:42:00.000Z",
-    "collectedAt": "2026-12-18T14:25:49.362Z",
-    "matchedKeywords": [
-      "대표팀 감독",
-      "감독",
-      "사령탑",
-      "부임"
-    ],
-    "discoveryQueries": [
-      "대표팀 감독"
-    ],
-    "issueTags": [
-      "coach-appointment"
-    ],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 4,
-    "relevanceTier": "secondary",
-    "labels": []
   },
   {
     "id": "item_44d7db16ff70562a",
@@ -784,7 +764,11 @@
     "collectedAt": "2026-12-18T14:25:49.362Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -792,12 +776,13 @@
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -821,7 +806,7 @@
     "id": "item_d2f38d2790065e8b",
     "type": "news",
     "title": "전남광주 의원 10명, 민주당 '2026 국정감사 우수의원' 선정",
-    "summary": "기준 개편 을 촉구했다. 수산 분야에서는 고수온 피해 양식보험금 신속 지급과 한일어업협정 해결, 전복... 세운4구역 개발 높이 상향 추궁, 트립닷컴 바우처 환불(31억5500만원) 약속 견인, 대한 축구협회 비위 폭로 등...",
+    "summary": "더불어민주당 전남광주 지역구 국회의원 10명이 '2026년도 더불어민주당 국정감사 우수의원'으로 나란히... 세운4구역 개발 높이 상향 추궁, 트립닷컴 바우처 환불(31억5500만원) 약속 견인, 대한축구협회 비위 폭로 등...",
     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095053",
     "originalUrl": "https://www.jnilbo.com/news/articleView.html?idxno=90000095053",
     "publisher": "jnilbo.com",
@@ -829,12 +814,13 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "감사",
-      "대한 축구협회"
+      "대한축구협회"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "전력강화위원회",
       "축구협회 감사",
+      "축구협회 국정감사",
       "축구협회 전무",
       "축구협회 제도 개편"
     ],
@@ -842,7 +828,7 @@
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 11,
+    "relevanceScore": 13,
     "relevanceTier": "secondary",
     "labels": [
       "감사 키워드 포함"
@@ -860,8 +846,8 @@
       ],
       "earliestPublishedAt": 1797576900000,
       "latestPublishedAt": 1797576900000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -878,7 +864,8 @@
       "대한 축구협회",
       "감독",
       "사령탑",
-      "선임"
+      "선임",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -923,7 +910,9 @@
     "collectedAt": "2026-12-18T14:25:49.362Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -931,12 +920,13 @@
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1067,7 +1057,9 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -1078,12 +1070,13 @@
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1285,7 +1278,11 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -1296,12 +1293,13 @@
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1358,18 +1356,23 @@
     "collectedAt": "2026-12-19T02:41:24.856Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1400,18 +1403,22 @@
     "publishedAt": "2026-12-18T04:30:00.000Z",
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
-      "대한 축구협회"
+      "대한 축구협회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
       "대한축구협회",
       "축구협회 감독 선임"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1443,19 +1450,24 @@
     "collectedAt": "2026-12-19T02:41:24.856Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 감사",
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1487,19 +1499,23 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1567,31 +1583,36 @@
     "id": "item_ddc1d02608a6a968",
     "type": "news",
     "title": "임시 꼬리표 뗀 모레노 감독 “내 주장은 손흥민”…아시안컵까지 화두...",
-    "summary": "앞서 대한 축구협회 (KFA)는 지난 2일 제9차 이사회를 통해 모레노 감독의 대표팀 사령탑 연장 계약을 확정... 또 국회 문화체육관광위 국정 감사 에서 ‘주장’ 손흥민을 향해 여러 선수가 이름 대신 ‘7번, 그분’으로 부르는...",
+    "summary": "앞서 대한축구협회(KFA)는 지난 2일 제9차 이사회를 통해 모레노 감독의 대표팀 사령탑 연장 계약을 확정... 또 국회 문화체육관광위 국정감사에서 ‘주장’ 손흥민을 향해 여러 선수가 이름 대신 ‘7번, 그분’으로 부르는...",
     "url": "https://www.sportsseoul.com/news/read/1657495?ref=naver",
     "originalUrl": "https://www.sportsseoul.com/news/read/1657495?ref=naver",
     "publisher": "sportsseoul.com",
     "publishedAt": "2026-12-18T04:08:00.000Z",
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "KFA",
       "이사회",
+      "감독",
+      "사령탑",
+      "계약",
       "감사"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "축구협회 감사",
+      "축구협회 국정감사",
       "축구협회 이사회",
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 12,
+    "relevanceScore": 16,
     "relevanceTier": "secondary",
     "labels": [
       "감사 키워드 포함"
@@ -1609,22 +1630,23 @@
       ],
       "earliestPublishedAt": 1797566880000,
       "latestPublishedAt": 1797566880000,
-      "representativeCollectedAt": 1797820872847,
-      "latestCollectedAt": 1797820872847
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_57e6589b2be1c046",
     "type": "news",
     "title": "\"대표팀 주장은 손흥민\" 모레노 감독 정답 내놨다, 신뢰 굳건…'캡틴 SO...",
-    "summary": "게다가 축구협회 장 선거까지 내년으로 미뤄진 탓에 새 집행부 출범 시기에 맞춰 정식 감독을 선임하는 것이 어려워지자 모레노 감독 선임 여부를 놓고 다양한 방안이 축구 계 안팎에서 거론됐다. KFA...",
+    "summary": "게다가 축구협회장 선거까지 내년으로 미뤄진 탓에 새 집행부 출범 시기에 맞춰 정식 감독을 선임하는 것이 어려워지자 모레노 감독 선임 여부를 놓고 다양한 방안이 축구계 안팎에서 거론됐다. KFA...",
     "url": "https://www.xportsnews.com/article/2230074",
     "originalUrl": "https://www.xportsnews.com/article/2230074",
     "publisher": "xportsnews.com",
     "publishedAt": "2026-12-18T04:05:00.000Z",
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
-      "축구협회"
+      "축구협회장",
+      "회장 선거"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -1637,11 +1659,13 @@
       "축구협회장",
       "KFA"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "election"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 3,
+    "relevanceScore": 7,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1657,8 +1681,8 @@
       ],
       "earliestPublishedAt": 1797566700000,
       "latestPublishedAt": 1797566700000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1673,19 +1697,22 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1832,53 +1859,6 @@
     }
   },
   {
-    "id": "item_f164abb056325e5f",
-    "type": "news",
-    "title": "[442.live] '손흥민 리더십 계속된다!' 모레노의 확고한 믿음, \"현 대표팀...",
-    "summary": "이 자리에 참석한 모레노 감독은 \"저와 코칭스태프를 믿어주신 대한 축구협회 에 감사 드린다. 아주 기쁜 날이다. 지난 6개월의 여정을 함께 해준 선수들을 비롯해 모든 분들에게 감사 하다는 말씀을 드리고 싶다. 또한, 저를...",
-    "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102462",
-    "originalUrl": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102462",
-    "publisher": "fourfourtwo.co.kr",
-    "publishedAt": "2026-12-18T03:55:00.000Z",
-    "collectedAt": "2026-12-18T14:25:49.362Z",
-    "matchedKeywords": [
-      "대한 축구협회",
-      "감사"
-    ],
-    "discoveryQueries": [
-      "축구협회 감독 선임",
-      "축구협회 감사",
-      "KFA"
-    ],
-    "issueTags": [
-      "mcst-audit"
-    ],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 12,
-    "relevanceTier": "secondary",
-    "labels": [
-      "감사 키워드 포함"
-    ],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102462"
-      ],
-      "stories": [
-        "news|news|[442.live] '손흥민 리더십 계속된다!' 모레노의 확고한 믿음, \"현 대표팀...|fourfourtwo.co.kr|2026-12-18T03:55:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|[442.live] '손흥민 리더십 계속된다!' 모레노의 확고한 믿음, \"현 대표팀...|fourfourtwo.co.kr"
-      ],
-      "earliestPublishedAt": 1797566100000,
-      "latestPublishedAt": 1797566100000,
-      "representativeCollectedAt": 1797820872847,
-      "latestCollectedAt": 1797820872847
-    }
-  },
-  {
     "id": "item_a93cc4be552c52d8",
     "type": "news",
     "title": "'임시 딱지' 뗀 모레노 \"닭살 돋을 만큼 짜릿한 축구 하겠다…주장은 여...",
@@ -1937,19 +1917,24 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 이사회",
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1981,7 +1966,9 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -1989,12 +1976,13 @@
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -2174,7 +2162,6 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "감사",
       "감독",
       "부임"
     ],
@@ -2183,17 +2170,14 @@
       "축구협회 이사회"
     ],
     "issueTags": [
-      "mcst-audit",
       "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 16,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": [
-      "감사 키워드 포함"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -2260,7 +2244,7 @@
     "id": "item_7c708ee15322e181",
     "type": "news",
     "title": "모레노 정식 감독의 마이웨이 \"손흥민은 여전히 내 대표팀의 주장!...아...",
-    "summary": "지난 9월 홍명보 감독의 사퇴로 공석이 된 A매치 감독직에 오른 모레노 감독은 지난달 17일 카타르와의... 모레노 감독은 기자회견에서 \"나와 스태프를 믿어준 협회와 팬들에게 감사 의 말씀 드린다. 대표팀을 다시 이끈 것에...",
+    "summary": "지난 9월 홍명보 감독의 사퇴로 공석이 된 A매치 감독직에 오른 모레노 감독은 지난달 17일 카타르와의... 모레노 감독은 기자회견에서 \"나와 스태프를 믿어준 협회와 팬들에게 감사의 말씀 드린다. 대표팀을 다시 이끈 것에...",
     "url": "https://www.sportschosun.com/football/2026-12-18/202612180100107680008251",
     "originalUrl": "https://www.sportschosun.com/football/2026-12-18/202612180100107680008251",
     "publisher": "sportschosun.com",
@@ -2270,8 +2254,7 @@
       "감독",
       "감독직",
       "홍명보",
-      "사퇴",
-      "감사"
+      "사퇴"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -2295,11 +2278,10 @@
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 11,
+    "relevanceScore": 9,
     "relevanceTier": "secondary",
     "labels": [
-      "인물 언급",
-      "감사 키워드 포함"
+      "인물 언급"
     ],
     "dedupeState": {
       "version": 1,
@@ -2314,8 +2296,8 @@
       ],
       "earliestPublishedAt": 1797563400000,
       "latestPublishedAt": 1797563400000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -2329,23 +2311,18 @@
     "publishedAt": "2026-12-18T02:50:00.000Z",
     "collectedAt": "2026-12-20T07:06:21.351Z",
     "matchedKeywords": [
-      "대한 축구협회",
-      "감사"
+      "대한 축구협회"
     ],
     "discoveryQueries": [
       "축구협회 감사"
     ],
-    "issueTags": [
-      "mcst-audit"
-    ],
+    "issueTags": [],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 12,
+    "relevanceScore": 6,
     "relevanceTier": "secondary",
-    "labels": [
-      "감사 키워드 포함"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -2375,7 +2352,6 @@
     "collectedAt": "2026-12-18T07:13:37.974Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "감사",
       "감독",
       "부임"
     ],
@@ -2383,17 +2359,14 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit",
       "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 16,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": [
-      "감사 키워드 포함"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [

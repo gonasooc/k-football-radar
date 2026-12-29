@@ -247,44 +247,6 @@
     }
   },
   {
-    "id": "item_11b486e9c5000e20",
-    "type": "news",
-    "title": "韓 축구 제자리인데, 일본은 FIFA 회장 후보 출마...\"인판티노의 월드컵...",
-    "summary": "타시마와 함께 잔니 인판티노 현 회장 , 필립 디알로 프랑스 축구협회 현 회장 이 FIFA 회장 후보로 나섰다. 선거 위원회에 후보들이 전달됐고 승인을 거치면 내년 2월 18일에 공식 후보자 명단이 공개된다. 타시마 회장 은...",
-    "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=698910",
-    "originalUrl": "https://www.interfootball.co.kr/news/articleView.html?idxno=698910",
-    "publisher": "interfootball.co.kr",
-    "publishedAt": "2026-11-20T19:37:00.000Z",
-    "collectedAt": "2026-11-21T00:57:14.653Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "축구협회 회장 선거"
-    ],
-    "issueTags": [],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 0,
-    "relevanceTier": "secondary",
-    "labels": [],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.interfootball.co.kr/news/articleView.html?idxno=698910"
-      ],
-      "stories": [
-        "news|news|韓 축구 제자리인데, 일본은 fifa 회장 후보 출마...\"인판티노의 월드컵...|interfootball.co.kr|2026-11-20T19:37:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|韓 축구 제자리인데, 일본은 fifa 회장 후보 출마...\"인판티노의 월드컵...|interfootball.co.kr"
-      ],
-      "earliestPublishedAt": 1795203420000,
-      "latestPublishedAt": 1795203420000,
-      "representativeCollectedAt": 1795466063356,
-      "latestCollectedAt": 1795466063356
-    }
-  },
-  {
     "id": "item_1e6f164ab0d943dd",
     "type": "news",
     "title": "대한축구협회, 국제 친선전 개최 승인권 남용 및 특정 기업 몰아주기 의...",
@@ -1703,6 +1665,8 @@
     "matchedKeywords": [
       "축구협회",
       "대한 축구협회",
+      "국정 감사",
+      "국회 청문회",
       "감사",
       "청문회"
     ],
@@ -1711,7 +1675,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [],
     "sourceType": "news",
@@ -1916,17 +1880,20 @@
     "collectedAt": "2026-11-20T10:31:19.659Z",
     "matchedKeywords": [
       "축구협회",
+      "국정 감사",
       "감사"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "축구협회 감사"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "public-oversight"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 15,
+    "relevanceScore": 19,
     "labels": [
       "감사 키워드 포함"
     ],
@@ -2004,8 +1971,9 @@
     "collectedAt": "2026-11-20T10:31:19.659Z",
     "matchedKeywords": [
       "대한축구협회",
-      "감사",
-      "정몽규"
+      "국정 감사",
+      "정몽규",
+      "감사"
     ],
     "discoveryQueries": [
       "\"정몽규\" 감사",
@@ -2017,7 +1985,7 @@
       "축구협회장"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_chung_mong_gyu"
@@ -2279,6 +2247,8 @@
     "matchedKeywords": [
       "축구협회",
       "대한 축구협회",
+      "국정 감사",
+      "국회 청문회",
       "감사",
       "청문회"
     ],
@@ -2287,7 +2257,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [],
     "sourceType": "news",
@@ -2626,6 +2596,7 @@
     "collectedAt": "2026-11-20T10:31:19.659Z",
     "matchedKeywords": [
       "대한 축구협회",
+      "국정 감사",
       "감사",
       "청문회"
     ],
@@ -2634,7 +2605,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [],
     "sourceType": "news",
@@ -2673,6 +2644,8 @@
     "collectedAt": "2026-11-20T10:31:19.659Z",
     "matchedKeywords": [
       "대한 축구협회",
+      "국정 감사",
+      "국회 청문회",
       "감사",
       "청문회"
     ],
@@ -2681,7 +2654,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [],
     "sourceType": "news",
@@ -2720,17 +2693,20 @@
     "collectedAt": "2026-11-20T10:31:19.659Z",
     "matchedKeywords": [
       "축구협회",
+      "국정 감사",
       "감사"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "축구협회 감사"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "public-oversight"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 15,
+    "relevanceScore": 19,
     "labels": [
       "감사 키워드 포함"
     ],
@@ -2930,8 +2906,11 @@
     "publishedAt": "2026-11-20T03:22:00.000Z",
     "collectedAt": "2026-11-20T10:31:19.659Z",
     "matchedKeywords": [
+      "감독",
+      "계약",
       "대한 축구협회",
       "집행부",
+      "공개채용",
       "정몽규",
       "사퇴"
     ],
@@ -2943,6 +2922,7 @@
       "KFA"
     ],
     "issueTags": [
+      "coach-appointment",
       "kfa-executives"
     ],
     "personTags": [
@@ -2950,7 +2930,7 @@
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 15,
+    "relevanceScore": 29,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -3140,7 +3120,11 @@
     "collectedAt": "2026-11-20T10:31:19.659Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -3149,12 +3133,13 @@
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -3186,7 +3171,11 @@
     "collectedAt": "2026-11-20T02:37:15.657Z",
     "matchedKeywords": [
       "대한축구협회",
-      "KFA"
+      "KFA",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -3195,11 +3184,13 @@
       "축구협회 이사회",
       "KFA"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -3232,7 +3223,6 @@
     "matchedKeywords": [
       "대한 축구협회",
       "회장 선거",
-      "감사",
       "집행부",
       "부회장"
     ],
@@ -3243,17 +3233,14 @@
     ],
     "issueTags": [
       "election",
-      "mcst-audit",
       "kfa-executives"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 20,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
-    "labels": [
-      "감사 키워드 포함"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [

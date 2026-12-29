@@ -90,7 +90,7 @@
     "id": "item_db0e0c75e776b198",
     "type": "news",
     "title": "유승민 회장의 '관리단체 지정' 으름장, FIFA 제재 압박 속 동네북 된 K...",
-    "summary": "대한 체육회가 회장 선거를 두고 대한축구협회 (KFA)를 압박하고 나섰다. 대한 체육회는 최근 'KFA의 관리단체... 돈이 되지 않는 축구 에 투자할 이는 없다. KFA는 파산위기에 놓인다. 가장 큰 문제는 유소년 이다. KFA는...",
+    "summary": "대한체육회가 회장 선거를 두고 대한축구협회(KFA)를 압박하고 나섰다. 대한체육회는 최근 'KFA의 관리단체... 돈이 되지 않는 축구에 투자할 이는 없다. KFA는 파산위기에 놓인다. 가장 큰 문제는 유소년이다. KFA는...",
     "url": "https://www.sportschosun.com/football/2026-11-25/202611250100149680013903",
     "originalUrl": "https://www.sportschosun.com/football/2026-11-25/202611250100149680013903",
     "publisher": "sportschosun.com",
@@ -138,8 +138,8 @@
       ],
       "earliestPublishedAt": 1795561500000,
       "latestPublishedAt": 1795561500000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -275,18 +275,24 @@
     "publishedAt": "2026-11-24T19:31:00.000Z",
     "collectedAt": "2026-11-25T01:05:35.774Z",
     "matchedKeywords": [
-      "대한 축구협회"
+      "대한 축구협회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "전력강화위원회",
       "축구협회 감독 선임"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -2016,21 +2022,13 @@
     "id": "item_c83ac0b0aee6c96b",
     "type": "news",
     "title": "결별 기류에서 급반전...'회장 공석+공채 부담' 모레노 감독 재계약 '현...",
-    "summary": "지난 9월 홍명보 감독의 사퇴로 공석이 된 A매치 감독직에 오른 모레노 감독의 계약기간은 11월27일까지다.... 대한축구협회 (KFA) 회장은 여전히 공석이다. 차기 회장 선거 날짜조차 잡히지 않았다. 당초 12월18일 예정됐지만...",
+    "summary": "한국 축구에 산적한 문제를 해결할 수 있는 '적임자'라는 확신을 주지 못했다. '모레노 감독으로는 쉽지 않다... 지난 2월 개정된 대한체육회의 국가대표 선발 및 운영 규정에 따라, 차기 대표팀 감독 역시 공채로 선발해야...",
     "url": "https://www.sportschosun.com/football/2026-11-24/202611240100147170013723",
     "originalUrl": "https://www.sportschosun.com/football/2026-11-24/202611240100147170013723",
     "publisher": "sportschosun.com",
     "publishedAt": "2026-11-24T07:14:00.000Z",
     "collectedAt": "2026-11-24T16:27:07.611Z",
-    "matchedKeywords": [
-      "대한축구협회",
-      "KFA",
-      "회장 선거",
-      "감독",
-      "감독직",
-      "홍명보",
-      "사퇴"
-    ],
+    "matchedKeywords": [],
     "discoveryQueries": [
       "\"홍명보\" 대한축구협회",
       "\"홍명보\" 선거",
@@ -2040,22 +2038,16 @@
       "축구협회 이사회",
       "축구협회 집행부",
       "축구협회 회장 선거",
+      "한국 축구 대표팀 감독 공채",
       "KFA"
     ],
-    "issueTags": [
-      "election",
-      "coach-appointment"
-    ],
-    "personTags": [
-      "person_hong_myung_bo"
-    ],
+    "issueTags": [],
+    "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 19,
+    "relevanceScore": 0,
     "relevanceTier": "secondary",
-    "labels": [
-      "인물 언급"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -2069,8 +2061,8 @@
       ],
       "earliestPublishedAt": 1795504440000,
       "latestPublishedAt": 1795504440000,
-      "representativeCollectedAt": 1796171035521,
-      "latestCollectedAt": 1796171035521
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -2276,7 +2268,7 @@
     "id": "item_1522303eeee2c6f5",
     "type": "news",
     "title": "축구협회·쿠팡플레이, 해외 구단 초청경기 특혜 의혹 반박",
-    "summary": "관련 의혹은 지난 10월 7일 국회 문화체육관광위원회 국정 감사 에서도 제기됐다. 김재원 의원은 축구협회 와 한국프로 축구 연맹이 쿠팡플레이와 중계권 및 후원 계약을 맺은 상황에서 국제경기 승인 과정의 공정성이...",
+    "summary": "관련 의혹은 지난 10월 7일 국회 문화체육관광위원회 국정감사에서도 제기됐다. 김재원 의원은 축구협회와 한국프로축구연맹이 쿠팡플레이와 중계권 및 후원 계약을 맺은 상황에서 국제경기 승인 과정의 공정성이...",
     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=886672",
     "originalUrl": "http://www.hansbiz.co.kr/news/articleView.html?idxno=886672",
     "publisher": "hansbiz.co.kr",
@@ -2284,18 +2276,20 @@
     "collectedAt": "2026-11-24T16:27:07.611Z",
     "matchedKeywords": [
       "축구협회",
+      "한국프로축구연맹",
       "감사"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "축구협회 감사",
+      "축구협회 국정감사",
       "축구협회 규정 개정"
     ],
     "issueTags": [],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 15,
+    "relevanceScore": 18,
     "labels": [
       "감사 키워드 포함"
     ],
@@ -2312,15 +2306,15 @@
       ],
       "earliestPublishedAt": 1795500120000,
       "latestPublishedAt": 1795500120000,
-      "representativeCollectedAt": 1795985715768,
-      "latestCollectedAt": 1795985715768
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_463a6277f1853205",
     "type": "news",
     "title": "'왜 대한체육회와 대한축구협회가 싸우지?\" '관리단체 고민' 유승민 대...",
-    "summary": "유 회장은 대한 축구협회 의 혁신과 선거제도 개선을 위한 문체부 산하 K- 축구 혁신위원회에 참여하기까지의... 그동안 강도 높은 혁신과 변화에 함께해 주신 회원종목단체와 지방체육회 관계자 여러분께 깊이 감사 드립니다....",
+    "summary": "유 회장은 대한축구협회의 혁신과 선거제도 개선을 위한 문체부 산하 K-축구혁신위원회에 참여하기까지의... 그동안 강도 높은 혁신과 변화에 함께해 주신 회원종목단체와 지방체육회 관계자 여러분께 깊이 감사드립니다....",
     "url": "https://www.sportschosun.com/football/2026-11-24/202611240100147730013795",
     "originalUrl": "https://www.sportschosun.com/football/2026-11-24/202611240100147730013795",
     "publisher": "sportschosun.com",
@@ -2328,9 +2322,9 @@
     "collectedAt": "2026-12-03T21:49:36.967Z",
     "matchedKeywords": [
       "대한축구협회",
-      "대한 축구협회",
-      "혁신위원회",
-      "축구 혁신"
+      "K-축구혁신위원회",
+      "축구혁신위",
+      "혁신위원회"
     ],
     "discoveryQueries": [
       "축구협회 문체부 감사"
@@ -2357,53 +2351,8 @@
       ],
       "earliestPublishedAt": 1795499820000,
       "latestPublishedAt": 1795499820000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
-    }
-  },
-  {
-    "id": "item_31d318fb4e752969",
-    "type": "news",
-    "title": "제19대 뉴저지축구협회장에 송창진씨 당선",
-    "summary": "뉴저지 축구협회 는 지난 22일 뉴저지주 잉글우드클립스에서 제19대 회장 선거를 실시하고 송창진 회원을 신임 회장으로 선출했다. 박봉수 전임 회장이 선거관리위원장을 맡아 진행한 이날 선거에는 대의원 12명이...",
-    "url": "https://www.koreadaily.com/article/20261123215528129",
-    "originalUrl": "https://www.koreadaily.com/article/20261123215528129",
-    "publisher": "koreadaily.com",
-    "publishedAt": "2026-11-24T05:56:00.000Z",
-    "collectedAt": "2026-11-27T14:22:22.965Z",
-    "matchedKeywords": [
-      "축구협회",
-      "회장 선거",
-      "대의원"
-    ],
-    "discoveryQueries": [
-      "축구협회 대의원"
-    ],
-    "issueTags": [
-      "election",
-      "electoral-college"
-    ],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 11,
-    "relevanceTier": "secondary",
-    "labels": [],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.koreadaily.com/article/20261123215528129"
-      ],
-      "stories": [
-        "news|news|제19대 뉴저지축구협회장에 송창진씨 당선|koreadaily.com|2026-11-24T05:56:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|제19대 뉴저지축구협회장에 송창진씨 당선|koreadaily.com"
-      ],
-      "earliestPublishedAt": 1795499760000,
-      "latestPublishedAt": 1795499760000,
-      "representativeCollectedAt": 1795985715768,
-      "latestCollectedAt": 1795985715768
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -2461,8 +2410,8 @@
       ],
       "earliestPublishedAt": 1795497540000,
       "latestPublishedAt": 1795497540000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -2511,56 +2460,10 @@
     }
   },
   {
-    "id": "item_dc081b665a174df0",
-    "type": "news",
-    "title": "원료부터 가공·생산까지…90년 제련 기술에 미래 더한 LS",
-    "summary": "사회에 감사 드린다\"며 \"더 큰 발전을 통해 모두의 가치를 높이는 기업으로 도약하도록 노력하겠다\"고... (두 번째 줄 왼쪽부터)서정욱 울산상공회의소 부회장, 구자철 인베니 회장, 구자용 E1 회장, 구자열 LS 이사회...",
-    "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7195360",
-    "originalUrl": "https://weekly.hankooki.com/news/articleView.html?idxno=7195360",
-    "publisher": "weekly.hankooki.com",
-    "publishedAt": "2026-11-24T05:00:00.000Z",
-    "collectedAt": "2026-11-24T16:27:07.611Z",
-    "matchedKeywords": [
-      "구자철",
-      "감사"
-    ],
-    "discoveryQueries": [
-      "\"구자철\" 감사"
-    ],
-    "issueTags": [],
-    "personTags": [
-      "person_koo_ja_cheol"
-    ],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 5,
-    "relevanceTier": "secondary",
-    "labels": [
-      "인물 언급",
-      "감사 키워드 포함"
-    ],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://weekly.hankooki.com/news/articleView.html?idxno=7195360"
-      ],
-      "stories": [
-        "news|news|원료부터 가공·생산까지…90년 제련 기술에 미래 더한 ls|weekly.hankooki.com|2026-11-24T05:00:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|원료부터 가공·생산까지…90년 제련 기술에 미래 더한 ls|weekly.hankooki.com"
-      ],
-      "earliestPublishedAt": 1795496400000,
-      "latestPublishedAt": 1795496400000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
-    }
-  },
-  {
     "id": "item_60bed5ca59a4c55c",
     "type": "news",
     "title": "조국혁신당 \"조희대 탄핵, 더 이상 미룰 수 없어\"",
-    "summary": "“어제부터는 감사 원이 축구협회 와 전국 18개 시·도민 프로 축구 단의 공적 재원 집행에 대한 대규모 실지... “ 축구협회 와 프로 축구 연맹의 내부통제, 문화체육관광부 와 지방정부의 관리·감독 책임까지 확인해야 한다”고...",
+    "summary": "김재원 의원은 “축구협회와 쿠팡의 국제경기 승인 특혜 의혹과 관련해 지난 20일 공정거래위원회에 신고서를 제출했다”며 “어제부터는 감사원이 축구협회와 전국 18개 시·도민 프로축구단의 공적 재원 집행에 대한...",
     "url": "https://www.ajunews.com/view/20261124120159927",
     "originalUrl": "https://www.ajunews.com/view/20261124120159927",
     "publisher": "ajunews.com",
@@ -2568,17 +2471,25 @@
     "collectedAt": "2026-11-24T04:59:19.922Z",
     "matchedKeywords": [
       "축구협회",
+      "감사원",
+      "공적 재원",
+      "승인",
+      "집행",
       "감사"
     ],
     "discoveryQueries": [
+      "감사원 축구협회",
       "축구협회 감사",
       "축구협회 문화체육관광부 감사"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "public-oversight",
+      "football-finance"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 5,
+    "relevanceScore": 13,
     "relevanceTier": "secondary",
     "labels": [
       "감사 키워드 포함"
@@ -2596,26 +2507,30 @@
       ],
       "earliestPublishedAt": 1795495560000,
       "latestPublishedAt": 1795495560000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_cd872658d5cf4840",
     "type": "news",
     "title": "체육회와 충돌한 축구협회, 공정위에 감사원까지 '사면초가'",
-    "summary": "고위 인사들이 퇴직 후 축구협회 로 자리를 옮겨 대관 업무를 보고 있다는 지적을 받은 문체부 까지 감사 대상에 포함됐습니다. [김재원 / 조국혁신당 의원 (지난 7월) : 대한 축구협회 임원 관련 자료 제출 시 고의로 문체부 ...",
+    "summary": "공정위 조사에 감사원 감사까지 받아야 하는 축구협회로선 그야말로 사면초가입니다. 이대건 기자입니다. [기자] 최근 체육회와 축구협회가 충돌한 건 협회장 선거인단과 관련 FIFA 공문 내용 때문입니다. 대한체육회는...",
     "url": "https://www.ytn.co.kr/_ln/0107_202611241334535721",
     "originalUrl": "https://www.ytn.co.kr/_ln/0107_202611241334535721",
     "publisher": "ytn.co.kr",
     "publishedAt": "2026-11-24T04:34:00.000Z",
     "collectedAt": "2026-11-24T04:59:19.922Z",
     "matchedKeywords": [
+      "감사원",
       "감사",
-      "대한 축구협회",
-      "임원"
+      "축구협회",
+      "회장 선거",
+      "선거인단",
+      "선거인"
     ],
     "discoveryQueries": [
+      "감사원 축구협회",
       "대한축구협회",
       "대한축구협회장",
       "축구 혁신",
@@ -2628,16 +2543,18 @@
       "축구협회장"
     ],
     "issueTags": [
-      "mcst-audit",
-      "kfa-executives"
+      "public-oversight",
+      "election",
+      "electoral-college"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 21,
+    "relevanceScore": 34,
     "relevanceTier": "secondary",
     "labels": [
-      "감사 키워드 포함"
+      "감사 키워드 포함",
+      "선거 키워드 포함"
     ],
     "dedupeState": {
       "version": 1,
@@ -2654,15 +2571,15 @@
       ],
       "earliestPublishedAt": 1795494840000,
       "latestPublishedAt": 1795531140000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_e6cabaf2de05cbef",
     "type": "news",
     "title": "대한축구협회, 강유정 문체부 장관 지명에 '어쩌나…'",
-    "summary": "아시아투데이 조성준 기자 = 새로운 문화체육관광부( 문체부 ) 장관의 등장이 대한 축구협회 (KFA) 개혁에 어떤... 프로 축구 단과 함께 감사 원의 감사 대상으로 지정되는 등 사면초가에 처해 있다. 또 쿠팡플레이가 해외 유명...",
+    "summary": "아시아투데이 조성준 기자 = 새로운 문화체육관광부(문체부) 장관의 등장이 대한축구협회(KFA) 개혁에 어떤... 프로축구단과 함께 감사원의 감사 대상으로 지정되는 등 사면초가에 처해 있다. 또 쿠팡플레이가 해외 유명...",
     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261124010009275",
     "originalUrl": "https://www.asiatoday.co.kr/kn/view.php?key=20261124010009275",
     "publisher": "asiatoday.co.kr",
@@ -2670,7 +2587,6 @@
     "collectedAt": "2026-11-24T04:59:19.922Z",
     "matchedKeywords": [
       "대한축구협회",
-      "대한 축구협회",
       "KFA",
       "감사"
     ],
@@ -2680,6 +2596,7 @@
       "\"홍명보\" 선거",
       "\"홍명보\" 축구협회",
       "감독 후보",
+      "감사원 축구협회",
       "대표팀 감독",
       "대표팀 감독 선임",
       "대한축구협회",
@@ -2715,8 +2632,8 @@
       ],
       "earliestPublishedAt": 1795494240000,
       "latestPublishedAt": 1795494240000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -2928,18 +2845,23 @@
     "collectedAt": "2026-11-24T16:27:07.611Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -3021,7 +2943,7 @@
     "id": "item_a6477e6ddba017f9",
     "type": "news",
     "title": "감사원, 시민구단 실지감사 착수…프로축구연맹 ‘운영 부실’ 사과",
-    "summary": "이를 대한축구협회 와 전국 시·도민 프로 축구 단으로 확대, 공적 재원 집행 적정성 관련 실지감사에 착수한... ‘로스터 제도 ’를 새롭게 도입하기로 했다”며 “다만, 유소년 육성과 젊은 선수들의 출전 기회 보장을...",
+    "summary": "도내 지자체 시민구단의 공적 재원 투입에 대한 예비감사를 마친 감사원이(경기일보 11월 6일자 인터넷 단독) 이를 대한축구협회와 전국 시·도민 프로축구단으로 확대, 공적 재원 집행 적정성 관련 실지감사에 착수한...",
     "url": "https://www.kyeonggi.com/article/20261124580069",
     "originalUrl": "https://www.kyeonggi.com/article/20261124580069",
     "publisher": "kyeonggi.com",
@@ -3030,9 +2952,13 @@
     "matchedKeywords": [
       "프로축구연맹",
       "감사",
-      "대한축구협회"
+      "대한축구협회",
+      "감사원",
+      "공적 재원",
+      "집행"
     ],
     "discoveryQueries": [
+      "감사원 축구협회",
       "대한축구협회",
       "대한축구협회 유소년 제도",
       "축구협회 감사",
@@ -3040,12 +2966,13 @@
       "한국프로축구연맹 유소년 제도"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight",
+      "football-finance"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 37,
+    "relevanceScore": 41,
     "relevanceTier": "secondary",
     "labels": [
       "감사 키워드 포함"
@@ -3063,8 +2990,8 @@
       ],
       "earliestPublishedAt": 1795482840000,
       "latestPublishedAt": 1795482840000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   }
 ]

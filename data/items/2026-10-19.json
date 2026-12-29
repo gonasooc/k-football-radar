@@ -57,7 +57,7 @@
     "id": "item_3ad9f896f5e312e7",
     "type": "news",
     "title": "‘대표팀 은퇴 소동’ 이후 펼쳐진 ‘코리안 더비’ 끝나고 만난 이재성...",
-    "summary": "이에 현영민 대한축구협회 전력강화위원장이 라커룸에서 자정이 넘도록 설득한 끝에 은퇴 소동은... 그러나 아직 ‘96라인’은 따로 명확한 입장이나 해명 을 내놓지 않고 있다. 이에 팬들은 ‘96라인’을 향해 거센 비판...",
+    "summary": "이에 현영민 대한축구협회 전력강화위원장이 라커룸에서 자정이 넘도록 설득한 끝에 은퇴 소동은... 그러나 아직 ‘96라인’은 따로 명확한 입장이나 해명을 내놓지 않고 있다. 이에 팬들은 ‘96라인’을 향해 거센 비판...",
     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/a/blt83cb725d545ad676",
     "originalUrl": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/a/blt83cb725d545ad676",
     "publisher": "goal.com",
@@ -100,15 +100,15 @@
       ],
       "earliestPublishedAt": 1792442040000,
       "latestPublishedAt": 1792442040000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_5c92d0a300be7af0",
     "type": "news",
     "title": "밤 11시에 홍명보 만나 \"한국 축구 위해 헌신해달라\" 부탁했던 이임생,...",
-    "summary": "이임생 전 대한축구협회 기술총괄이사가 국회 청문회에 이어 국정 감사 에도 출석하지 않을 예정이다. 19일 더불어민주당 조계원 의원실에 따르면 이 전 이사는 오는 21일 예정된 대한체육회 국정 감사 에 참석하지 않겠다는...",
+    "summary": "이임생 전 대한축구협회 기술총괄이사가 국회 청문회에 이어 국정감사에도 출석하지 않을 예정이다. 19일 더불어민주당 조계원 의원실에 따르면 이 전 이사는 오는 21일 예정된 대한체육회 국정감사에 참석하지 않겠다는...",
     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1014149",
     "originalUrl": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1014149",
     "publisher": "spotvnews.co.kr",
@@ -118,8 +118,10 @@
       "홍명보",
       "이임생",
       "대한축구협회",
-      "감사",
+      "국정감사",
+      "국회 청문회",
       "이임생 전 대한축구협회",
+      "감사",
       "청문회"
     ],
     "discoveryQueries": [
@@ -148,7 +150,7 @@
       "축구협회장"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_hong_myung_bo",
@@ -175,8 +177,8 @@
       ],
       "earliestPublishedAt": 1792428300000,
       "latestPublishedAt": 1792428300000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -829,6 +831,8 @@
       "대표팀 감독",
       "감독",
       "선임",
+      "국정 감사",
+      "국회 청문회",
       "이임생 전 대한축구협회"
     ],
     "discoveryQueries": [
@@ -852,8 +856,8 @@
       "축구협회장"
     ],
     "issueTags": [
-      "mcst-audit",
-      "coach-appointment"
+      "coach-appointment",
+      "public-oversight"
     ],
     "personTags": [
       "person_hong_myung_bo",
@@ -982,6 +986,8 @@
       "대표팀 감독",
       "감독",
       "선임",
+      "국정감사",
+      "국회 청문회",
       "홍명보",
       "이임생 전 대한축구협회"
     ],
@@ -1003,8 +1009,8 @@
       "축구협회장"
     ],
     "issueTags": [
-      "mcst-audit",
-      "coach-appointment"
+      "coach-appointment",
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng",
@@ -1048,13 +1054,14 @@
       "이임생",
       "청문회",
       "대한축구협회",
-      "감사",
       "감독 선임",
       "대표팀 감독",
       "감독",
       "선임",
+      "국정감사",
       "홍명보",
-      "이임생 전 대한축구협회"
+      "이임생 전 대한축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -1071,8 +1078,8 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit",
-      "coach-appointment"
+      "coach-appointment",
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng",
@@ -1114,9 +1121,10 @@
     "collectedAt": "2026-10-19T14:58:59.152Z",
     "matchedKeywords": [
       "대한축구협회",
-      "감사",
+      "국정감사",
       "이임생",
-      "이임생 전 대한축구협회"
+      "이임생 전 대한축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이임생\" 감사",
@@ -1126,7 +1134,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -1209,7 +1217,7 @@
     "id": "item_4f0227db6fb30a70",
     "type": "news",
     "title": "이럴 수가! \"책임질 일 있으면 책임진다\"더니…이임생, 청문회도 국감도...",
-    "summary": "이임생 전 대한축구협회 기술총괄이사가 국회 청문회에 이어 국정감사에도 출석하지 않겠다는 뜻을 밝혔다.... 직접 해명 할 기회가 다시 미뤄지게 됐다. 조 의원은 이 전 이사의 거듭된 불출석을 강하게 비판했다. 그는...",
+    "summary": "이임생 전 대한축구협회 기술총괄이사가 국회 청문회에 이어 국정감사에도 출석하지 않겠다는 뜻을 밝혔다.... 직접 해명할 기회가 다시 미뤄지게 됐다. 조 의원은 이 전 이사의 거듭된 불출석을 강하게 비판했다. 그는...",
     "url": "https://mhnse.com/news/articleView.html?idxno=1602745",
     "originalUrl": "https://mhnse.com/news/articleView.html?idxno=1602745",
     "publisher": "mhnse.com",
@@ -1219,9 +1227,11 @@
       "이임생",
       "청문회",
       "대한축구협회",
-      "감사",
+      "국정감사",
+      "국회 청문회",
       "이임생 전 대한축구협회",
-      "해명"
+      "해명",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -1240,7 +1250,7 @@
       "축구협회 해명"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -1266,8 +1276,8 @@
       ],
       "earliestPublishedAt": 1792390620000,
       "latestPublishedAt": 1792390620000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1324,13 +1334,14 @@
       "이임생",
       "청문회",
       "대한축구협회",
-      "감사",
       "감독 선임",
       "대표팀 감독",
       "감독",
       "선임",
+      "국정감사",
       "홍명보",
-      "이임생 전 대한축구협회"
+      "이임생 전 대한축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -1349,8 +1360,8 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit",
-      "coach-appointment"
+      "coach-appointment",
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng",
@@ -1434,12 +1445,13 @@
       "이임생",
       "청문회",
       "대한축구협회",
-      "감사",
       "대표팀 감독",
       "감독",
       "선임",
+      "국정감사",
       "홍명보",
-      "이임생 전 대한축구협회"
+      "이임생 전 대한축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -1458,8 +1470,8 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit",
-      "coach-appointment"
+      "coach-appointment",
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng",
@@ -1573,7 +1585,7 @@
     "id": "item_1f737de9c1d10073",
     "type": "news",
     "title": "\"홍명보 감독 대표팀 이끌어주십사\"…'빵집 회동' 주도한 이임생, 청문...",
-    "summary": "홍명보 전 축구 국가대표팀 감독 선임 과정 논란의 중심에 있는 이임생 전 대한축구협회 기술총괄이사가... 공개적인 해명 을 하지 않았다. 더욱이 지난 9월에는 서울경찰청 광역수사단 금융범죄수사대가 위계에 의한 업무...",
+    "summary": "홍명보 전 축구 국가대표팀 감독 선임 과정 논란의 중심에 있는 이임생 전 대한축구협회 기술총괄이사가... 공개적인 해명을 하지 않았다. 더욱이 지난 9월에는 서울경찰청 광역수사단 금융범죄수사대가 위계에 의한 업무...",
     "url": "https://www.xportsnews.com/article/2209034",
     "originalUrl": "https://www.xportsnews.com/article/2209034",
     "publisher": "xportsnews.com",
@@ -1649,8 +1661,8 @@
       ],
       "earliestPublishedAt": 1792386060000,
       "latestPublishedAt": 1792386060000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1789,8 +1801,8 @@
       ],
       "earliestPublishedAt": 1792384800000,
       "latestPublishedAt": 1792384800000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1807,13 +1819,14 @@
       "이임생",
       "청문회",
       "대한축구협회",
-      "감사",
       "감독 선임",
       "대표팀 감독",
       "감독",
       "선임",
+      "국정감사",
       "홍명보",
-      "이임생 전 대한축구협회"
+      "이임생 전 대한축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -1832,8 +1845,8 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit",
-      "coach-appointment"
+      "coach-appointment",
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng",
@@ -1876,13 +1889,15 @@
     "matchedKeywords": [
       "이임생",
       "대한축구협회",
-      "감사",
       "감독 선임",
       "대표팀 감독",
       "감독",
       "선임",
+      "국정감사",
+      "국회 청문회",
       "홍명보",
       "이임생 전 대한축구협회",
+      "감사",
       "청문회"
     ],
     "discoveryQueries": [
@@ -1902,8 +1917,8 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit",
-      "coach-appointment"
+      "coach-appointment",
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng",
@@ -1948,13 +1963,14 @@
       "이임생",
       "청문회",
       "대한축구협회",
-      "감사",
       "감독 선임",
       "대표팀 감독",
       "감독",
       "선임",
+      "국정감사",
       "홍명보",
-      "이임생 전 대한축구협회"
+      "이임생 전 대한축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -1973,8 +1989,8 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit",
-      "coach-appointment"
+      "coach-appointment",
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng",

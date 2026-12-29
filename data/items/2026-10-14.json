@@ -120,7 +120,7 @@
     "id": "item_82c8af0f6fca9b26",
     "type": "news",
     "title": "악재 겹친 축구대표팀 '임시 사령탑' 모레노…거취도 '안갯속'",
-    "summary": "2026 북중미월드컵을 끝으로 떠난 홍명보 전 감독의 후임으로 지휘봉을 잡은 모레노 감독의 계약 기간은... 논란의 당사자들이 명확한 입장이나 해명 을 내놓지 않은 상황에서 이들을 11월 명단에 다시 포함할지...",
+    "summary": "2026 북중미월드컵을 끝으로 떠난 홍명보 전 감독의 후임으로 지휘봉을 잡은 모레노 감독의 계약 기간은... 논란의 당사자들이 명확한 입장이나 해명을 내놓지 않은 상황에서 이들을 11월 명단에 다시 포함할지...",
     "url": "https://www.newsis.com/view/NISX20261014_0003826290",
     "originalUrl": "https://www.newsis.com/view/NISX20261014_0003826290",
     "publisher": "newsis.com",
@@ -129,6 +129,7 @@
     "matchedKeywords": [
       "감독",
       "후임",
+      "계약",
       "홍명보",
       "해명"
     ],
@@ -166,8 +167,8 @@
       ],
       "earliestPublishedAt": 1792015200000,
       "latestPublishedAt": 1792015200000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -523,8 +524,7 @@
     "collectedAt": "2026-10-14T18:54:33.395Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "정관",
-      "이사회"
+      "정관"
     ],
     "discoveryQueries": [
       "\"이용수\" 대한축구협회",
@@ -550,13 +550,12 @@
       "K-축구혁신위원회"
     ],
     "issueTags": [
-      "statute-revision",
-      "kfa-executives"
+      "statute-revision"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 16,
+    "relevanceScore": 12,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -580,7 +579,7 @@
     "id": "item_f853d640e71e4856",
     "type": "news",
     "title": "'국회 경고 현실로' 청문회 불출석했던 이임생, 국정감사 증인 '또' 채택",
-    "summary": "받았던 이임생 전 대한축구협회 기술총괄이사가 국정감사 증인으로 또 채택됐다. 청문회 당시 불출석한... 지시로 홍 감독을 선임했다'는 취지로 말을 바꾼 상황이라 이 부분에 대해서도 확실한 해명 이 필요할 것으로 보인다.",
+    "summary": "받았던 이임생 전 대한축구협회 기술총괄이사가 국정감사 증인으로 또 채택됐다. 청문회 당시 불출석한... 지시로 홍 감독을 선임했다'는 취지로 말을 바꾼 상황이라 이 부분에 대해서도 확실한 해명이 필요할 것으로 보인다.",
     "url": "https://www.starnewskorea.com/sports/2026/10/15/2026101415141034877",
     "originalUrl": "https://www.starnewskorea.com/sports/2026/10/15/2026101415141034877",
     "publisher": "starnewskorea.com",
@@ -591,6 +590,7 @@
       "감사",
       "청문회",
       "대한축구협회",
+      "국정감사",
       "이임생 전 대한축구협회",
       "해명"
     ],
@@ -622,7 +622,7 @@
       "축구협회장"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -649,8 +649,8 @@
       ],
       "earliestPublishedAt": 1791990180000,
       "latestPublishedAt": 1791990180000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1282,9 +1282,10 @@
     "collectedAt": "2026-10-14T14:03:07.198Z",
     "matchedKeywords": [
       "대한축구협회",
-      "감사",
+      "국정 감사",
       "이임생",
-      "이임생 전 대한축구협회"
+      "이임생 전 대한축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -1298,7 +1299,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -1478,6 +1479,7 @@
     "matchedKeywords": [
       "이임생",
       "대한 축구협회",
+      "국정감사",
       "감사"
     ],
     "discoveryQueries": [
@@ -1493,7 +1495,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -1639,6 +1641,7 @@
     "matchedKeywords": [
       "이임생",
       "대한 축구협회",
+      "국정감사",
       "감사"
     ],
     "discoveryQueries": [
@@ -1654,7 +1657,7 @@
       "축구협회 부회장"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -1696,6 +1699,7 @@
     "matchedKeywords": [
       "이임생",
       "대한 축구협회",
+      "국정감사",
       "감사"
     ],
     "discoveryQueries": [
@@ -1710,7 +1714,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -1752,6 +1756,7 @@
     "matchedKeywords": [
       "이임생",
       "대한 축구협회",
+      "국정감사",
       "감사"
     ],
     "discoveryQueries": [
@@ -1768,7 +1773,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -1810,6 +1815,7 @@
     "matchedKeywords": [
       "이임생",
       "대한 축구협회",
+      "국정감사",
       "감사"
     ],
     "discoveryQueries": [
@@ -1824,7 +1830,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -1975,8 +1981,9 @@
     "matchedKeywords": [
       "대한 축구협회",
       "축협",
-      "감사",
-      "이임생"
+      "국정감사",
+      "이임생",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -1992,7 +1999,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -2097,6 +2104,7 @@
       "축구협회",
       "이임생",
       "대한 축구협회",
+      "국정감사",
       "감사"
     ],
     "discoveryQueries": [
@@ -2112,7 +2120,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -2153,10 +2161,11 @@
     "collectedAt": "2026-10-14T08:01:38.142Z",
     "matchedKeywords": [
       "대한축구협회",
-      "감사",
+      "국정 감사",
       "홍명보",
       "이임생",
-      "이임생 전 대한축구협회"
+      "이임생 전 대한축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -2173,7 +2182,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_hong_myung_bo",
@@ -2259,8 +2268,9 @@
     "matchedKeywords": [
       "이임생",
       "대한축구협회",
-      "감사",
-      "이임생 전 대한축구협회"
+      "국정감사",
+      "이임생 전 대한축구협회",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -2275,7 +2285,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -2316,14 +2326,15 @@
     "collectedAt": "2026-10-21T12:26:20.813Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "감사",
-      "이임생"
+      "국정 감사",
+      "이임생",
+      "감사"
     ],
     "discoveryQueries": [
       "축구협회 문체부 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -2366,6 +2377,7 @@
     "matchedKeywords": [
       "이임생",
       "대한 축구협회",
+      "국정감사",
       "감사"
     ],
     "discoveryQueries": [
@@ -2380,7 +2392,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -2423,8 +2435,9 @@
     "matchedKeywords": [
       "대한축구협회",
       "축협",
-      "감사",
-      "이임생"
+      "국정감사",
+      "이임생",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -2439,7 +2452,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -2536,9 +2549,11 @@
     "collectedAt": "2026-10-14T08:01:38.142Z",
     "matchedKeywords": [
       "축구협회",
+      "국감",
       "대한 축구협회",
-      "감사",
-      "이임생"
+      "국정감사",
+      "이임생",
+      "감사"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -2554,14 +2569,14 @@
       "축구협회장"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 25,
+    "relevanceScore": 35,
     "labels": [
       "인물 언급",
       "감사 키워드 포함"
@@ -2595,6 +2610,7 @@
     "collectedAt": "2026-10-14T08:01:38.142Z",
     "matchedKeywords": [
       "대한축구협회",
+      "국정 감사",
       "이임생",
       "감사"
     ],
@@ -2608,13 +2624,15 @@
       "대한축구협회",
       "축구협회 감사"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "public-oversight"
+    ],
     "personTags": [
       "person_lee_im_saeng"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 11,
+    "relevanceScore": 15,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급",
@@ -2834,6 +2852,7 @@
     "matchedKeywords": [
       "이임생",
       "대한 축구협회",
+      "국정감사",
       "감사"
     ],
     "discoveryQueries": [
@@ -2848,7 +2867,7 @@
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [
       "person_lee_im_saeng"
@@ -3070,7 +3089,7 @@
     "id": "item_9fc2e56f92b24c9f",
     "type": "news",
     "title": "'축구대표팀 갈등설'에 몸살... 축구협회는 뭐했나",
-    "summary": "하지만 대표팀은 지난 북중미월드컵 이후 정몽규 전 회장과 홍명보 전 감독이 사퇴하면서 협회장과 정식... 만한 해명 을 원하고 있다. 당장 11월 A매치가 또 다가오는데 축구대표팀은 아직 경기일정과 상대도 확정되지...",
+    "summary": "하지만 대표팀은 지난 북중미월드컵 이후 정몽규 전 회장과 홍명보 전 감독이 사퇴하면서 협회장과 정식... 만한 해명을 원하고 있다. 당장 11월 A매치가 또 다가오는데 축구대표팀은 아직 경기일정과 상대도 확정되지...",
     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CMPT_CD=P0010&CNTN_CD=A0003275094",
     "originalUrl": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CMPT_CD=P0010&CNTN_CD=A0003275094",
     "publisher": "ohmynews.com",
@@ -3112,8 +3131,8 @@
       ],
       "earliestPublishedAt": 1791938460000,
       "latestPublishedAt": 1791938460000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {

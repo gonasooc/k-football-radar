@@ -831,64 +831,49 @@
     }
   },
   {
-    "id": "item_8e3a2fe5d04851b3",
-    "type": "news",
-    "title": "이것이 '韓 국가대표' 김민재 클래스…뮌헨 최강 포지션 후보로 센터백...",
-    "summary": "두 선수가 왼쪽 측면에서 영향력을 발휘할 수 있다는 점은 콤파니 감독 에게 중요한 전술적 유연성을 제공한다\"고 평가했다. 중앙 미드필더도 강력한 후보 로 꼽혔다. 매체는 요주아 키미히, 알렉산다르 파블로비치, 톰...",
-    "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=696328",
-    "originalUrl": "https://www.interfootball.co.kr/news/articleView.html?idxno=696328",
-    "publisher": "interfootball.co.kr",
-    "publishedAt": "2026-10-13T13:35:00.000Z",
-    "collectedAt": "2026-10-13T19:32:37.105Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "감독 후보"
-    ],
-    "issueTags": [],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 0,
-    "relevanceTier": "secondary",
-    "labels": [],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.interfootball.co.kr/news/articleView.html?idxno=696328"
-      ],
-      "stories": [
-        "news|news|이것이 '韓 국가대표' 김민재 클래스…뮌헨 최강 포지션 후보로 센터백...|interfootball.co.kr|2026-10-13T13:35:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|이것이 '韓 국가대표' 김민재 클래스…뮌헨 최강 포지션 후보로 센터백...|interfootball.co.kr"
-      ],
-      "earliestPublishedAt": 1791898500000,
-      "latestPublishedAt": 1791898500000,
-      "representativeCollectedAt": 1791933970673,
-      "latestCollectedAt": 1791933970673
-    }
-  },
-  {
     "id": "item_f58b8452f470e783",
     "type": "news",
     "title": "\"한국대표팀 감독 공채 지원해 볼까?\" 농담까지 했는데…은퇴한 줄 알았...",
-    "summary": "지난 7~8월엔 공채로 진행된 한국 축구 대표팀 감독 에 지원하고 싶다는 의사를 밝혀 시선을 모았다. 다만 혼다는 한국 대표팀을 맡기 위한 라이선스가 없어 태극전사 지휘는 원천적으로 불가능하다. 사진=연합뉴스...",
+    "summary": "지난 7~8월엔 공채로 진행된 한국 축구대표팀 감독에 지원하고 싶다는 의사를 밝혀 시선을 모았다. 다만 혼다는 한국 대표팀을 맡기 위한 라이선스가 없어 태극전사 지휘는 원천적으로 불가능하다. 사진=연합뉴스...",
     "url": "https://www.xportsnews.com/article/2207101",
     "originalUrl": "https://www.xportsnews.com/article/2207101",
     "publisher": "xportsnews.com",
     "publishedAt": "2026-10-13T13:35:00.000Z",
     "collectedAt": "2026-10-13T19:32:37.105Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "대표팀 감독"
+    "matchedKeywords": [
+      "대표팀 감독",
+      "감독",
+      "공채"
     ],
-    "issueTags": [],
+    "discoveryQueries": [
+      "대표팀 감독",
+      "한국 축구 대표팀 감독 공채"
+    ],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 0,
+    "relevanceScore": 4,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://www.xportsnews.com/article/2207101"
+      ],
+      "stories": [
+        "news|news|\"한국대표팀 감독 공채 지원해 볼까?\" 농담까지 했는데…은퇴한 줄 알았...|xportsnews.com|2026-10-13T13:35:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|\"한국대표팀 감독 공채 지원해 볼까?\" 농담까지 했는데…은퇴한 줄 알았...|xportsnews.com"
+      ],
+      "earliestPublishedAt": 1791898500000,
+      "latestPublishedAt": 1791898500000,
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
+    }
   },
   {
     "id": "item_e7bb9c6b62e50398",
@@ -948,6 +933,7 @@
       "정몽규",
       "축구협회",
       "축협",
+      "국정 감사",
       "감사"
     ],
     "discoveryQueries": [
@@ -957,13 +943,15 @@
       "대한축구협회",
       "축구협회 감사"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "public-oversight"
+    ],
     "personTags": [
       "person_chung_mong_gyu"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 16,
+    "relevanceScore": 20,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급",
@@ -990,7 +978,7 @@
     "id": "item_9f84eb51a4eb005f",
     "type": "news",
     "title": "'손흥민vs96라인' 갈등설에 이강인까지 불똥...결국 칼 빼든 KFA \"악의적...",
-    "summary": "황인범이 취재진 앞에서 직접 \"은퇴는 아니다\"라고 해명 했음에도 불구하고, 자정이 넘은 시각 현영민 전력강화위원장과의 면담 사실이 알려졌고, 내부적인 갈등설까지 떠오르며 논란은 더욱 거세졌다. 이후 온라인상에서는...",
+    "summary": "황인범이 취재진 앞에서 직접 \"은퇴는 아니다\"라고 해명했음에도 불구하고, 자정이 넘은 시각 현영민 전력강화위원장과의 면담 사실이 알려졌고, 내부적인 갈등설까지 떠오르며 논란은 더욱 거세졌다. 이후 온라인상에서는...",
     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=99208",
     "originalUrl": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=99208",
     "publisher": "fourfourtwo.co.kr",
@@ -1033,8 +1021,8 @@
       ],
       "earliestPublishedAt": 1791888900000,
       "latestPublishedAt": 1791888900000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1731,11 +1719,13 @@
     "publishedAt": "2026-10-13T09:04:00.000Z",
     "collectedAt": "2026-10-13T12:11:33.100Z",
     "matchedKeywords": [
+      "국감",
       "대한축구협회",
       "축구협회장",
-      "감사",
+      "국정 감사",
       "정몽규",
-      "사퇴"
+      "사퇴",
+      "감사"
     ],
     "discoveryQueries": [
       "\"정몽규\" 감사",
@@ -1751,16 +1741,15 @@
       "축구협회장"
     ],
     "issueTags": [
-      "election",
-      "mcst-audit"
+      "public-oversight",
+      "election"
     ],
     "personTags": [
       "person_chung_mong_gyu"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 21,
-    "relevanceTier": "secondary",
+    "relevanceScore": 31,
     "labels": [
       "인물 언급",
       "감사 키워드 포함"
@@ -1786,7 +1775,7 @@
     "id": "item_879d9f6d82630226",
     "type": "news",
     "title": "축구국가대표팀 내 갈등 의혹에 이강인 거론되자 소속사 강경 대응 예고...",
-    "summary": "이들은 우즈벡전 직후 현영민 대한축구협회 국가대표 전력강화위원장과 면담을 가졌다. 이후 이들이 주장... 선수들의 일상을 자의적으로 해석한 영상들이 계속 등장하자 이강인 측은 해명 과 함께 법적 대응을 시사했다....",
+    "summary": "이들은 우즈벡전 직후 현영민 대한축구협회 국가대표 전력강화위원장과 면담을 가졌다. 이후 이들이 주장... 선수들의 일상을 자의적으로 해석한 영상들이 계속 등장하자 이강인 측은 해명과 함께 법적 대응을 시사했다....",
     "url": "https://sports.donga.com/sports/article/all/20261013/134833207/1",
     "originalUrl": "https://sports.donga.com/sports/article/all/20261013/134833207/1",
     "publisher": "sports.donga.com",
@@ -1829,8 +1818,8 @@
       ],
       "earliestPublishedAt": 1791882060000,
       "latestPublishedAt": 1791882060000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -3021,8 +3010,7 @@
     "publishedAt": "2026-10-13T06:10:00.000Z",
     "collectedAt": "2026-10-13T12:11:33.100Z",
     "matchedKeywords": [
-      "대한 축구협회",
-      "감사"
+      "대한 축구협회"
     ],
     "discoveryQueries": [
       "축구협회 감사"
@@ -3031,11 +3019,9 @@
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 8,
+    "relevanceScore": 6,
     "relevanceTier": "secondary",
-    "labels": [
-      "감사 키워드 포함"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -3108,8 +3094,7 @@
       "대표팀 감독",
       "감독",
       "감독직",
-      "홍명보",
-      "감사"
+      "홍명보"
     ],
     "discoveryQueries": [
       "\"홍명보\" 감사"
@@ -3122,11 +3107,10 @@
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 9,
+    "relevanceScore": 7,
     "relevanceTier": "secondary",
     "labels": [
-      "인물 언급",
-      "감사 키워드 포함"
+      "인물 언급"
     ],
     "dedupeState": {
       "version": 1,
@@ -3225,52 +3209,6 @@
       "latestPublishedAt": 1791868800000,
       "representativeCollectedAt": 1792045671206,
       "latestCollectedAt": 1792045671206
-    }
-  },
-  {
-    "id": "item_e2ae6be5c72fe67d",
-    "type": "news",
-    "title": "이강인 콕 집어 “차원이 다른 재능”…극찬 쏟아낸 ‘한국 축구 레전드...",
-    "summary": "한국 축구의 전설 박지성 이 이강인(아틀레티코 마드리드)을 향해 강한 기대감을 드러냈다. 어린 시절 처음... 먼저 대한민국 축구를 아끼고 응원해 주시는 모든 분들께 감사 의 말씀을 드립니다. 최근 온라인을 중심으로...",
-    "url": "https://www.wikitree.co.kr/articles/1165822",
-    "originalUrl": "https://www.wikitree.co.kr/articles/1165822",
-    "publisher": "wikitree.co.kr",
-    "publishedAt": "2026-10-13T04:52:00.000Z",
-    "collectedAt": "2026-10-13T12:11:33.100Z",
-    "matchedKeywords": [
-      "박지성",
-      "감사"
-    ],
-    "discoveryQueries": [
-      "\"박지성\" 감사"
-    ],
-    "issueTags": [],
-    "personTags": [
-      "person_park_ji_sung"
-    ],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 5,
-    "relevanceTier": "secondary",
-    "labels": [
-      "인물 언급",
-      "감사 키워드 포함"
-    ],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.wikitree.co.kr/articles/1165822"
-      ],
-      "stories": [
-        "news|news|이강인 콕 집어 “차원이 다른 재능”…극찬 쏟아낸 ‘한국 축구 레전드...|wikitree.co.kr|2026-10-13T04:52:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|이강인 콕 집어 “차원이 다른 재능”…극찬 쏟아낸 ‘한국 축구 레전드...|wikitree.co.kr"
-      ],
-      "earliestPublishedAt": 1791867120000,
-      "latestPublishedAt": 1791867120000,
-      "representativeCollectedAt": 1794275178340,
-      "latestCollectedAt": 1794275178340
     }
   },
   {

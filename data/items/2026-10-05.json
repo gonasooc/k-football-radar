@@ -95,6 +95,8 @@
     "collectedAt": "2026-10-05T22:55:22.241Z",
     "matchedKeywords": [
       "대한축구협회",
+      "감독",
+      "계약",
       "홍명보",
       "사퇴"
     ],
@@ -103,13 +105,15 @@
       "\"홍명보\" 축구협회",
       "대한축구협회"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [
       "person_hong_myung_bo"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 11,
+    "relevanceScore": 15,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -763,8 +767,7 @@
     "publishedAt": "2026-10-05T04:15:00.000Z",
     "collectedAt": "2026-10-05T07:41:41.789Z",
     "matchedKeywords": [
-      "대한 축구협회",
-      "감사"
+      "대한 축구협회"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -774,11 +777,9 @@
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 8,
+    "relevanceScore": 6,
     "relevanceTier": "secondary",
-    "labels": [
-      "감사 키워드 포함"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -947,8 +948,7 @@
     "publishedAt": "2026-10-05T01:49:00.000Z",
     "collectedAt": "2026-10-05T07:41:41.789Z",
     "matchedKeywords": [
-      "축구협회",
-      "감사"
+      "축구협회"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -958,10 +958,8 @@
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 12,
-    "labels": [
-      "감사 키워드 포함"
-    ],
+    "relevanceScore": 10,
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [

@@ -179,7 +179,8 @@
       "집행부",
       "감독 선임",
       "감독",
-      "선임"
+      "선임",
+      "계약"
     ],
     "discoveryQueries": [
       "\"정몽규\" 대한축구협회",
@@ -242,8 +243,7 @@
     "matchedKeywords": [
       "대한축구협회",
       "축구협회장",
-      "대한축구협회장",
-      "감사"
+      "대한축구협회장"
     ],
     "discoveryQueries": [
       "\"이용수\" 감사",
@@ -256,11 +256,9 @@
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 12,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": [
-      "감사 키워드 포함"
-    ],
+    "labels": [],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -512,6 +510,7 @@
       "감독",
       "사령탑",
       "선임",
+      "공개 채용",
       "홍명보"
     ],
     "discoveryQueries": [
@@ -879,63 +878,6 @@
     }
   },
   {
-    "id": "item_1e35abded644ec27",
-    "type": "news",
-    "title": "이석재 경기도축구협회장, 경기도체육회장 선거 출마와 5대 공약 제시",
-    "summary": "2013년 경기도 축구협회 장에 취임한 이석재 회장은 2025년 4선에 성공해 임기를 이어왔다. 경기도체육회장 선거는 다음 달 3~4일 후보 자 등록 을 거쳐 16일 선거인단이 참여한 가운데 투표를 실시한다. 시·군체육회장 선거는...",
-    "url": "https://www.m-i.kr/news/articleView.html?idxno=2024095",
-    "originalUrl": "https://www.m-i.kr/news/articleView.html?idxno=2024095",
-    "publisher": "m-i.kr",
-    "publishedAt": "2026-11-26T12:04:00.000Z",
-    "collectedAt": "2026-11-26T13:11:12.084Z",
-    "matchedKeywords": [
-      "회장 선거",
-      "이석재",
-      "선거인단",
-      "선거인"
-    ],
-    "discoveryQueries": [
-      "대한축구협회",
-      "대한축구협회장",
-      "축구협회 부회장",
-      "축구협회 선거인",
-      "축구협회 선거인단",
-      "축구협회 회장 선거",
-      "축구협회 후보 등록",
-      "축구협회장"
-    ],
-    "issueTags": [
-      "election",
-      "electoral-college"
-    ],
-    "personTags": [
-      "person_lee_seok_jae"
-    ],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 31,
-    "labels": [
-      "인물 언급",
-      "선거 키워드 포함"
-    ],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.m-i.kr/news/articleView.html?idxno=2024095"
-      ],
-      "stories": [
-        "news|news|이석재 경기도축구협회장, 경기도체육회장 선거 출마와 5대 공약 제시|m-i.kr|2026-11-26T12:04:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|이석재 경기도축구협회장, 경기도체육회장 선거 출마와 5대 공약 제시|m-i.kr"
-      ],
-      "earliestPublishedAt": 1795694640000,
-      "latestPublishedAt": 1795694640000,
-      "representativeCollectedAt": 1796685501235,
-      "latestCollectedAt": 1796685501235
-    }
-  },
-  {
     "id": "item_e371d5662611bb9e",
     "type": "news",
     "title": "\"대표팀 감독으로 가시면 어떡하죠\" 수원 팬의 걱정 섞인 질문, 이정효...",
@@ -1179,58 +1121,6 @@
       ],
       "earliestPublishedAt": 1795688760000,
       "latestPublishedAt": 1795688760000,
-      "representativeCollectedAt": 1795753977671,
-      "latestCollectedAt": 1795753977671
-    }
-  },
-  {
-    "id": "item_8baaaa4dd15d4b82",
-    "type": "news",
-    "title": "이석재 경기도체육회장 출사표… “한 명의 스타 아닌 원팀 만들것”",
-    "summary": "선수촌 건립·재정 안정화 등 공약 내걸어 “가장 먼저 체육 현장에 나가겠습니다.” 이석재 경기도 축구협회장 이 민선 3기 경기도체육회장 선거 출마를 공식 선언했다. 이 회장은 26일 경기도의회 브리핑룸에서 출마...",
-    "url": "https://www.kyeongin.com/article/1775488",
-    "originalUrl": "https://www.kyeongin.com/article/1775488",
-    "publisher": "kyeongin.com",
-    "publishedAt": "2026-11-26T10:20:00.000Z",
-    "collectedAt": "2026-11-26T13:11:12.084Z",
-    "matchedKeywords": [
-      "회장 선거",
-      "이석재"
-    ],
-    "discoveryQueries": [
-      "대한축구협회",
-      "대한축구협회 지도자 제도",
-      "대한축구협회장",
-      "축구협회 부회장",
-      "축구협회 회장 선거",
-      "축구협회장"
-    ],
-    "issueTags": [
-      "election"
-    ],
-    "personTags": [
-      "person_lee_seok_jae"
-    ],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 7,
-    "relevanceTier": "secondary",
-    "labels": [
-      "인물 언급"
-    ],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.kyeongin.com/article/1775488"
-      ],
-      "stories": [
-        "news|news|이석재 경기도체육회장 출사표… “한 명의 스타 아닌 원팀 만들것”|kyeongin.com|2026-11-26T10:20:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|이석재 경기도체육회장 출사표… “한 명의 스타 아닌 원팀 만들것”|kyeongin.com"
-      ],
-      "earliestPublishedAt": 1795688400000,
-      "latestPublishedAt": 1795688400000,
       "representativeCollectedAt": 1795753977671,
       "latestCollectedAt": 1795753977671
     }
@@ -1968,7 +1858,7 @@
     "id": "item_b058a0ed4cae5c18",
     "type": "news",
     "title": "유승민 회장 ‘축구협회 관리단체 지정 검토’ 발언의 위험성 [김창금의...",
-    "summary": "각급 대표팀의 월드컵 예선이나 유소년 국제교류, 프로 선수 이적 등 주요 업무도 정지된다. 관리단체 지정을 위한 절차에서도 난제가 있다. 대한 체육회는 축구협회 를 관리단체로 지정할 경우 국제기구인 피파에 사전에...",
+    "summary": "각급 대표팀의 월드컵 예선이나 유소년 국제교류, 프로 선수 이적 등 주요 업무도 정지된다. 관리단체 지정을 위한 절차에서도 난제가 있다. 대한체육회는 축구협회를 관리단체로 지정할 경우 국제기구인 피파에 사전에...",
     "url": "https://www.hani.co.kr/arti/sports/soccer/1289283.html",
     "originalUrl": "https://www.hani.co.kr/arti/sports/soccer/1289283.html",
     "publisher": "hani.co.kr",
@@ -2012,8 +1902,8 @@
       ],
       "earliestPublishedAt": 1795678320000,
       "latestPublishedAt": 1795678320000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -2044,7 +1934,7 @@
     "id": "item_eceb3050936495b8",
     "type": "news",
     "title": "강유정 “한중 문화교류, 석자 얼음이 녹기 시작했다”",
-    "summary": "월드컵 조별 탈락 사태에서 비롯된 대한축구협회 회장 선거 에 대해선 “중요한 요소 중 하나가 공정성”... 문제와 이임생 전 기술총괄이사의 전력강화위원회 업무 관여 등을 지적하며 정몽규 전 회장과 홍명보 감독 선임...",
+    "summary": "월드컵 조별 탈락 사태에서 비롯된 대한축구협회 회장 선거에 대해선 “중요한 요소 중 하나가 공정성”... 문제와 이임생 전 기술총괄이사의 전력강화위원회 업무 관여 등을 지적하며 정몽규 전 회장과 홍명보 감독 선임...",
     "url": "https://www.donga.com/news/Politics/article/all/20261126/135097081/2",
     "originalUrl": "https://www.donga.com/news/Politics/article/all/20261126/135097081/2",
     "publisher": "donga.com",
@@ -2109,8 +1999,8 @@
       ],
       "earliestPublishedAt": 1795677600000,
       "latestPublishedAt": 1795677600000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -2230,53 +2120,6 @@
     "labels": []
   },
   {
-    "id": "item_8a6963de92284f1e",
-    "type": "news",
-    "title": "이석재 경기도축구협회장, 민선 3기 경기도체육회장 선거 출마 공식 선...",
-    "summary": "기호일보, KIHOILBO 이석재 경기도 축구협회 장이 26일 경기도의회 브리핑룸에서 기자회견을 열고 민선 3기 경기도체육 회장 선거 출마를 공식 발표했다. <이세용기자> 이석재 경기도 축구협회 장이 26일 경기도의회...",
-    "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042270",
-    "originalUrl": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042270",
-    "publisher": "kihoilbo.co.kr",
-    "publishedAt": "2026-11-26T06:58:00.000Z",
-    "collectedAt": "2026-11-26T13:11:12.084Z",
-    "matchedKeywords": [
-      "회장 선거",
-      "이석재"
-    ],
-    "discoveryQueries": [
-      "축구협회 회장 선거",
-      "축구협회장"
-    ],
-    "issueTags": [
-      "election"
-    ],
-    "personTags": [
-      "person_lee_seok_jae"
-    ],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 25,
-    "labels": [
-      "인물 언급"
-    ],
-    "dedupeState": {
-      "version": 1,
-      "urls": [
-        "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042270"
-      ],
-      "stories": [
-        "news|news|이석재 경기도축구협회장, 민선 3기 경기도체육회장 선거 출마 공식 선...|kihoilbo.co.kr|2026-11-26T06:58:00.000Z"
-      ],
-      "nearKeys": [
-        "news|news|이석재 경기도축구협회장, 민선 3기 경기도체육회장 선거 출마 공식 선...|kihoilbo.co.kr"
-      ],
-      "earliestPublishedAt": 1795676280000,
-      "latestPublishedAt": 1795676280000,
-      "representativeCollectedAt": 1795753977671,
-      "latestCollectedAt": 1795753977671
-    }
-  },
-  {
     "id": "item_09f230a7d48e42a7",
     "type": "news",
     "title": "‘첫 출근’ 강유정 문체부 장관 후보자 “한중 문화교류 민관 합동 조...",
@@ -2305,14 +2148,14 @@
     "id": "item_7ab5c75da91328ed",
     "type": "news",
     "title": "강유정 “국민이 문화정책 체감할 수 있도록…이재명 정부는 2배속”<전...",
-    "summary": "강유정 문화체육관광부 장관 후보자가 최우선 현안으로 “국민이 체감할 수 있는 문화 정책”을 꼽았다. 현재... ■ (기타)대한 축구협회 회장 선출 문제는. △ 가장, 대한민국 사회에서 중요한 요소 중 하나가 공정성이라고...",
+    "summary": "강유정 문화체육관광부 장관 후보자가 최우선 현안으로 “국민이 체감할 수 있는 문화정책”을 꼽았다. 현재... ■ (기타)대한축구협회 회장 선출 문제는. △ 가장, 대한민국 사회에서 중요한 요소 중 하나가 공정성이라고...",
     "url": "https://www.sedaily.com/article/20119402?ref=naver",
     "originalUrl": "https://www.sedaily.com/article/20119402?ref=naver",
     "publisher": "sedaily.com",
     "publishedAt": "2026-11-26T06:30:00.000Z",
     "collectedAt": "2026-11-26T13:11:12.084Z",
     "matchedKeywords": [
-      "대한 축구협회"
+      "대한축구협회"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -2344,8 +2187,8 @@
       ],
       "earliestPublishedAt": 1795674600000,
       "latestPublishedAt": 1795674600000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -2588,7 +2431,8 @@
       "집행부",
       "감독 선임",
       "감독",
-      "선임"
+      "선임",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",

@@ -165,7 +165,8 @@
       "홍명보",
       "대한 축구협회",
       "감독",
-      "선임"
+      "선임",
+      "공개 채용"
     ],
     "discoveryQueries": [
       "\"홍명보\" 대한축구협회",
@@ -502,7 +503,7 @@
     "id": "item_4d73b5f7bf57fa8e",
     "type": "news",
     "title": "모레노 계약 만료 이틀 앞두고…전력강화위, 두 번째 평가회 진행",
-    "summary": "▲ 로베르트 모레노 임시 감독 대한축구협회 전력 강화위원회(위원장 현영민 ·이하 전강위)가 로베르트... 회장 선거 가 FIFA의 제동으로 기약 없이 연기되며 혼란을 최소화하기 위해선 현 집행부의 결단이 필요하다는...",
+    "summary": "▲ 로베르트 모레노 임시 감독 대한축구협회 전력 강화위원회(위원장 현영민·이하 전강위)가 로베르트... 회장 선거가 FIFA의 제동으로 기약 없이 연기되며 혼란을 최소화하기 위해선 현 집행부의 결단이 필요하다는...",
     "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008863358&plink=ORI",
     "originalUrl": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008863358&plink=ORI",
     "publisher": "news.sbs.co.kr",
@@ -544,8 +545,8 @@
       ],
       "earliestPublishedAt": 1795593900000,
       "latestPublishedAt": 1795593900000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -613,6 +614,10 @@
     "collectedAt": "2026-11-29T03:17:05.302Z",
     "matchedKeywords": [
       "대한축구협회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약",
       "현영민"
     ],
     "discoveryQueries": [
@@ -623,13 +628,15 @@
       "축구협회 이사회",
       "축구협회 집행부"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [
       "person_hyun_young_min"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 9,
+    "relevanceScore": 13,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -655,7 +662,7 @@
     "id": "item_55f36e910ca2a470",
     "type": "news",
     "title": "‘6경기 3승’ 모레노 감독의 운명은⋯축구협회, 오늘 두 번째 평가회",
-    "summary": "축구협회 전력강화위원회(전강위)는 25일 오후 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고... 축구협회장 보궐 선거 가 미뤄진 점도 변수다. 회장 대행 체제로 운영되는 현 집행부가 정식 감독 선임까지...",
+    "summary": "축구협회 전력강화위원회(전강위)는 25일 오후 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고... 축구협회장 보궐선거가 미뤄진 점도 변수다. 회장 대행 체제로 운영되는 현 집행부가 정식 감독 선임까지...",
     "url": "https://www.etoday.co.kr/news/view/2652901",
     "originalUrl": "https://www.etoday.co.kr/news/view/2652901",
     "publisher": "etoday.co.kr",
@@ -710,8 +717,8 @@
       ],
       "earliestPublishedAt": 1795589520000,
       "latestPublishedAt": 1795589520000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -773,13 +780,17 @@
     "id": "item_20391519a44d5200",
     "type": "news",
     "title": "'27일 계약 만료' 모레노 감독, 거취는 어떻게...전력강화위원회, 25일 2...",
-    "summary": "대한축구협회 전력강화위원회는 25일 서울 모처에서 현영민 위원장 주재로 비공개 회의를 열고 모레노 감독... 여기에 축구협회장 보궐 선거 의 연내 개최마저 무산되면서 현 집행부가 대표팀 감독의 장기적인 거취를...",
+    "summary": "대한축구협회 전력강화위원회는 25일 서울 모처에서 현영민 위원장 주재로 비공개 회의를 열고 모레노 감독... 여기에 축구협회장 보궐선거의 연내 개최마저 무산되면서 현 집행부가 대표팀 감독의 장기적인 거취를...",
     "url": "http://www.osen.co.kr/article/G1112914774",
     "originalUrl": "http://www.osen.co.kr/article/G1112914774",
     "publisher": "osen.co.kr",
     "publishedAt": "2026-11-25T06:09:00.000Z",
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약",
       "대한축구협회",
       "축구협회장",
       "집행부",
@@ -803,6 +814,7 @@
       "축구협회장"
     ],
     "issueTags": [
+      "coach-appointment",
       "election",
       "kfa-executives"
     ],
@@ -811,8 +823,7 @@
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 17,
-    "relevanceTier": "secondary",
+    "relevanceScore": 27,
     "labels": [
       "인물 언급"
     ],
@@ -829,8 +840,8 @@
       ],
       "earliestPublishedAt": 1795586940000,
       "latestPublishedAt": 1795586940000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -890,7 +901,7 @@
     "id": "item_be2927b8f3b827f8",
     "type": "news",
     "title": "모레노 감독 2차 평가 돌입…재계약 여부 '안갯속'",
-    "summary": "전강위는 25일 오후 서울 모처에서 현영민 위원장 주재로 비공개 2차 평가 회의를 열고 모레노 감독이... 여기에 대한축구협회장 보궐 선거 마저 연내 개최가 무산되면서 회장 대행 체제인 현 집행부가 중대 결정을...",
+    "summary": "전강위는 25일 오후 서울 모처에서 현영민 위원장 주재로 비공개 2차 평가 회의를 열고 모레노 감독이... 여기에 대한축구협회장 보궐선거마저 연내 개최가 무산되면서 회장 대행 체제인 현 집행부가 중대 결정을...",
     "url": "https://www.hidomin.com/news/articleView.html?idxno=730968",
     "originalUrl": "https://www.hidomin.com/news/articleView.html?idxno=730968",
     "publisher": "hidomin.com",
@@ -947,8 +958,8 @@
       ],
       "earliestPublishedAt": 1795586160000,
       "latestPublishedAt": 1795586160000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1095,22 +1106,25 @@
     "id": "item_978ee105b66ba00f",
     "type": "news",
     "title": "'10년간 혈세 1조 투입' 시민구단, 방만 경영에… K리그 공식 사과",
-    "summary": "감사 원은 파주와 용인 등 4개 지자체와 대한 축구협회 를 대상으로 공적 재원 투입의 적정성을 따지는 예비 감사 에 나선 것으로 전해졌습니다. 이러한 사태에 대해 K리그를 주관하는 한국프로 축구 연맹은 공식...",
+    "summary": "감사원은 파주와 용인 등 4개 지자체와 대한축구협회를 대상으로 공적 재원 투입의 적정성을 따지는 예비감사에 나선 것으로 전해졌습니다. 이러한 사태에 대해 K리그를 주관하는 한국프로축구연맹은 공식...",
     "url": "https://news.jtbc.co.kr/article/NB12329750?influxDiv=NAVER",
     "originalUrl": "https://news.jtbc.co.kr/article/NB12329750?influxDiv=NAVER",
     "publisher": "news.jtbc.co.kr",
     "publishedAt": "2026-11-25T05:25:00.000Z",
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
+      "한국프로축구연맹",
+      "감사원",
       "감사"
     ],
     "discoveryQueries": [
+      "감사원 축구협회",
       "대한축구협회",
       "축구협회 감사"
     ],
     "issueTags": [
-      "mcst-audit"
+      "public-oversight"
     ],
     "personTags": [],
     "sourceType": "news",
@@ -1133,8 +1147,8 @@
       ],
       "earliestPublishedAt": 1795584300000,
       "latestPublishedAt": 1795584300000,
-      "representativeCollectedAt": 1796048947454,
-      "latestCollectedAt": 1796048947454
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1149,6 +1163,8 @@
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
       "대한축구협회",
+      "감독",
+      "계약",
       "현영민"
     ],
     "discoveryQueries": [
@@ -1162,14 +1178,15 @@
       "축구협회 이사회",
       "축구협회 집행부"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [
       "person_hyun_young_min"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 29,
-    "relevanceTier": "secondary",
+    "relevanceScore": 43,
     "labels": [
       "인물 언급"
     ],
@@ -1244,7 +1261,7 @@
     "id": "item_c1058f6672a1387d",
     "type": "news",
     "title": "'韓 대표팀 임시 감독 끝' 모레노, 드디어 거취 결정된다... '계약 만료 ...",
-    "summary": "대한축구협회 전력강화위원회는 25일 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고 스페인... 여기에 대한축구협회장 보궐 선거 마저 연내 개최가 무산되면서, 임시 감독 체제를 연장하기보다 차기 집행부...",
+    "summary": "대한축구협회 전력강화위원회는 25일 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고 스페인... 여기에 대한축구협회장 보궐선거마저 연내 개최가 무산되면서, 임시 감독 체제를 연장하기보다 차기 집행부...",
     "url": "https://www.starnewskorea.com/sports/2026/11/25/2026112513441478976",
     "originalUrl": "https://www.starnewskorea.com/sports/2026/11/25/2026112513441478976",
     "publisher": "starnewskorea.com",
@@ -1300,8 +1317,8 @@
       ],
       "earliestPublishedAt": 1795582920000,
       "latestPublishedAt": 1795582920000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1316,6 +1333,10 @@
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
       "대한 축구협회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약",
       "현영민",
       "현영민 위원장"
     ],
@@ -1331,13 +1352,15 @@
       "축구협회 집행부",
       "축구협회 회장 선거"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [
       "person_hyun_young_min"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 9,
+    "relevanceScore": 13,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -1363,7 +1386,7 @@
     "id": "item_8cea4a2015f3f980",
     "type": "news",
     "title": "\"방대한 자료까지 제출했다\" 모레노 운명의 날… KFA 전강위, 오늘 비공...",
-    "summary": "대한축구협회(KFA) 전력강화위원회(전강위)는 25일 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고... 여기에 대한축구협회장 보궐 선거 마저 연내 개최가 무산돼, 차기 집행부가 정식 사령탑을 선임해야 한다는...",
+    "summary": "대한축구협회(KFA) 전력강화위원회(전강위)는 25일 현영민 위원장 주재로 서울 모처에서 비공개 회의를 열고... 여기에 대한축구협회장 보궐 선거마저 연내 개최가 무산돼, 차기 집행부가 정식 사령탑을 선임해야 한다는...",
     "url": "https://www.fnnews.com/news/202611251151458137",
     "originalUrl": "https://www.fnnews.com/news/202611251151458137",
     "publisher": "fnnews.com",
@@ -1422,8 +1445,8 @@
       ],
       "earliestPublishedAt": 1795575180000,
       "latestPublishedAt": 1795575180000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1440,7 +1463,8 @@
       "대한 축구협회",
       "회장 선거",
       "감독",
-      "차기"
+      "차기",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -1487,7 +1511,7 @@
     "id": "item_e97d773ef23221a2",
     "type": "news",
     "title": "3선 자격 얻고 물러난 이원성…행감 논란 속 경기도체육회장 선거 임박",
-    "summary": "선수· 지도자 등을 잇는 통합 플랫폼을 구축하겠다고 밝혔다. 재원 확보와 현장 의견을 정책으로... 그는 최근 인터뷰에서 대한축구협회 장 도전 대신 경기도체육회장 선거에 나서기로 방향을 정했다고 밝혔다. 도를 비롯해...",
+    "summary": "선수·지도자 등을 잇는 통합 플랫폼을 구축하겠다고 밝혔다. 재원 확보와 현장 의견을 정책으로... 그는 최근 인터뷰에서 대한축구협회장 도전 대신 경기도체육회장 선거에 나서기로 방향을 정했다고 밝혔다. 도를 비롯해...",
     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904344",
     "originalUrl": "https://www.newsworks.co.kr/news/articleView.html?idxno=904344",
     "publisher": "newsworks.co.kr",
@@ -1495,7 +1519,9 @@
     "collectedAt": "2026-12-06T18:16:26.631Z",
     "matchedKeywords": [
       "회장 선거",
-      "대한축구협회"
+      "대한축구협회",
+      "축구협회장",
+      "대한축구협회장"
     ],
     "discoveryQueries": [
       "대한축구협회 지도자 자격"
@@ -1522,8 +1548,8 @@
       ],
       "earliestPublishedAt": 1795574520000,
       "latestPublishedAt": 1795574520000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -1655,6 +1681,9 @@
     "collectedAt": "2026-11-25T10:29:56.290Z",
     "matchedKeywords": [
       "축구협회",
+      "전력강화위원회",
+      "전력강화위원",
+      "계약",
       "대한 축구협회"
     ],
     "discoveryQueries": [
@@ -1662,11 +1691,13 @@
       "축구협회 감사",
       "축구협회 이사회"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 16,
+    "relevanceScore": 26,
     "labels": [],
     "dedupeState": {
       "version": 1,
@@ -1784,8 +1815,8 @@
       ],
       "earliestPublishedAt": 1795570320000,
       "latestPublishedAt": 1795570320000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {

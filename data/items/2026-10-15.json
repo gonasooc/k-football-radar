@@ -1039,6 +1039,7 @@
     "matchedKeywords": [
       "대한 축구협회",
       "KFA",
+      "국회 청문회",
       "청문회"
     ],
     "discoveryQueries": [
@@ -1048,11 +1049,13 @@
       "축구협회 해명",
       "KFA"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "public-oversight"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 8,
+    "relevanceScore": 12,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1326,7 +1329,7 @@
     "id": "item_9e9e88675cdb5e99",
     "type": "news",
     "title": "\"거기는 끼지 마시고 좀 아침부터\" 청문회 뒤흔든 문진희 전 심판위원장...",
-    "summary": "김승희 대한축구협회 전무이사와 전태은 여주FC 관계자 등도 참고인으로 채택됐다. 문진희 전 대한축구협회... 지난해 축구협회장 선거 당시 선거 원 자격이 없음에도 정몽규 전 회장의 당선을 도왔다는 지적에 “그때 아무...",
+    "summary": "김승희 대한축구협회 전무이사와 전태은 여주FC 관계자 등도 참고인으로 채택됐다. 문진희 전 대한축구협회... 지난해 축구협회장 선거 당시 선거원 자격이 없음에도 정몽규 전 회장의 당선을 도왔다는 지적에 “그때 아무...",
     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/a/blt7a3a06d12235add5",
     "originalUrl": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/a/blt7a3a06d12235add5",
     "publisher": "goal.com",
@@ -1392,8 +1395,8 @@
       ],
       "earliestPublishedAt": 1792030680000,
       "latestPublishedAt": 1792030680000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {

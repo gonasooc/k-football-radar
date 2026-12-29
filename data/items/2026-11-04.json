@@ -877,7 +877,8 @@
       "대한 축구협회",
       "집행부",
       "감독",
-      "선임"
+      "선임",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -1512,6 +1513,7 @@
       "감독",
       "선임",
       "차기",
+      "계약",
       "정몽규"
     ],
     "discoveryQueries": [
@@ -1909,7 +1911,8 @@
       "감독 선임",
       "감독",
       "선임",
-      "거론"
+      "거론",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -2516,10 +2519,11 @@
     "publishedAt": "2026-11-04T01:06:00.000Z",
     "collectedAt": "2026-11-04T01:39:56.021Z",
     "matchedKeywords": [
+      "감독",
+      "계약",
       "대한축구협회",
       "축구협회장",
       "대한축구협회장",
-      "감독",
       "차기"
     ],
     "discoveryQueries": [
@@ -2532,14 +2536,13 @@
       "축구협회장"
     ],
     "issueTags": [
-      "election",
-      "coach-appointment"
+      "coach-appointment",
+      "election"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 14,
-    "relevanceTier": "secondary",
+    "relevanceScore": 24,
     "labels": [],
     "dedupeState": {
       "version": 1,
@@ -2557,28 +2560,6 @@
       "representativeCollectedAt": 1794078193175,
       "latestCollectedAt": 1794078193175
     }
-  },
-  {
-    "id": "item_3517a675554421fa",
-    "type": "news",
-    "title": "나홍진 ‘호프’, 프랑스서 韓 영화 오프닝 1위…청룡 최다 후보까지 ‘...",
-    "summary": "감독 상 역시 나홍진 감독 을 비롯해 연상호, 윤가은, 장항준, 허진호 감독 이 후보 에 이름을 올렸다. ‘호프’는 비무장지대에 자리한 호포항 출장소장 범석이 마을에 호랑이가 나타났다는 소식을 접한 뒤 믿기 어려운...",
-    "url": "http://www.celuvmedia.com/article.php?aid=1793752166530319011",
-    "originalUrl": "http://www.celuvmedia.com/article.php?aid=1793752166530319011",
-    "publisher": "celuvmedia.com",
-    "publishedAt": "2026-11-04T00:48:00.000Z",
-    "collectedAt": "2026-11-04T01:39:56.021Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "감독 후보"
-    ],
-    "issueTags": [],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 0,
-    "relevanceTier": "secondary",
-    "labels": []
   },
   {
     "id": "item_40072478488afbab",

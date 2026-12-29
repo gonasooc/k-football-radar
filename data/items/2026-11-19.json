@@ -267,7 +267,11 @@
     "collectedAt": "2026-11-20T02:37:15.657Z",
     "matchedKeywords": [
       "대한축구협회",
-      "KFA"
+      "KFA",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독 선임",
@@ -276,11 +280,13 @@
       "축구협회 이사회",
       "KFA"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -352,28 +358,6 @@
     }
   },
   {
-    "id": "item_714e44ba1012a42b",
-    "type": "news",
-    "title": "20년 만에 韓 축구 잡았는데 '경질' 가능성…후임으로 과르디올라 거론...",
-    "summary": "이어서 \"지금까지 있었던 일은 중개인을 통한 접촉이 전부이며, 공식 협상이나 사우디아라비아 국가 대표팀 감독 직을 맡아 달라는 제안 단계까지는 이르지 않았다\"라고 이야기했다. 오로비트그는 과르디올라 감독이 당분간...",
-    "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=698826",
-    "originalUrl": "https://www.interfootball.co.kr/news/articleView.html?idxno=698826",
-    "publisher": "interfootball.co.kr",
-    "publishedAt": "2026-11-19T19:40:00.000Z",
-    "collectedAt": "2026-11-19T20:58:57.768Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "대표팀 감독"
-    ],
-    "issueTags": [],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 0,
-    "relevanceTier": "secondary",
-    "labels": []
-  },
-  {
     "id": "item_05ac1065706ca0d3",
     "type": "news",
     "title": "충격 반전! \"韓 대표팀 발전시킬 수 있다\" 자신감 드러낸 모레노 감독, ...",
@@ -388,7 +372,8 @@
       "감독 선임",
       "감독",
       "선임",
-      "관심"
+      "관심",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -507,6 +492,7 @@
       "감독",
       "사령탑",
       "선임",
+      "공개채용",
       "홍명보",
       "감사"
     ],
@@ -797,6 +783,8 @@
     "publishedAt": "2026-11-19T08:27:00.000Z",
     "collectedAt": "2026-11-20T02:37:15.657Z",
     "matchedKeywords": [
+      "감독",
+      "계약",
       "KFA",
       "혁신위원회",
       "축구 혁신"
@@ -812,12 +800,13 @@
       "KFA"
     ],
     "issueTags": [
+      "coach-appointment",
       "innovation-committee"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 20,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -850,8 +839,12 @@
     "matchedKeywords": [
       "대한 축구협회",
       "이사회",
+      "전력강화위원회",
+      "감독",
       "사령탑",
-      "관심"
+      "전력강화위원",
+      "관심",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -940,18 +933,24 @@
     "publishedAt": "2026-11-19T07:22:00.000Z",
     "collectedAt": "2026-11-19T12:10:10.240Z",
     "matchedKeywords": [
-      "대한축구협회"
+      "대한축구협회",
+      "전력강화위원회",
+      "사령탑",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "전력강화위원회",
       "축구협회 감사"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 10,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -983,6 +982,7 @@
     "collectedAt": "2026-11-19T12:10:10.240Z",
     "matchedKeywords": [
       "대한 축구협회",
+      "국정감사",
       "해명",
       "감사",
       "청문회"
@@ -993,11 +993,13 @@
       "축구협회 규정 개정",
       "축구협회 해명"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "public-oversight"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [
       "해명 키워드 포함",
@@ -1163,7 +1165,11 @@
     "collectedAt": "2026-11-19T12:10:10.240Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "대한축구협회",
@@ -1171,12 +1177,13 @@
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1209,6 +1216,8 @@
     "matchedKeywords": [
       "대한 축구협회",
       "집행부",
+      "감독",
+      "공개채용",
       "정몽규",
       "사퇴"
     ],
@@ -1219,14 +1228,15 @@
       "축구협회 집행부"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [
       "person_chung_mong_gyu"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 15,
+    "relevanceScore": 19,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -1419,18 +1429,23 @@
     "collectedAt": "2026-11-19T12:10:10.240Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1462,18 +1477,24 @@
     "collectedAt": "2026-11-19T12:10:10.240Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "전력강화위원회",
+      "감독",
+      "사령탑",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 이사회"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -1601,16 +1622,22 @@
     "publishedAt": "2026-11-19T03:20:00.000Z",
     "collectedAt": "2026-11-19T12:10:10.240Z",
     "matchedKeywords": [
-      "축구협회"
+      "축구협회",
+      "전력강화위원회",
+      "감독",
+      "전력강화위원",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 이사회"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "coach-appointment"
+    ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 3,
+    "relevanceScore": 7,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {

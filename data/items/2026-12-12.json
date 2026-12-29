@@ -3,13 +3,16 @@
     "id": "item_0302eca41de0bb14",
     "type": "news",
     "title": "박한동 한국대학축구연맹 회장 \"대학축구는 한국축구의 든든한 뿌리이자...",
-    "summary": "김승희 대한축구 협회 전무이사, 이석재 경기도 축구협회장 , 양명석 한국여자 축구 연맹 회장, 김현태 대한축구 협회 대회위원장과 각 지역 축구 협회 관계자, 연맹 임원 및 대학 지도자들에게도 깊은 감사의 뜻을 표했다....",
+    "summary": "비롯해 김승희 대한축구협회 전무이사, 이석재 경기도축구협회장, 양명석 한국여자축구연맹 회장, 김현태 대한축구협회 대회위원장과 각 지역 축구협회 관계자, 연맹 임원 및 대학 지도자들에게도 깊은 감사의 뜻을...",
     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780302",
     "originalUrl": "https://www.gukjenews.com/news/articleView.html?idxno=3780302",
     "publisher": "gukjenews.com",
     "publishedAt": "2026-12-12T23:58:00.000Z",
     "collectedAt": "2026-12-13T03:18:36.472Z",
     "matchedKeywords": [
+      "대한축구협회",
+      "축구협회장",
+      "전무",
       "이석재"
     ],
     "discoveryQueries": [
@@ -25,13 +28,16 @@
       "축구협회장",
       "KFA"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "election",
+      "kfa-executives"
+    ],
     "personTags": [
       "person_lee_seok_jae"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 3,
+    "relevanceScore": 17,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -49,37 +55,9 @@
       ],
       "earliestPublishedAt": 1797119880000,
       "latestPublishedAt": 1797119880000,
-      "representativeCollectedAt": 1797881300263,
-      "latestCollectedAt": 1797881300263
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
-  },
-  {
-    "id": "item_11cfcf3c15a8dc3d",
-    "type": "news",
-    "title": "홍명보호와 울산 펑펑 울렸던 '남아공 챔피언' 마멜로디, 세계 정상 향해...",
-    "summary": "이들은 지난 2026 북중미 월드컵에서 홍명보 감독 이 지휘하는 한국 국가 대표팀 을 1-0으로 잡아내는 데 핵심적인 역할을 해냈다. 한국을 대표해 클럽 월드컵에 출전한 울산을 잡아내고, 그 주축 멤버 몇 명이 한국...",
-    "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102215",
-    "originalUrl": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102215",
-    "publisher": "fourfourtwo.co.kr",
-    "publishedAt": "2026-12-12T23:00:00.000Z",
-    "collectedAt": "2026-12-13T03:18:36.472Z",
-    "matchedKeywords": [
-      "홍명보"
-    ],
-    "discoveryQueries": [
-      "대표팀 감독"
-    ],
-    "issueTags": [],
-    "personTags": [
-      "person_hong_myung_bo"
-    ],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 11,
-    "relevanceTier": "secondary",
-    "labels": [
-      "인물 언급"
-    ]
   },
   {
     "id": "item_f78a5011134edf58",
@@ -132,17 +110,19 @@
     "id": "item_1b8a4fdc30e2c972",
     "type": "news",
     "title": "매일 천안으로 출근한 외국인 감독…한국 축구는 모레노를 믿어도 될까",
-    "summary": "대한 축구협회 (KFA)는 지난 12월 2일 이사회를 열고 로베르트 모레노 감독과 코칭스태프의 재계약을 승인했다.... 예정대로라면 아시안컵은 새 집행부 체제에서 치르는 첫 메이저대회다. 모레노 감독은 새 집행부 가 뽑은...",
+    "summary": "대한축구협회(KFA)는 지난 12월 2일 이사회를 열고 로베르트 모레노 감독과 코칭스태프의 재계약을 승인했다.... 예정대로라면 아시안컵은 새 집행부 체제에서 치르는 첫 메이저대회다. 모레노 감독은 새 집행부가 뽑은...",
     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60647",
     "originalUrl": "https://weekly.chosun.com/news/articleView.html?idxno=60647",
     "publisher": "weekly.chosun.com",
     "publishedAt": "2026-12-12T19:00:00.000Z",
     "collectedAt": "2026-12-13T03:18:36.472Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
       "KFA",
       "이사회",
-      "집행부"
+      "집행부",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -155,12 +135,13 @@
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -176,8 +157,8 @@
       ],
       "earliestPublishedAt": 1797102000000,
       "latestPublishedAt": 1797102000000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -227,28 +208,6 @@
     }
   },
   {
-    "id": "item_034aa04bc9ee3cc7",
-    "type": "news",
-    "title": "이호재 별세 / 전도연, 韓 배우 최초 골든글로브 후보 / 뉴진스 해린·혜...",
-    "summary": "7일(현지시간) 발표된 제84회 골든글로브 시상식 후보 명단에서 전도연은 이창동 감독 의 영화 ‘가능한 사랑’으로 영화 드라마 부문 여우주연상 후보 에 이름을 올렸다. ‘가능한 사랑’은 작품상, 여우주연상, 각본상...",
-    "url": "https://www.dailian.co.kr/news/view/1726557/?sc=Naver",
-    "originalUrl": "https://www.dailian.co.kr/news/view/1726557/?sc=Naver",
-    "publisher": "dailian.co.kr",
-    "publishedAt": "2026-12-12T05:00:00.000Z",
-    "collectedAt": "2026-12-12T11:30:30.893Z",
-    "matchedKeywords": [],
-    "discoveryQueries": [
-      "감독 후보"
-    ],
-    "issueTags": [],
-    "personTags": [],
-    "sourceType": "news",
-    "isOfficial": false,
-    "relevanceScore": 0,
-    "relevanceTier": "secondary",
-    "labels": []
-  },
-  {
     "id": "item_193a9c8ffcb14dc2",
     "type": "news",
     "title": "[오피셜] '韓 국가대표팀 임시 감독' 모레노에 정식 감독직 안겨준 로페...",
@@ -290,7 +249,8 @@
       "이사회",
       "감독",
       "사령탑",
-      "선임"
+      "선임",
+      "계약"
     ],
     "discoveryQueries": [
       "축구협회 감독 선임",
@@ -327,7 +287,7 @@
     "id": "item_04569f00b4692181",
     "type": "news",
     "title": "강유정, ‘김어준 방송 이후 1억 후원금’ 지적에 “떳떳한 십시일반”",
-    "summary": "대한축구협회장이던 정몽규 씨에게 질문했던 경험을 공유했다. 그는 대기업 일가 일원인 정씨에게 따져... 정 의원은 “2024년 9월 27일부터 10월 4일까지 8일간 모인 후원금은 3341건 1억 1341만원으로, 선거 가 없는 해...",
+    "summary": "대한축구협회장이던 정몽규씨에게 질문했던 경험을 공유했다. 그는 대기업 일가 일원인 정씨에게 따져... 정 의원은 “2024년 9월 27일부터 10월 4일까지 8일간 모인 후원금은 3341건 1억 1341만원으로, 선거가 없는 해...",
     "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01886006645677864",
     "originalUrl": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01886006645677864",
     "publisher": "edaily.co.kr",
@@ -373,8 +333,8 @@
       ],
       "earliestPublishedAt": 1797041040000,
       "latestPublishedAt": 1797041040000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {

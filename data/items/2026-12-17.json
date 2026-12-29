@@ -14,6 +14,7 @@
       "이사회",
       "감독",
       "선임",
+      "계약",
       "홍명보"
     ],
     "discoveryQueries": [
@@ -61,7 +62,7 @@
     "id": "item_fdb69d28acb3c6b0",
     "type": "news",
     "title": "[2026년 스포츠 10대뉴스①]월드컵 실패·FIFA 제동에 멈춘 축구협회장 ...",
-    "summary": "홍명보 전 축구대표팀 감독은 한국 축구 사상 최초로 두 번째 월드컵 지휘봉을 잡았으나, 48개국으로... 이후 정부 주도의 K-축구 혁신위원회가 선거 제도 개혁안을 내놓았으나, 이를 제3자 개입으로 본 국제축구연맹...",
+    "summary": "홍명보 전 축구대표팀 감독은 한국 축구 사상 최초로 두 번째 월드컵 지휘봉을 잡았으나, 48개국으로... 이후 정부 주도의 K-축구 혁신위원회가 선거제도 개혁안을 내놓았으나, 이를 제3자 개입으로 본 국제축구연맹...",
     "url": "https://www.newsis.com/view/NISX20261217_0003913496",
     "originalUrl": "https://www.newsis.com/view/NISX20261217_0003913496",
     "publisher": "newsis.com",
@@ -115,15 +116,15 @@
       ],
       "earliestPublishedAt": 1797541200000,
       "latestPublishedAt": 1797541200000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_a61e15c06d35b63f",
     "type": "news",
     "title": "“모든 일정을 같이 하면서 지켜본 모레노 감독은…” 두 달간 축구대표...",
-    "summary": "그러면서 “ 현영민 축구협회 전력강화위원장과 같이 다니면서 지속적으로 선수들 생활하는 걸 보고, 같이 선수들 얘기도 들어주면서 의견도 나눴다. 또 제가 선수들을 평가하는 입장이긴 하지만 평가보다는 코칭스태프를...",
+    "summary": "그러면서 “현영민 축구협회 전력강화위원장과 같이 다니면서 지속적으로 선수들 생활하는 걸 보고, 같이 선수들 얘기도 들어주면서 의견도 나눴다. 또 제가 선수들을 평가하는 입장이긴 하지만 평가보다는 코칭스태프를...",
     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/a/blt0730d3922bb4663c",
     "originalUrl": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/a/blt0730d3922bb4663c",
     "publisher": "goal.com",
@@ -161,8 +162,8 @@
       ],
       "earliestPublishedAt": 1797540420000,
       "latestPublishedAt": 1797540420000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -207,6 +208,29 @@
       "representativeCollectedAt": 1798398604528,
       "latestCollectedAt": 1798398604528
     }
+  },
+  {
+    "id": "item_1e6b9fb131f22872",
+    "type": "official",
+    "title": "한국프로축구연맹 2026년도 제5차 이사회 결과",
+    "summary": "한국프로축구연맹 공지사항에서 감지된 공식자료 링크입니다.",
+    "url": "https://www.kleague.com/news_view.do?seq=97059&category=notice&orderBy=seq&viewOption=album&page=1",
+    "originalUrl": "https://www.kleague.com/news_view.do?seq=97059&category=notice&orderBy=seq&viewOption=album&page=1",
+    "publisher": "한국프로축구연맹 공지사항",
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "collectedAt": "2026-12-29T06:43:38.602Z",
+    "matchedKeywords": [
+      "한국프로축구연맹",
+      "이사회"
+    ],
+    "issueTags": [],
+    "personTags": [],
+    "sourceType": "official",
+    "isOfficial": true,
+    "relevanceScore": 50,
+    "labels": [
+      "공식 출처"
+    ]
   },
   {
     "id": "item_4e17795014873c7a",
@@ -266,6 +290,8 @@
       "대한축구협회",
       "KFA",
       "이사회",
+      "사령탑",
+      "계약",
       "홍명보"
     ],
     "discoveryQueries": [
@@ -278,14 +304,15 @@
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [
       "person_hong_myung_bo"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 13,
+    "relevanceScore": 17,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -311,14 +338,17 @@
     "id": "item_71da0b0a872e9c9d",
     "type": "news",
     "title": "'임시직' 꼬리표 뗀 모레노, 활짝 웃으며 입국 \"이제 정식 감독…정말 ...",
-    "summary": "FIFA(국제 축구 연맹)와 아시아 축구 연맹이 대한 축구협회 장 선거 제도 개편 에 제동을 걸면서 선거 자체가 미뤄졌다. 대한 축구협회 장이 없는 상태에서 새 감독 찾기는 난항이었다. 결국 아시안컵이 1년 연기되면서 모레노...",
+    "summary": "FIFA(국제축구연맹)와 아시아축구연맹이 대한축구협회장 선거 제도 개편에 제동을 걸면서 선거 자체가 미뤄졌다. 대한축구협회장이 없는 상태에서 새 감독 찾기는 난항이었다. 결국 아시안컵이 1년 연기되면서 모레노...",
     "url": "https://mhnse.com/news/articleView.html?idxno=1740470",
     "originalUrl": "https://mhnse.com/news/articleView.html?idxno=1740470",
     "publisher": "mhnse.com",
     "publishedAt": "2026-12-17T08:24:00.000Z",
     "collectedAt": "2026-12-17T16:56:54.504Z",
     "matchedKeywords": [
-      "대한 축구협회",
+      "대한축구협회",
+      "축구협회장",
+      "회장 선거",
+      "대한축구협회장",
       "제도 개편"
     ],
     "discoveryQueries": [
@@ -329,12 +359,13 @@
       "KFA"
     ],
     "issueTags": [
+      "election",
       "statute-revision"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
@@ -350,15 +381,15 @@
       ],
       "earliestPublishedAt": 1797495840000,
       "latestPublishedAt": 1797495840000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_a56a9a69767f09b2",
     "type": "news",
     "title": "전남광주 의원 6명, 민주당 '2026 국정감사 우수의원' 선정",
-    "summary": "기준 개편 을 촉구했다. 수산 분야에서는 고수온 피해 양식보험금 신속 지급과 한일어업협정 해결, 전복... 또한 세운4구역 개발 높이 상향 추궁, 트립닷컴 바우처 환불(31억5500만원) 약속 견인, 대한 축구협회 비위 폭로 등...",
+    "summary": "기준 개편을 촉구했다. 수산 분야에서는 고수온 피해 양식보험금 신속 지급과 한일어업협정 해결, 전복... 또한 세운4구역 개발 높이 상향 추궁, 트립닷컴 바우처 환불(31억5500만원) 약속 견인, 대한축구협회 비위 폭로 등...",
     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094728",
     "originalUrl": "https://www.jnilbo.com/news/articleView.html?idxno=90000094728",
     "publisher": "jnilbo.com",
@@ -366,11 +397,12 @@
     "collectedAt": "2026-12-17T21:30:20.945Z",
     "matchedKeywords": [
       "감사",
-      "대한 축구협회"
+      "대한축구협회"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "축구협회 감사",
+      "축구협회 국정감사",
       "축구협회 전무",
       "축구협회 제도 개편"
     ],
@@ -396,8 +428,8 @@
       ],
       "earliestPublishedAt": 1797495120000,
       "latestPublishedAt": 1797495120000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -604,7 +636,7 @@
     "id": "item_fef22f40302a368b",
     "type": "news",
     "title": "대한축구협회의 심판 관련 발표 믿을 만한가? “2026시즌 오심 35건, 57% ...",
-    "summary": "대한 축구협회 가 오심 감소를 발표했다. 대한 축구협회 는 지난 16일 2026 KFA 심판 컨퍼런스를 개최했다. 특히... 지난 10월 국회 문화체육관광위원회는 국정 감사 를 통해 문진희 전 위원장을 증인으로 채택해 관련 사항을...",
+    "summary": "대한축구협회가 오심 감소를 발표했다. 대한축구협회는 지난 16일 2026 KFA 심판 컨퍼런스를 개최했다. 특히... 지난 10월 국회 문화체육관광위원회는 국정감사를 통해 문진희 전 위원장을 증인으로 채택해 관련 사항을...",
     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/a/blt33e5e9d834ca3216",
     "originalUrl": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/a/blt33e5e9d834ca3216",
     "publisher": "goal.com",
@@ -612,13 +644,13 @@
     "collectedAt": "2026-12-17T10:34:57.222Z",
     "matchedKeywords": [
       "대한축구협회",
-      "대한 축구협회",
       "KFA",
       "감사"
     ],
     "discoveryQueries": [
       "대한축구협회",
       "축구협회 감사",
+      "축구협회 국정감사",
       "KFA"
     ],
     "issueTags": [],
@@ -643,15 +675,15 @@
       ],
       "earliestPublishedAt": 1797487440000,
       "latestPublishedAt": 1797487440000,
-      "representativeCollectedAt": 1797621399660,
-      "latestCollectedAt": 1797621399660
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_f31259eb5a4b7fed",
     "type": "news",
     "title": "대한축구협회 \"K리그 판정 오류 절반 이상 감소\"…전산 배정·VAR 훈련 효...",
-    "summary": "국제심판 경쟁력 제고를 위한 영어 수업(S코스)과 아시아 축구 연맹(AFC) 아카데미 후보 추천도 병행됐다. 행정과 소통 부문에서도 제도 손질이 이뤄졌다. 심판 배정은 협회 사무국 주도의 전산 시스템으로 전환됐으며...",
+    "summary": "국제심판 경쟁력 제고를 위한 영어 수업(S코스)과 아시아축구연맹(AFC) 아카데미 후보 추천도 병행됐다. 행정과 소통 부문에서도 제도 손질이 이뤄졌다. 심판 배정은 협회 사무국 주도의 전산 시스템으로 전환됐으며...",
     "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945484",
     "originalUrl": "https://sports.hankooki.com/news/articleView.html?idxno=6945484",
     "publisher": "sports.hankooki.com",
@@ -685,15 +717,15 @@
       ],
       "earliestPublishedAt": 1797483840000,
       "latestPublishedAt": 1797483840000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
     "id": "item_3eb4511b30970658",
     "type": "news",
     "title": "회장 뽑으려던 날 감독이 내놓을 청사진…한국 축구의 엇갈린 시간표",
-    "summary": "지난 5일 FIFA·AFC 실사단은 내년 1분기 정관 개정 , 2분기 회장 선거라는 구상을 제시했다. FIFA·AFC, 대한체육회, 축구협회 가 참여하는 태스크포스(TF)를 통해 선거 제도를 논의하기로 했다. 이 역시 확정된 선거 일정이 아닌...",
+    "summary": "지난 5일 FIFA·AFC 실사단은 내년 1분기 정관 개정, 2분기 회장 선거라는 구상을 제시했다. FIFA·AFC, 대한체육회, 축구협회가 참여하는 태스크포스(TF)를 통해 선거 제도를 논의하기로 했다. 이 역시 확정된 선거 일정이 아닌...",
     "url": "https://sports.khan.co.kr/article/202612171220003?pt=nv",
     "originalUrl": "https://sports.khan.co.kr/article/202612171220003?pt=nv",
     "publisher": "sports.khan.co.kr",
@@ -717,6 +749,7 @@
       "대한축구협회",
       "축구협회 감독 선임",
       "축구협회 감사",
+      "축구협회 국정감사",
       "축구협회 선거인",
       "축구협회 선거인단",
       "축구협회 이사회",
@@ -748,8 +781,8 @@
       ],
       "earliestPublishedAt": 1797477660000,
       "latestPublishedAt": 1797477660000,
-      "representativeCollectedAt": 1798520281245,
-      "latestCollectedAt": 1798520281245
+      "representativeCollectedAt": 1798526615944,
+      "latestCollectedAt": 1798526615944
     }
   },
   {
@@ -764,7 +797,9 @@
     "collectedAt": "2026-12-17T02:49:56.274Z",
     "matchedKeywords": [
       "대한 축구협회",
-      "이사회"
+      "이사회",
+      "감독",
+      "계약"
     ],
     "discoveryQueries": [
       "대표팀 감독",
@@ -776,12 +811,13 @@
       "KFA"
     ],
     "issueTags": [
-      "kfa-executives"
+      "kfa-executives",
+      "coach-appointment"
     ],
     "personTags": [],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 10,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [],
     "dedupeState": {
