@@ -6,7 +6,7 @@ Korea Football Radar는 한국 축구 거버넌스 관련 뉴스·공식자료�
 
 2026-09-21 기준 당분간 기능을 늘리지 않고 유지보수만 한다. 같은 날 보존 상한을 6,000 / 3,400 / 1,200으로 올리고 밀려났던 보조 뉴스 2,701건을 복구해 저장 항목이 7,744건이 됐다. 2026-09-28에는 유튜브 수집이 수집기별 건수 불일치로 검증에서 간헐적으로 실패하던 문제를 고쳤다(W-003). 같은 문제가 있던 `reclassify:news`도 2026-09-29에 고쳤다(W-004). 그 과정에서 찾은 `reclassify:news`의 dry-run 부재와 단독 수집의 수집기별 상태 누락도 같은 날 고쳤다(W-005, W-006). 2026-10-02에는 수집 실패 재시도·파일 저장 복구·상세 필터·Shorts 정리·운영 점검 오류 5건의 코드 수정과 검증을 완료했다(W-007). 2026-12-09에는 R2 snapshot 저장 압축과 운영 검증을 마쳤다(W-008).
 
-2026-12-29에는 공식 게시판을 7개로 늘리고 뉴스·영상의 관련도 판정을 개선했다(W-009). 로컬 검증을 마치고 운영 반영을 진행하고 있다.
+2026-12-29에는 공식 게시판을 7개로 늘리고 뉴스·영상의 관련도 판정을 개선했다. 두 수집 워크플로, R2 발행과 공개 서비스 반영을 확인했다(W-009).
 
 ## 기본 문서
 
@@ -34,7 +34,7 @@ UI를 추가·수정·검토하기 전에 관련 부분을 확인합니다. 이 
 
 ## 진행 중·예정·보류 작업
 
-- [docs/work/W-009-main-collection-quality.md](work/W-009-main-collection-quality.md) — 공식자료 출처 확대와 수집 정확도 개선 — 운영 반영 진행 중
+등록된 작업이 없습니다.
 
 상태는 `예정`, `진행 중`, `보류`, `완료`를 사용합니다. 새 작업은 [docs/work/_template.md](work/_template.md)를 복사해 `W-번호-생성당시브랜치-주제.md`로 저장하고 이 목록에 연결합니다. 상세 내용은 작업 문서에서 관리합니다.
 
@@ -48,6 +48,7 @@ UI를 추가·수정·검토하기 전에 관련 부분을 확인합니다. 이 
 - [docs/work/W-006-main-standalone-collector-state.md](work/W-006-main-standalone-collector-state.md) — 단독 수집의 수집기별 상태 갱신 — 2026-09-29 완료
 - [docs/work/W-007-main-review-fixes.md](work/W-007-main-review-fixes.md) — 코드 검토에서 확인한 오류 5건 수정 — 2026-10-02 완료
 - [docs/work/W-008-main-r2-snapshot-compression.md](work/W-008-main-r2-snapshot-compression.md) — R2 snapshot 저장 압축(Brotli) 도입과 카나리 검증 — 2026-12-09 완료
+- [docs/work/W-009-main-collection-quality.md](work/W-009-main-collection-quality.md) — 공식자료 출처 확대와 수집 정확도 개선 — 2026-12-29 완료
 
 완료 후에도 원래 작업 문서를 보존하고 링크를 이곳으로 옮깁니다.
 
