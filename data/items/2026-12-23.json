@@ -63,8 +63,8 @@
       ],
       "earliestPublishedAt": 1798067520000,
       "latestPublishedAt": 1798067520000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -152,8 +152,8 @@
       ],
       "earliestPublishedAt": 1798065000000,
       "latestPublishedAt": 1798065000000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -227,8 +227,8 @@
       ],
       "earliestPublishedAt": 1798059660000,
       "latestPublishedAt": 1798059720000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -279,8 +279,8 @@
       ],
       "earliestPublishedAt": 1798033440000,
       "latestPublishedAt": 1798033440000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -508,15 +508,15 @@
       ],
       "earliestPublishedAt": 1798021620000,
       "latestPublishedAt": 1798021620000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
     "id": "item_514a6035b2ea17d3",
     "type": "news",
     "title": "FIFA·대한체육회, 차기 축구협회장 선거 TF 첫 회의... '내년 3월 시한'...",
-    "summary": "내년으로 연기된 대한축구협회(KFA) 차기 회장 선거제도 구성을 위한 국제축구연맹(FIFA)·아시아축구연맹(AFC)·대한체육회 공동 태스크포스(TF)가 본격 가동에 들어갔다. 23일 축구계에 따르면 공동 TF는 지난 17일 오후...",
+    "summary": "내년으로 연기된 대한축구협회(KFA) 차기 회장 선거제도 구성을 위한 국제축구연맹(FIFA)·아시아축구연맹... 정몽규 전 회장이 지난 7월 6일 사퇴한 만큼 내년 3월 이전에 선거를 마치지 못하면 축구협회는 규정에 따라...",
     "url": "https://www.starnewskorea.com/sports/2026/12/23/2026122318135446357",
     "originalUrl": "https://www.starnewskorea.com/sports/2026/12/23/2026122318135446357",
     "publisher": "starnewskorea.com",
@@ -526,7 +526,9 @@
       "회장 선거",
       "축구협회장",
       "대한축구협회",
-      "KFA"
+      "KFA",
+      "정몽규",
+      "사퇴"
     ],
     "discoveryQueries": [
       "\"박지성\" 대한축구협회",
@@ -558,11 +560,15 @@
     "issueTags": [
       "election"
     ],
-    "personTags": [],
+    "personTags": [
+      "person_chung_mong_gyu"
+    ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 30,
-    "labels": [],
+    "relevanceScore": 35,
+    "labels": [
+      "인물 언급"
+    ],
     "dedupeState": {
       "version": 1,
       "urls": [
@@ -576,8 +582,8 @@
       ],
       "earliestPublishedAt": 1798019820000,
       "latestPublishedAt": 1798019820000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -633,8 +639,8 @@
       ],
       "earliestPublishedAt": 1798018560000,
       "latestPublishedAt": 1798018560000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -694,8 +700,8 @@
       ],
       "earliestPublishedAt": 1798017480000,
       "latestPublishedAt": 1798017480000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -750,8 +756,8 @@
       ],
       "earliestPublishedAt": 1798016700000,
       "latestPublishedAt": 1798016700000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -798,8 +804,8 @@
       ],
       "earliestPublishedAt": 1798016520000,
       "latestPublishedAt": 1798016520000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -851,8 +857,8 @@
       ],
       "earliestPublishedAt": 1798015920000,
       "latestPublishedAt": 1798015920000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -906,8 +912,8 @@
       ],
       "earliestPublishedAt": 1798015560000,
       "latestPublishedAt": 1798015560000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -963,8 +969,8 @@
       ],
       "earliestPublishedAt": 1798014180000,
       "latestPublishedAt": 1798014180000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1022,8 +1028,8 @@
       ],
       "earliestPublishedAt": 1798014060000,
       "latestPublishedAt": 1798014060000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1073,8 +1079,8 @@
       ],
       "earliestPublishedAt": 1798013760000,
       "latestPublishedAt": 1798013760000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1135,8 +1141,8 @@
       ],
       "earliestPublishedAt": 1798012320000,
       "latestPublishedAt": 1798012320000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1194,8 +1200,8 @@
       ],
       "earliestPublishedAt": 1798011600000,
       "latestPublishedAt": 1798011600000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1254,8 +1260,8 @@
       ],
       "earliestPublishedAt": 1798011240000,
       "latestPublishedAt": 1798011240000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1313,8 +1319,8 @@
       ],
       "earliestPublishedAt": 1798010280000,
       "latestPublishedAt": 1798010280000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1363,8 +1369,8 @@
       ],
       "earliestPublishedAt": 1798009200000,
       "latestPublishedAt": 1798009200000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1420,8 +1426,8 @@
       ],
       "earliestPublishedAt": 1798008540000,
       "latestPublishedAt": 1798008540000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1483,8 +1489,8 @@
       ],
       "earliestPublishedAt": 1798008360000,
       "latestPublishedAt": 1798008360000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1535,8 +1541,8 @@
       ],
       "earliestPublishedAt": 1798006560000,
       "latestPublishedAt": 1798006560000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1592,8 +1598,8 @@
       ],
       "earliestPublishedAt": 1798006440000,
       "latestPublishedAt": 1798006440000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1648,8 +1654,8 @@
       ],
       "earliestPublishedAt": 1798006140000,
       "latestPublishedAt": 1798006140000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1704,8 +1710,8 @@
       ],
       "earliestPublishedAt": 1798005720000,
       "latestPublishedAt": 1798005720000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1805,8 +1811,8 @@
       ],
       "earliestPublishedAt": 1797999900000,
       "latestPublishedAt": 1797999900000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1862,8 +1868,8 @@
       ],
       "earliestPublishedAt": 1797997740000,
       "latestPublishedAt": 1797997740000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
@@ -1913,8 +1919,8 @@
       ],
       "earliestPublishedAt": 1797994800000,
       "latestPublishedAt": 1797994800000,
-      "representativeCollectedAt": 1798552746748,
-      "latestCollectedAt": 1798552746748
+      "representativeCollectedAt": 1798580100312,
+      "latestCollectedAt": 1798580100312
     }
   },
   {
