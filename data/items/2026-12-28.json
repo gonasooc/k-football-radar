@@ -28,7 +28,23 @@
     "isOfficial": false,
     "relevanceScore": 10,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://sports.hankooki.com/news/articleView.html?idxno=6946010"
+      ],
+      "stories": [
+        "news|news|'외인 사령탑 물결' k리그 지각변동…유럽 본류와 '한국형 현대축구'의...|sports.hankooki.com|2026-12-28T21:30:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|'외인 사령탑 물결' k리그 지각변동…유럽 본류와 '한국형 현대축구'의...|sports.hankooki.com"
+      ],
+      "earliestPublishedAt": 1798493400000,
+      "latestPublishedAt": 1798493400000,
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
+    }
   },
   {
     "id": "item_69d3563cf6dad1f5",
@@ -87,22 +103,39 @@
     "isOfficial": false,
     "relevanceScore": 4,
     "relevanceTier": "secondary",
-    "labels": []
+    "labels": [],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://news.tf.co.kr/read/soccer/2406031.htm"
+      ],
+      "stories": [
+        "news|news|요란하게 띄우고 ‘나 몰라라’...문체부는 왜 프로축구 성장위를 만들...|news.tf.co.kr|2026-12-28T15:01:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|요란하게 띄우고 ‘나 몰라라’...문체부는 왜 프로축구 성장위를 만들...|news.tf.co.kr"
+      ],
+      "earliestPublishedAt": 1798470060000,
+      "latestPublishedAt": 1798470060000,
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
+    }
   },
   {
     "id": "item_a6d10a6eab9219dd",
     "type": "news",
     "title": "2026 위기의 한국 축구…실패한 월드컵·리더십 공백에 병역 논란까지",
-    "summary": "[홍명보/전 축구 대표팀 감독 : \"국민 여러분께 진심으로 죄송하다는 말씀을 드립니다. 저는 대한민국 축구 국가대표 감독직에서 물러나고자 합니다.\"] 귀국 행사도 없이 쓸쓸히 돌아온 월드컵 실패의 후폭풍도 거셌습니다....",
+    "summary": "홍명보 전 감독은 국회 청문회에 증인으로 불려 나왔고, 정몽규 대한 축구협회 장도 돌아선 팬심에 결국 물러났습니다. 올해 말로 예정됐던 축구협회 장 선거가 연기돼 리더십 공백은 여전합니다. 모레노 체제로 다시 출발한...",
     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750148&ref=A",
     "originalUrl": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750148&ref=A",
     "publisher": "news.kbs.co.kr",
     "publishedAt": "2026-12-28T12:55:00.000Z",
     "collectedAt": "2026-12-28T22:59:54.642Z",
     "matchedKeywords": [
-      "감독",
-      "감독직",
-      "홍명보"
+      "대한 축구협회",
+      "정몽규",
+      "홍명보",
+      "청문회"
     ],
     "discoveryQueries": [
       "\"정몽규\" 대한축구협회",
@@ -116,19 +149,34 @@
       "대한축구협회장",
       "축구협회장"
     ],
-    "issueTags": [
-      "coach-appointment"
-    ],
+    "issueTags": [],
     "personTags": [
+      "person_chung_mong_gyu",
       "person_hong_myung_bo"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 7,
+    "relevanceScore": 14,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
-    ]
+    ],
+    "dedupeState": {
+      "version": 1,
+      "urls": [
+        "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750148&ref=A"
+      ],
+      "stories": [
+        "news|news|2026 위기의 한국 축구…실패한 월드컵·리더십 공백에 병역 논란까지|news.kbs.co.kr|2026-12-28T12:55:00.000Z"
+      ],
+      "nearKeys": [
+        "news|news|2026 위기의 한국 축구…실패한 월드컵·리더십 공백에 병역 논란까지|news.kbs.co.kr"
+      ],
+      "earliestPublishedAt": 1798462500000,
+      "latestPublishedAt": 1798462500000,
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
+    }
   },
   {
     "id": "youtube_9tp6pNpzDp8",
@@ -246,8 +294,8 @@
       ],
       "earliestPublishedAt": 1798444980000,
       "latestPublishedAt": 1798444980000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -356,8 +404,8 @@
       ],
       "earliestPublishedAt": 1798444200000,
       "latestPublishedAt": 1798444200000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -403,8 +451,8 @@
       ],
       "earliestPublishedAt": 1798443720000,
       "latestPublishedAt": 1798443720000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -449,8 +497,8 @@
       ],
       "earliestPublishedAt": 1798441560000,
       "latestPublishedAt": 1798441560000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -494,8 +542,8 @@
       ],
       "earliestPublishedAt": 1798441500000,
       "latestPublishedAt": 1798441500000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -554,8 +602,8 @@
       ],
       "earliestPublishedAt": 1798441260000,
       "latestPublishedAt": 1798441260000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -643,8 +691,8 @@
       ],
       "earliestPublishedAt": 1798428900000,
       "latestPublishedAt": 1798428900000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -684,8 +732,8 @@
       ],
       "earliestPublishedAt": 1798428900000,
       "latestPublishedAt": 1798428900000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -724,8 +772,8 @@
       ],
       "earliestPublishedAt": 1798426560000,
       "latestPublishedAt": 1798426560000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -803,8 +851,8 @@
       ],
       "earliestPublishedAt": 1798426560000,
       "latestPublishedAt": 1798426560000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -1078,8 +1126,8 @@
       ],
       "earliestPublishedAt": 1798425480000,
       "latestPublishedAt": 1798425480000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
@@ -1232,8 +1280,8 @@
       ],
       "earliestPublishedAt": 1798422960000,
       "latestPublishedAt": 1798426560000,
-      "representativeCollectedAt": 1798498794642,
-      "latestCollectedAt": 1798498794642
+      "representativeCollectedAt": 1798520281245,
+      "latestCollectedAt": 1798520281245
     }
   },
   {
