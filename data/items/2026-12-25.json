@@ -44,8 +44,8 @@
       ],
       "earliestPublishedAt": 1798232460000,
       "latestPublishedAt": 1798232460000,
-      "representativeCollectedAt": 1798580100312,
-      "latestCollectedAt": 1798580100312
+      "representativeCollectedAt": 1798596925737,
+      "latestCollectedAt": 1798596925737
     }
   },
   {
@@ -95,8 +95,8 @@
       ],
       "earliestPublishedAt": 1798232400000,
       "latestPublishedAt": 1798232400000,
-      "representativeCollectedAt": 1798580100312,
-      "latestCollectedAt": 1798580100312
+      "representativeCollectedAt": 1798596925737,
+      "latestCollectedAt": 1798596925737
     }
   },
   {
@@ -206,23 +206,28 @@
       ],
       "earliestPublishedAt": 1798168560000,
       "latestPublishedAt": 1798168560000,
-      "representativeCollectedAt": 1798580100312,
-      "latestCollectedAt": 1798580100312
+      "representativeCollectedAt": 1798596925737,
+      "latestCollectedAt": 1798596925737
     }
   },
   {
     "id": "item_3ee4064942330143",
     "type": "news",
     "title": "[2026 정치·사회 결산②] 인공지능, '경쟁의 공정성'을 흔들다",
-    "summary": "축구협회 파문·아시안게임 병역 논란...안세영이 살린 올해 스포츠 올해 스포츠 분야에서는 명암이 뚜렷했다. 홍명보 전 축구대표팀 감독이 이끄는 한국 남자 축구팀은 지난 7월 2026 FIFA 북중미 월드컵에서 조별리그를...",
+    "summary": "홍명보 전 축구대표팀 감독이 이끄는 한국 남자 축구팀은 지난 7월 2026 FIFA 북중미 월드컵에서 조별리그를 통과하지 못하고 탈락했다. 월드컵이 끝나고 홍 전 감독은 물론 정몽규 전 대한축구협회장은 국회 청문회에...",
     "url": "https://www.newspost.kr/news/articleView.html?idxno=228793",
     "originalUrl": "https://www.newspost.kr/news/articleView.html?idxno=228793",
     "publisher": "newspost.kr",
     "publishedAt": "2026-12-25T00:00:00.000Z",
     "collectedAt": "2026-12-25T03:23:02.864Z",
     "matchedKeywords": [
-      "축구협회",
-      "홍명보"
+      "대한축구협회",
+      "축구협회장",
+      "대한축구협회장",
+      "국회 청문회",
+      "정몽규",
+      "홍명보",
+      "청문회"
     ],
     "discoveryQueries": [
       "\"정몽규\" 대한축구협회",
@@ -234,13 +239,17 @@
       "대한축구협회장",
       "축구협회장"
     ],
-    "issueTags": [],
+    "issueTags": [
+      "election",
+      "public-oversight"
+    ],
     "personTags": [
+      "person_chung_mong_gyu",
       "person_hong_myung_bo"
     ],
     "sourceType": "news",
     "isOfficial": false,
-    "relevanceScore": 6,
+    "relevanceScore": 22,
     "relevanceTier": "secondary",
     "labels": [
       "인물 언급"
@@ -258,8 +267,8 @@
       ],
       "earliestPublishedAt": 1798156800000,
       "latestPublishedAt": 1798156800000,
-      "representativeCollectedAt": 1798580100312,
-      "latestCollectedAt": 1798580100312
+      "representativeCollectedAt": 1798596925737,
+      "latestCollectedAt": 1798596925737
     }
   }
 ]
